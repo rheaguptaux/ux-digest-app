@@ -1,233 +1,233 @@
 {
-  "generatedAt": "2026-11-27T20:45:35.437Z",
+  "generatedAt": "2026-11-28T19:37:38.765Z",
   "items": [
     {
-      "headline": "Rockstar on building GTA 6's development process",
-      "background": "GTA 6 is one of the most anticipated game releases in years, with Rockstar operating under unusual secrecy about its production. Details about how the studio actually built the game at a technical and design level have been scarce.",
+      "headline": "Vertical video skeptics were wrong — here's why it matters",
+      "background": "For years, horizontal video was treated as the default serious format, with vertical video dismissed as low-quality or gimmicky. This piece revisits that dismissal in light of how consumption patterns have actually shifted.",
       "keyFindings": [
-        "Snippet provides no specific production details, findings, or design methodology — only a headline attribution to GamingBolt",
-        "No concrete claims about tools, team structure, or design decisions are available from this excerpt"
+        "Vertical video was initially mocked by established media figures but became the dominant mobile format",
+        "The resistance was rooted in production convention, not user behavior data",
+        "The lesson drawn is that format legitimacy is determined by audience adoption, not industry consensus"
       ],
-      "implications": "Without access to the full article, nothing actionable can be extracted. If Rockstar's world-building or UI/UX decisions are covered in depth, it may be worth reading for open-world interaction design patterns — but this cannot be confirmed from the snippet.",
+      "implications": "For product and content teams: don't anchor format or interaction decisions to what feels 'correct' by legacy standards. Validate against actual usage patterns before writing off emerging behaviors.",
       "tags": [
-        "Game Design",
-        "Open World",
-        "Production"
-      ],
-      "featured": false,
-      "type": "research",
-      "category": "Industry news",
-      "publishedWindow": "today",
-      "image": null,
-      "source": "GamingBolt",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTHlYZ1lLWXlFbE5paVB4eDcybS11WHJvMGViMTE2RS1VaWVleGt3YjVfdFlNcUdoZXF4Y2gycVVjYkxGRTJGT29fallaU3ozRDVqSmVaQzNObkl6Qll1dDdnSUtwdUhUSkpHV1hvTTA2bktSWmlQY2hDdFIxZllGTkw3eTd0eE9FdVU1MHgyTW1PUzF3RXc?oc=5",
-      "pubDate": "Fri, 27 Nov 2026 20:28:14 GMT"
-    },
-    {
-      "headline": "Run lean usability tests with five people and a video call",
-      "background": "Many product teams skip usability testing because they assume it requires dedicated research labs, recruiters, or significant budget. This creates a gap where design problems go undetected until post-launch.",
-      "keyFindings": [
-        "Five participants is sufficient to surface the majority of usability problems in a session",
-        "A basic task prompt and video call are the only required tools",
-        "The core discipline is observer restraint — not prompting or rescuing users during tasks"
-      ],
-      "implications": "This approach is immediately usable by solo designers or small teams with no research budget. The main risk is sampling bias if participants are not representative of real users — recruit carefully even when recruiting informally.",
-      "tags": [
-        "Usability Testing",
-        "Research Methods",
-        "Low-Budget Research"
+        "Content formats",
+        "Mobile design",
+        "Design conventions"
       ],
       "featured": false,
       "type": "opinion",
       "category": "UX",
       "publishedWindow": "today",
-      "image": "https://cdn-images-1.medium.com/max/600/0*A1AYdQGQ9aI4HDre.png",
+      "image": "https://cdn-images-1.medium.com/max/600/1*DYD9aeSFuK_B5Gi_MKaSCA.png",
       "source": "UX on Medium",
-      "link": "https://medium.com/@anyrxo/run-cheap-usability-tests-with-a-video-call-a-task-and-five-people-bcaad57c7032?source=rss------ux-5",
-      "pubDate": "Fri, 27 Nov 2026 20:01:01 GMT"
+      "link": "https://sergheipogor.medium.com/the-puppets-were-wrong-about-vertical-video-and-thats-the-lesson-7d6e5cdbb952?source=rss------ux-5",
+      "pubDate": "Sat, 28 Nov 2026 18:32:23 GMT"
     },
     {
-      "headline": "Seven app UX mistakes that drive users to uninstall",
-      "background": "App abandonment at first launch remains a persistent problem — a significant share of downloaded apps are used once and deleted. Most causes trace back to onboarding and early interaction design failures.",
+      "headline": "AI lowers the skill floor — and changes what expertise means",
+      "background": "As generative AI tools make previously skill-gated activities accessible to anyone, industries built around talent differentiation are grappling with what still counts as expertise. This piece uses rap as a lens for that broader question.",
       "keyFindings": [
-        "Confusion at first open is a leading trigger for immediate uninstall",
-        "The piece identifies seven recurring failure patterns, though the snippet does not enumerate them specifically",
-        "Poor initial clarity about what the app does or what to do first is cited as a primary issue"
+        "AI tools have compressed the gap between novice and competent output in creative fields including music",
+        "Judges on a rap reality show focused less on technical skill and more on authenticity and voice — criteria harder to automate",
+        "The piece argues expertise is shifting from execution to judgment and perspective"
       ],
-      "implications": "Teams shipping new apps should prioritize zero-state design and first-launch flows before optimizing later screens. Without the full article's list, treat this as a prompt to audit your own onboarding against known drop-off points.",
+      "implications": "Relevant to UX and product teams hiring or evaluating AI-augmented work: technical execution is no longer the differentiator it was. Evaluating taste, judgment, and original framing becomes more important.",
       "tags": [
-        "Onboarding",
-        "Mobile Apps",
-        "Retention"
+        "AI impact",
+        "Creative work",
+        "Talent evaluation"
+      ],
+      "featured": true,
+      "type": "opinion",
+      "category": "Product design",
+      "publishedWindow": "today",
+      "image": "https://cdn-images-1.medium.com/max/1254/1*F-OSZRdb8bJvwjUoM0TNmA.png",
+      "source": "Product Design on Medium",
+      "link": "https://medium.com/@palashhjain22/when-everyone-can-rap-65a8c349fd87?source=rss------product_design-5",
+      "pubDate": "Sat, 28 Nov 2026 18:27:45 GMT"
+    },
+    {
+      "headline": "Chrome's vertical tabs show why reorganization beats feature addition",
+      "background": "Browser tab management has been a persistent usability pain point, with most solutions adding more controls rather than reconsidering layout. Chrome's vertical tab option has prompted reflection on when structural redesign outperforms feature layering.",
+      "keyFindings": [
+        "Vertical tabs in Chrome reduce horizontal crowding and make individual tabs scannable at a glance",
+        "The improvement came from changing the spatial organization of existing functionality, not adding new features",
+        "The author argues this is a model for solving UX problems through restructuring rather than accumulation"
+      ],
+      "implications": "Before adding a feature to solve a navigation or organization problem, audit whether the existing structure is the actual bottleneck. Reorganization is often lower-cost and higher-impact.",
+      "tags": [
+        "Navigation",
+        "Information architecture",
+        "Browser UX"
       ],
       "featured": false,
       "type": "opinion",
       "category": "UX",
       "publishedWindow": "today",
-      "image": "https://cdn-images-1.medium.com/max/1672/1*Mhyx2Yvh31gD2OaCoZHoAQ.png",
+      "image": "https://cdn-images-1.medium.com/max/1222/1*MBaddnIsdNNsk4ESsKnDGQ.png",
       "source": "UX on Medium",
-      "link": "https://medium.com/@kanishkumar5555/7-common-ux-mistakes-that-make-users-leave-your-app-1be3b5f5a731?source=rss------ux-5",
-      "pubDate": "Fri, 27 Nov 2026 19:43:10 GMT"
+      "link": "https://medium.com/@kanikamaurya/its-not-just-about-adding-features-what-chrome-s-vertical-tabs-taught-me-about-ux-a3705b22f139?source=rss------ux-5",
+      "pubDate": "Sat, 28 Nov 2026 18:17:55 GMT"
     },
     {
-      "headline": "Human values in LLMs shape voice AI behavior more than prompts",
-      "background": "As voice-first AI companions enter consumer and enterprise products, teams are discovering that model behavior is shaped not just by prompts and fine-tuning but by the values baked into training — often invisibly.",
+      "headline": "UX designers must translate intent into AI-readable guidance",
+      "background": "As AI agents and automated systems increasingly execute on product decisions, there's a growing gap between design intent captured in visual specs and the structured logic those systems need. This piece addresses how UX designers can close that gap.",
       "keyFindings": [
-        "LLM conversational behavior reflects embedded human value judgments that product teams did not explicitly choose",
-        "Defining success metrics for AI companions requires deciding what values the product should embody, not just what tasks it should complete",
-        "Voice-first interfaces surface value misalignments more acutely than text interfaces because tone and affect are harder to mask"
+        "Design specs written for human developers often lack the conditional logic and decision rules AI systems require",
+        "UX designers who can articulate intent as explicit decision trees or structured guidance have more influence in AI-assisted development workflows",
+        "The piece frames participation in software design decisions (SDD) as contingent on designers producing machine-interpretable outputs"
       ],
-      "implications": "Product and UX teams building on top of LLMs need to audit model defaults for value assumptions — especially in sensitive use cases like mental health, elder care, or children's products. This is a design and ethics problem, not just an engineering one.",
+      "implications": "If your team is moving toward AI-assisted development or agentic workflows, revisit how design specs are written. Ambiguous intent that a developer could infer may break or be ignored by automated systems.",
       "tags": [
-        "Conversational AI",
-        "Voice Interfaces",
-        "AI Ethics"
-      ],
-      "featured": false,
-      "type": "opinion",
-      "category": "Product design",
-      "publishedWindow": "today",
-      "image": "https://cdn-images-1.medium.com/max/2600/1*q3l16AE90u5LdNYmpJ8vew.png",
-      "source": "Product Design on Medium",
-      "link": "https://medium.com/@artemary/building-an-ai-companion-how-llms-see-the-world-through-human-values-99087c2bc357?source=rss------product_design-5",
-      "pubDate": "Fri, 27 Nov 2026 18:55:48 GMT"
-    },
-    {
-      "headline": "AI coding tools raise output volume but not delivery rate",
-      "background": "A widely circulated concern in engineering and product circles is that AI coding assistants increase raw code production without necessarily accelerating meaningful feature delivery or reducing defects. This Harvard study offers empirical grounding for that concern.",
-      "keyFindings": [
-        "A study of approximately 700 software firms found AI coding agents increased lines of code written by roughly 30%",
-        "The increase in code volume did not correspond to an increase in completed, shippable work",
-        "The author argues design work faces an analogous risk — more outputs generated faster without more problems solved"
-      ],
-      "implications": "For product and UX leaders, this is a caution against using output volume as a proxy for productivity when AI tools are in use. Measurement frameworks need to track outcomes — shipped features, resolved user problems — not artifacts generated. Design is explicitly flagged as the next domain where this dynamic will play out.",
-      "tags": [
-        "AI Tools",
-        "Productivity Metrics",
-        "Design Operations"
+        "AI-assisted development",
+        "Design systems",
+        "Design handoff"
       ],
       "featured": true,
       "type": "opinion",
       "category": "Product design",
       "publishedWindow": "today",
-      "image": "https://cdn-images-1.medium.com/max/1600/0*Y7jNO_jCASizRqhM",
+      "image": "https://cdn-images-1.medium.com/max/1672/1*O03TkRrhLieLpG614OaLHg.png",
       "source": "Product Design on Medium",
-      "link": "https://medium.com/@artem_19387/30-more-code-zero-more-finished-work-design-is-next-f3db53c10dfa?source=rss------product_design-5",
-      "pubDate": "Fri, 27 Nov 2026 18:13:34 GMT"
+      "link": "https://medium.com/@alan.ho/how-ux-designers-earn-a-seat-at-the-sdd-table-1e31865d7c80?source=rss------product_design-5",
+      "pubDate": "Sat, 28 Nov 2026 17:44:35 GMT"
     },
     {
-      "headline": "NHS pharmacy app fragmentation leaves patients without prescriptions",
-      "background": "Digital prescription and pharmacy services in the UK have expanded rapidly, but integration between apps, systems, and in-store pharmacy workflows has not kept pace. Patients are caught between disconnected systems.",
+      "headline": "Which Claude AI skills actually work for creative production tasks",
+      "background": "Anthropic's Claude now supports installable skills for specific workflows, and practitioners are testing whether these add real value for slide, logo, and video production versus general prompting.",
       "keyFindings": [
-        "A patient needed to navigate five separate apps and contact three pharmacists to retrieve a single prescription code",
-        "The failure was systemic — no single app or pharmacist had complete visibility into the prescription status",
-        "The experience illustrates how backend fragmentation becomes a front-end usability crisis for end users"
+        "The piece tests Claude skills specifically scoped to slides, logos, and video generation tasks",
+        "Some skills provide meaningful workflow acceleration while others offer marginal improvement over baseline prompting",
+        "Skill quality varies significantly by task type — video and logo tasks show less reliable output than structured slide generation"
       ],
-      "implications": "This is a concrete case study in what happens when service design is not considered alongside product design. For anyone working in health tech or multi-stakeholder digital services, it underscores that seamless UX requires interoperability agreements, not just good interface design.",
+      "implications": "If your team is evaluating Claude for creative production, don't assume packaged skills outperform careful prompting. Test against your specific output requirements before building workflows around them.",
       "tags": [
-        "Health Tech",
-        "Service Design",
-        "Interoperability"
-      ],
-      "featured": true,
-      "type": "research",
-      "category": "Industry news",
-      "publishedWindow": "today",
-      "image": null,
-      "source": "Health Services Daily",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbk5Hbld2R0RaM0FNLU1LUlNJV3dNR3ZPTEk3ZzJzLWVrQkRkWnJ6NzVvRy1Xd2RRR0YxQVFfNm9XUXZkSUlCSDBwclBqQmtGYlpGWTE4R0hSVlltbGRodThPa0tzTENELV9rWEJIcFI5a0NrN1NDMFgxQm5WQTI5Zi0xNkJKVkh2QnBUQ2RUVFBvUE5KQnFTaw?oc=5",
-      "pubDate": "Fri, 27 Nov 2026 17:54:00 GMT"
-    },
-    {
-      "headline": "Nielsen Norman Group's foundational usability testing primer",
-      "background": "Usability testing is frequently misunderstood — conflated with surveys, A/B tests, or expert reviews. The NN/g 101 resource addresses the core method for practitioners new to research or teams without dedicated researchers.",
-      "keyFindings": [
-        "Usability testing is defined specifically as observing real people attempting real tasks with a design — not collecting opinions",
-        "The method is positioned as learnable by any product team member, not just trained researchers",
-        "The focus is on uncovering problems and opportunities, distinguishing it from validation or preference testing"
-      ],
-      "implications": "Useful as an onboarding reference for new team members or a shared definition to align cross-functional teams on what usability testing actually is. Does not replace more advanced research training for complex study design.",
-      "tags": [
-        "Usability Testing",
-        "Research Methods",
-        "UX Fundamentals"
-      ],
-      "featured": false,
-      "type": "research",
-      "category": "Research",
-      "publishedWindow": "today",
-      "image": null,
-      "source": "NN/g latest articles and announcements",
-      "link": "https://www.nngroup.com/articles/usability-testing-101/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-      "pubDate": "Fri, 27 Nov 2026 17:00:00 +0000"
-    },
-    {
-      "headline": "Designers in 2027 need systems thinking beyond Figma and AI",
-      "background": "As AI tools automate more routine design tasks and Figma-proficiency becomes table stakes, there is active debate in the design community about which skills will differentiate designers in the next few years.",
-      "keyFindings": [
-        "The piece argues Figma and AI fluency are necessary but insufficient for future competitiveness",
-        "Skills flagged as increasingly critical include systems thinking, cross-disciplinary collaboration, and strategic product reasoning",
-        "The source is ITMO University, a Russian technical institution — context worth noting when evaluating perspective and audience"
-      ],
-      "implications": "For designers building skill roadmaps, the signal here is consistent with broader industry conversation: execution tools are commoditizing, and value will shift toward judgment, systems-level thinking, and business literacy. Treat the specific 2027 framing with appropriate skepticism.",
-      "tags": [
-        "Design Skills",
-        "Career Development",
-        "Design Strategy"
+        "AI tools",
+        "Generative AI",
+        "Creative production"
       ],
       "featured": false,
       "type": "research",
       "category": "Industry news",
       "publishedWindow": "today",
       "image": null,
-      "source": "Университет ИТМО",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1yOEJvZmpuaEVEZTJkZkRaaTZQaUVpMk9HMmF2OW9zMmF6cTdfZEp2Tlo4UlV1ekhsY1pHRzg1NmQ0SzZsUHR4bUJhSzFNR182aERmeVYyOUdfa0o4di1meA?oc=5",
-      "pubDate": "Fri, 27 Nov 2026 16:16:17 GMT"
+      "source": "Pasquale Pillitteri",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNREtoUnBKbUZHNnNad2NvUG40aEtMd3RhOTYtVXBSZ1BFdElNYXU1R3F6cmtTbmNjWENEUlRPRURmNGtVenFjZGROWTRtUEtSOHViWmRXaGV0QlJqVkdxeFRTbHBTbnJVQlFNemdMeXVtS3FYd1FMYi1PRzZfQ1MyekVR?oc=5",
+      "pubDate": "Sat, 28 Nov 2026 08:38:18 GMT"
     },
     {
-      "headline": "Off-target CRISPR detection assay market forecast to 2035",
-      "background": "CRISPR-based gene therapies face regulatory and safety scrutiny around off-target edits — unintended DNA modifications that could cause harm. Assay kits that detect these errors are a growing market segment.",
+      "headline": "CCSI Computer Education promotes industry-aligned training programs",
+      "background": "Vocational and technical education providers regularly publish announcements about curriculum updates tied to industry demand. This is a promotional piece from CCSI about their training offerings.",
       "keyFindings": [
-        "The off-target detection assay market is forecast to grow through 2035 driven by CRISPR gene therapy safety requirements",
-        "Regulatory safety profiling is cited as the primary demand driver",
-        "Source is IndexBox, a market research firm — findings are commercial forecast data, not peer-reviewed science"
+        "CCSI promotes training programs it describes as aligned with current industry skill requirements",
+        "No independent evaluation or outcome data is cited in the snippet"
       ],
-      "implications": "Not relevant to UX, product, or tech practice. This article does not belong in this digest.",
+      "implications": "No substantive UX, product, or tech insight present. Promotional content with no independently verifiable claims.",
       "tags": [
-        "Biotech",
-        "Market Research"
+        "Tech education",
+        "Training"
       ],
       "featured": false,
       "type": "research",
       "category": "Industry news",
       "publishedWindow": "today",
       "image": null,
-      "source": "IndexBox",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOckZsYVA1ckdCcTREMUduRFdwaXc5QndidGt4X2VTb2ZuUWVDMm9QN3p3dVVEN3NZa2JDcEZaT0JZVlhiWkw3MUJFLW1uNllqZWg3TlRyWUdWUUZpRTZQLW5hSEtnTUpNSl94RDdQMkE1dEF5NXczWnktMDA5M1p1RnFwTU1Rem9RSGJ6VnhjREFqTy1XSDJaNFBEdS1MWVRqTl80NzhLTlpmSUxSOUNUOXh3Vndoa3VsaTFRSWxKcDlrbk9TZVU5bFRiLXk?oc=5",
-      "pubDate": "Fri, 27 Nov 2026 15:36:05 GMT"
+      "source": "Big News Network.com",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNdFpmakMtU3B2a0NRTURvOUcxajMzRzZDVW10QWppbkJUYmdtTk1rVmVIMml2NExReHFubTNIRHFER1Nkc2JCNFBrNzBXR0tUc1dOWUlhZjNYWXFYWnBPeU05OGt5azh2UGg2TVNleGh5c0JPSlhZU1Z6bk1GZk5TWGhwYUlILWdiUUh1NnYwaFIydkRqNHZCdEFYUU12bm1kakw5Z2RqeEtJOU45Y1VrZG1RY2o2LWZjTVFyTC1BelhXWUV5ZzdiZDltazAtNFlWUllmeGZEWWcybENxM0ZV?oc=5",
+      "pubDate": "Sat, 28 Nov 2026 08:15:00 GMT"
     },
     {
-      "headline": "Skin-based input turns your forearm into a smartwatch trackpad",
-      "background": "Smartwatch input is constrained by screen size, making complex interactions awkward. Researchers have been exploring ways to extend the input surface beyond the watch face itself.",
+      "headline": "Four AI visibility tools compared for search and brand monitoring",
+      "background": "As AI-generated answers increasingly surface in search results and chatbot responses, a new category of tools has emerged to help brands track where and how they appear in AI outputs — sometimes called AI visibility or AEO (Answer Engine Optimization).",
       "keyFindings": [
-        "Researchers developed a system that uses the forearm skin as a touch-sensitive trackpad for smartwatch control",
-        "The technique detects touch input on the arm and maps it to on-screen actions on the paired watch",
-        "The approach requires no additional wearable hardware beyond the watch itself, relying on sensor data interpretation"
+        "The piece tests four tools rated highly in 2026 for monitoring brand presence in AI-generated search results",
+        "Tools differ in coverage across AI platforms — some focus on ChatGPT and Perplexity, others include Google AI Overviews",
+        "Pricing and update frequency vary significantly across the four products tested"
       ],
-      "implications": "For wearable UX designers, this points toward a near-future where input surface and display surface are decoupled — which has significant implications for interaction model design. Still research-stage, but worth tracking as a constraint-breaker for small-screen device design.",
+      "implications": "Relevant to product marketers and growth teams: AI visibility is now a distinct tracking problem from traditional SEO. If your product depends on discoverability, check whether your current analytics stack covers AI answer surfaces.",
       "tags": [
-        "Wearables",
-        "Input Methods",
-        "Interaction Design"
+        "AI search",
+        "Brand visibility",
+        "SEO"
       ],
       "featured": false,
       "type": "research",
       "category": "Industry news",
       "publishedWindow": "today",
       "image": null,
-      "source": "Core77",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVl9xQ3NPR2lKMm9fZksxU1Ztb1k0SUxfbWF4R083N2h0STBPV3dpRExTeWs2dU1WLTZfVzhNdXhXOEhwTmVuRG9TRXhBSnVQN1JkZ2o3dHFrN3RGcEhfSUdUX25sdEFmclpMUEhmcDNCUXlZQWZ2TjhPMTY2YzR6RUFzd3gta1R6Y1NjcE9HYkR6cnh6NDhhZ0o2c3FCX3BDY1EzaWdydUR4Zw?oc=5",
-      "pubDate": "Fri, 27 Nov 2026 14:03:45 GMT"
+      "source": "Analytics Insight",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOV3QtcE5hUjIzZHI4T0JEYVFCR3poYWhIeG9FaGxGa0dwcTBaT1JyM2JKa09CNnBhSVZ5T2V0TWJRTGk2M2ZxQk9KVE82ajBuMkZjUmR3SWp3VXpQdXdSTG9jY1UwWW16N21uZkpMTE00S0l1R1dnTWRSbDJNRHctLWtHZXd0ZGllQXR2U2JkY2VyOTRnN3ozVVZITDRSN0VmSXJ4OGZjQjNhbm9iOUpCX3RhcGlXdHRW0gHGAUFVX3lxTFA4Q2lWQ0JZb1I3WS1CMFpPbkRwbjdoZDhaM3hGVUtPUjlBOERDbTg1a3ZIWXNfaXlwaVpyZnhmMmVvVTJSeXcySVRiTTZmSWZUWHUtZGFWbHB1LU0wbEJMejNDY1lxRzJBa2gxZEhJWU55LWt3MVFsbVZ2YW8xWnVTa19SUF83aW1mUjJ4U3RiY2preFlFWFZWSFg0VkFHYlZCZWlfTF9wbFBDTzdnUDV4akZFWkIyN216NTVrODA0RFFNU3hDQQ?oc=5",
+      "pubDate": "Sat, 28 Nov 2026 07:43:54 GMT"
+    },
+    {
+      "headline": "Ant Group open-sources a 6B visual design model",
+      "background": "Open-source multimodal models capable of design-specific tasks have been limited, with most capable visual generation models remaining proprietary. Ant Group's release of Ming-Image-0.2-Design targets design tasks specifically.",
+      "keyFindings": [
+        "Ming-Image-0.2-Design is a 6-billion parameter model trained specifically for visual design generation tasks",
+        "It is released open-source under Ant Group's inclusionAI initiative, making it accessible for self-hosted deployment",
+        "The model is positioned for UI/graphic design generation rather than photorealistic image synthesis"
+      ],
+      "implications": "Teams wanting to run design-focused image generation locally without API costs now have a credible open-source option to evaluate. Worth testing against proprietary alternatives if data privacy or cost is a constraint.",
+      "tags": [
+        "Generative AI",
+        "Open source",
+        "Visual design tools"
+      ],
+      "featured": false,
+      "type": "research",
+      "category": "Industry news",
+      "publishedWindow": "today",
+      "image": null,
+      "source": "Pandaily",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1XZ3gxYmZfSTRtWXVudV9NS0lvMlRXZFZkcF9XQ1pCRmRNNUVnVjZiTjFILUZFYmZMTU5nWkRkcmdubXN6S1dKMkpDNS1pVWJ4WFhJQXZ0dFo0YkNJOXV3VHhDeWhCSTJmUm9kYTZoZm0xXzFn?oc=5",
+      "pubDate": "Sat, 28 Nov 2026 04:04:35 GMT"
+    },
+    {
+      "headline": "Peekator adds AI-assisted UX interview capabilities to its platform",
+      "background": "Research platforms have been racing to integrate AI into qualitative research workflows, particularly for interview analysis and synthesis. Peekator's update adds AI-driven interview features to its existing UX research toolset.",
+      "keyFindings": [
+        "Peekator's upgrade includes AI-assisted interview scheduling, transcription, and insight extraction",
+        "The AI layer is designed to reduce manual synthesis time for UX researchers running moderated studies",
+        "No independent benchmark data on accuracy or time savings is cited in the announcement"
+      ],
+      "implications": "Worth evaluating if your team runs high-volume moderated research. As with all AI synthesis tools, validate outputs against raw transcripts — especially for nuanced findings that inform core design decisions.",
+      "tags": [
+        "User research",
+        "Research tools",
+        "AI tools"
+      ],
+      "featured": false,
+      "type": "research",
+      "category": "Industry news",
+      "publishedWindow": "today",
+      "image": null,
+      "source": "MrWeb",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE03ZnRwVXpURXNramY4aGRKLXJja2hXcGhGXzdsVlBrQ3RhWUhkVTl3d0pjV0lfTFFMNTNKRzRpOG1jdmtYaEpYaTYyWUFiRUp5N3c?oc=5",
+      "pubDate": "Sat, 28 Nov 2026 01:43:34 GMT"
+    },
+    {
+      "headline": "AI agents may replace bank app interfaces as the primary entry point",
+      "background": "Mobile banking apps have been the dominant channel for digital banking interaction for over a decade, but the rise of conversational AI and agentic systems is prompting debate about whether the app UI itself remains the right front door.",
+      "keyFindings": [
+        "The piece argues AI assistants capable of executing financial tasks could make traditional app navigation obsolete for many users",
+        "Banks face a structural challenge: their current UX investment is in screen-based flows that an AI front-end would bypass",
+        "Trust, liability, and regulatory compliance are cited as the main friction points slowing AI adoption as a primary banking interface"
+      ],
+      "implications": "For fintech product teams: start pressure-testing whether your core user flows assume a screen-based interaction model. If AI agents become transaction executors, the value of polished app UI diminishes — but the design of AI guardrails and confirmation moments becomes critical.",
+      "tags": [
+        "Fintech",
+        "Conversational UI",
+        "AI agents"
+      ],
+      "featured": false,
+      "type": "research",
+      "category": "Industry news",
+      "publishedWindow": "today",
+      "image": null,
+      "source": "HackerNoon",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5rNzNBamI4ajd0eXVPNFlZUFlwM0lCNkdjTFd5dTh3d1lyQU1RdEdRaDVJUmNMcHV0UEdib003TUhWbzBkZzRaOWtRMGJ6N2pZSUJidnUzNl82MzgxNVZyazVOem9YWmE2LTZ5a3UtRW44NU43ZEZXWVpzVmI?oc=5",
+      "pubDate": "Sat, 28 Nov 2026 01:30:00 GMT"
     }
   ]
 }
