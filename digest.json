@@ -1,233 +1,226 @@
 {
-  "generatedAt": "2026-11-28T19:37:38.765Z",
+  "generatedAt": "2026-11-29T20:00:12.996Z",
   "items": [
     {
-      "headline": "Vertical video skeptics were wrong — here's why it matters",
-      "background": "For years, horizontal video was treated as the default serious format, with vertical video dismissed as low-quality or gimmicky. This piece revisits that dismissal in light of how consumption patterns have actually shifted.",
+      "headline": "20 PM interview questions worth actually preparing for",
+      "background": "Product Manager interviews increasingly include product sense and design judgment questions, but most prep guides are either too generic or focused purely on frameworks rather than realistic question formats.",
       "keyFindings": [
-        "Vertical video was initially mocked by established media figures but became the dominant mobile format",
-        "The resistance was rooted in production convention, not user behavior data",
-        "The lesson drawn is that format legitimacy is determined by audience adoption, not industry consensus"
+        "Covers product sense questions that test candidate ability to evaluate design tradeoffs, not just define target users",
+        "Framed as a multi-part playbook, suggesting structured progression from fundamentals to advanced scenarios",
+        "Targets PMs who may underestimate how much design reasoning interviewers expect"
       ],
-      "implications": "For product and content teams: don't anchor format or interaction decisions to what feels 'correct' by legacy standards. Validate against actual usage patterns before writing off emerging behaviors.",
+      "implications": "Useful for PMs preparing for mid-to-senior roles where design collaboration is assumed. Worth cross-referencing with actual job descriptions to prioritize question types by role.",
       "tags": [
-        "Content formats",
-        "Mobile design",
-        "Design conventions"
+        "Product Management",
+        "Interview Prep",
+        "Career"
       ],
       "featured": false,
       "type": "opinion",
       "category": "UX",
       "publishedWindow": "today",
-      "image": "https://cdn-images-1.medium.com/max/600/1*DYD9aeSFuK_B5Gi_MKaSCA.png",
+      "image": "https://cdn-images-1.medium.com/max/2318/1*HojPzk9vTI3LVhAjrQyFBg.png",
       "source": "UX on Medium",
-      "link": "https://sergheipogor.medium.com/the-puppets-were-wrong-about-vertical-video-and-thats-the-lesson-7d6e5cdbb952?source=rss------ux-5",
-      "pubDate": "Sat, 28 Nov 2026 18:32:23 GMT"
+      "link": "https://medium.com/@arushi09rana/20-product-sense-product-design-interview-questions-every-product-manager-should-prepare-for-0b83c29ae620?source=rss------ux-5",
+      "pubDate": "Sun, 29 Nov 2026 19:50:56 GMT"
     },
     {
-      "headline": "AI lowers the skill floor — and changes what expertise means",
-      "background": "As generative AI tools make previously skill-gated activities accessible to anyone, industries built around talent differentiation are grappling with what still counts as expertise. This piece uses rap as a lens for that broader question.",
+      "headline": "Bootcamp wireframing exercise: Zalando checkout flow",
+      "background": "UX bootcamp prework exercises are widely shared on Medium, often serving as portfolio starting points for career-changers. Their value varies considerably in terms of rigor and real-world applicability.",
       "keyFindings": [
-        "AI tools have compressed the gap between novice and competent output in creative fields including music",
-        "Judges on a rap reality show focused less on technical skill and more on authenticity and voice — criteria harder to automate",
-        "The piece argues expertise is shifting from execution to judgment and perspective"
+        "Focuses specifically on e-commerce shopping flow wireframing for an existing, well-known platform",
+        "Produced as part of Ironhack prework, so reflects entry-level scope and constraints",
+        "Zalando's established design patterns give a concrete reference point for evaluating decisions"
       ],
-      "implications": "Relevant to UX and product teams hiring or evaluating AI-augmented work: technical execution is no longer the differentiator it was. Evaluating taste, judgment, and original framing becomes more important.",
+      "implications": "Primarily relevant as a benchmarking example for bootcamp students or educators reviewing prework quality. Not a source of novel UX methodology.",
       "tags": [
-        "AI impact",
-        "Creative work",
-        "Talent evaluation"
-      ],
-      "featured": true,
-      "type": "opinion",
-      "category": "Product design",
-      "publishedWindow": "today",
-      "image": "https://cdn-images-1.medium.com/max/1254/1*F-OSZRdb8bJvwjUoM0TNmA.png",
-      "source": "Product Design on Medium",
-      "link": "https://medium.com/@palashhjain22/when-everyone-can-rap-65a8c349fd87?source=rss------product_design-5",
-      "pubDate": "Sat, 28 Nov 2026 18:27:45 GMT"
-    },
-    {
-      "headline": "Chrome's vertical tabs show why reorganization beats feature addition",
-      "background": "Browser tab management has been a persistent usability pain point, with most solutions adding more controls rather than reconsidering layout. Chrome's vertical tab option has prompted reflection on when structural redesign outperforms feature layering.",
-      "keyFindings": [
-        "Vertical tabs in Chrome reduce horizontal crowding and make individual tabs scannable at a glance",
-        "The improvement came from changing the spatial organization of existing functionality, not adding new features",
-        "The author argues this is a model for solving UX problems through restructuring rather than accumulation"
-      ],
-      "implications": "Before adding a feature to solve a navigation or organization problem, audit whether the existing structure is the actual bottleneck. Reorganization is often lower-cost and higher-impact.",
-      "tags": [
-        "Navigation",
-        "Information architecture",
-        "Browser UX"
+        "Wireframing",
+        "E-commerce",
+        "Portfolio"
       ],
       "featured": false,
       "type": "opinion",
       "category": "UX",
       "publishedWindow": "today",
-      "image": "https://cdn-images-1.medium.com/max/1222/1*MBaddnIsdNNsk4ESsKnDGQ.png",
+      "image": "https://cdn-images-1.medium.com/max/845/1*SuSmyMTn4rQLtC3YNq9WSA.jpeg",
       "source": "UX on Medium",
-      "link": "https://medium.com/@kanikamaurya/its-not-just-about-adding-features-what-chrome-s-vertical-tabs-taught-me-about-ux-a3705b22f139?source=rss------ux-5",
-      "pubDate": "Sat, 28 Nov 2026 18:17:55 GMT"
+      "link": "https://medium.com/@ngocs.socialmedia/wireframing-a-zalando-shopping-flow-358c79f706e2?source=rss------ux-5",
+      "pubDate": "Sun, 29 Nov 2026 19:44:44 GMT"
     },
     {
-      "headline": "UX designers must translate intent into AI-readable guidance",
-      "background": "As AI agents and automated systems increasingly execute on product decisions, there's a growing gap between design intent captured in visual specs and the structured logic those systems need. This piece addresses how UX designers can close that gap.",
+      "headline": "Location-sharing apps still fail when it matters most",
+      "background": "Apps like RedNote and Google Maps have made place discovery social, but the accuracy and usefulness of user-generated location data remains inconsistent — a gap that frustrates both consumers and the businesses being tagged.",
       "keyFindings": [
-        "Design specs written for human developers often lack the conditional logic and decision rules AI systems require",
-        "UX designers who can articulate intent as explicit decision trees or structured guidance have more influence in AI-assisted development workflows",
-        "The piece frames participation in software design decisions (SDD) as contingent on designers producing machine-interpretable outputs"
+        "Wrong map pins on user-shared location content create a broken discovery-to-visit journey",
+        "Photo-led content on platforms like RedNote prioritizes aesthetics over functional location data",
+        "The piece proposes a concept called Stamped — focused on making place information genuinely usable, not just shareable"
       ],
-      "implications": "If your team is moving toward AI-assisted development or agentic workflows, revisit how design specs are written. Ambiguous intent that a developer could infer may break or be ignored by automated systems.",
+      "implications": "For product teams working on location features or social discovery, this highlights a persistent UX failure: the hand-off between content and accurate geo-data. Pinning and place attribution need active validation, not just user input.",
       "tags": [
-        "AI-assisted development",
-        "Design systems",
-        "Design handoff"
+        "Location UX",
+        "Social Discovery",
+        "Maps"
       ],
-      "featured": true,
+      "featured": false,
       "type": "opinion",
       "category": "Product design",
       "publishedWindow": "today",
-      "image": "https://cdn-images-1.medium.com/max/1672/1*O03TkRrhLieLpG614OaLHg.png",
+      "image": "https://cdn-images-1.medium.com/max/1582/1*l3tYlH2i_GagOJs4bwTf4Q.png",
       "source": "Product Design on Medium",
-      "link": "https://medium.com/@alan.ho/how-ux-designers-earn-a-seat-at-the-sdd-table-1e31865d7c80?source=rss------product_design-5",
-      "pubDate": "Sat, 28 Nov 2026 17:44:35 GMT"
+      "link": "https://medium.com/@vlee071121/stamped-making-places-real-4233b83a574d?source=rss------product_design-5",
+      "pubDate": "Sun, 29 Nov 2026 19:32:48 GMT"
     },
     {
-      "headline": "Which Claude AI skills actually work for creative production tasks",
-      "background": "Anthropic's Claude now supports installable skills for specific workflows, and practitioners are testing whether these add real value for slide, logo, and video production versus general prompting.",
+      "headline": "AI makes polished portfolios cheap — your argument is what counts",
+      "background": "UX hiring has long debated what makes a strong case study, but the widespread availability of AI-generated visuals is collapsing the signal value of visual polish, forcing the question of what actually differentiates candidates.",
       "keyFindings": [
-        "The piece tests Claude skills specifically scoped to slides, logos, and video generation tasks",
-        "Some skills provide meaningful workflow acceleration while others offer marginal improvement over baseline prompting",
-        "Skill quality varies significantly by task type — video and logo tasks show less reliable output than structured slide generation"
+        "Hiring managers' evaluation criteria have remained largely stable over seven years, centering on reasoning and decision-making clarity",
+        "AI tools now let anyone produce high-fidelity screens cheaply, making visual quality a weak differentiator",
+        "A case study structured as a persuasive argument — with a clear problem, decisions, and evidence of impact — outperforms one that leads with aesthetics"
       ],
-      "implications": "If your team is evaluating Claude for creative production, don't assume packaged skills outperform careful prompting. Test against your specific output requirements before building workflows around them.",
+      "implications": "UX job seekers should audit existing case studies for argumentative structure: does each section justify a decision or just display an artifact? Teams reviewing portfolios should weight process rationale and outcome framing over visual fidelity.",
       "tags": [
-        "AI tools",
-        "Generative AI",
-        "Creative production"
+        "Portfolio",
+        "Hiring",
+        "Career"
+      ],
+      "featured": true,
+      "type": "opinion",
+      "category": "UX",
+      "publishedWindow": "today",
+      "image": "https://cdn-images-1.medium.com/max/2600/1*FUc5pgpgXCMd0JWbfkxhVQ.png",
+      "source": "UX on Medium",
+      "link": "https://medium.muz.li/your-case-study-is-an-argument-not-a-gallery-16b4c87d578c?source=rss------ux-5",
+      "pubDate": "Sun, 29 Nov 2026 19:14:34 GMT"
+    },
+    {
+      "headline": "Nigerian state claims digital economy milestone",
+      "background": "Imo State in Nigeria has been promoting digital economy initiatives under Governor Uzodimma, part of broader sub-Saharan African efforts to formalize tech-driven economic development at the state level.",
+      "keyFindings": [
+        "Governor Uzodimma claims Imo State's digital economy goals have moved from aspiration to measurable reality",
+        "No specific metrics or program details are available from the snippet"
+      ],
+      "implications": "Insufficient detail to draw actionable conclusions for UX or product practitioners. Regional digital infrastructure claims warrant independent verification before use in research or market analysis.",
+      "tags": [
+        "Digital Economy",
+        "Africa",
+        "Policy"
       ],
       "featured": false,
       "type": "research",
       "category": "Industry news",
       "publishedWindow": "today",
       "image": null,
-      "source": "Pasquale Pillitteri",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNREtoUnBKbUZHNnNad2NvUG40aEtMd3RhOTYtVXBSZ1BFdElNYXU1R3F6cmtTbmNjWENEUlRPRURmNGtVenFjZGROWTRtUEtSOHViWmRXaGV0QlJqVkdxeFRTbHBTbnJVQlFNemdMeXVtS3FYd1FMYi1PRzZfQ1MyekVR?oc=5",
-      "pubDate": "Sat, 28 Nov 2026 08:38:18 GMT"
+      "source": "Realnews Magazine",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPd1llTGxralVEMHZubTN6RTlXVjVtbEJVbE1HaUQ2NXpPZkdDZjhPYTVadXlUMFBIRkNnMXBacnIwTGUyNS13R1B4c3ZnRVRMbGY1R2NEN3N3eG5ZZE5SNDJuRWl5VFY3NWVnRDBXdjkzbWJzQzFONk9Rak5Bd1VqS1dERTlNWG90aGZMdEgzZEs2dWFO?oc=5",
+      "pubDate": "Sun, 29 Nov 2026 11:48:15 GMT"
     },
     {
-      "headline": "CCSI Computer Education promotes industry-aligned training programs",
-      "background": "Vocational and technical education providers regularly publish announcements about curriculum updates tied to industry demand. This is a promotional piece from CCSI about their training offerings.",
+      "headline": "Western transfer buffers market forecast through 2035",
+      "background": "Western blotting is a standard laboratory technique in biologics research, and the consumables market around it — including transfer buffers — is tracked as an indicator of R&D investment trends in life sciences.",
       "keyFindings": [
-        "CCSI promotes training programs it describes as aligned with current industry skill requirements",
-        "No independent evaluation or outcome data is cited in the snippet"
+        "Market growth is projected to be driven by biologics R&D expansion and demand for reproducible results",
+        "Forecast horizon extends to 2035, suggesting long-cycle investment planning context"
       ],
-      "implications": "No substantive UX, product, or tech insight present. Promotional content with no independently verifiable claims.",
+      "implications": "Not relevant to UX, product design, or tech practice. Outside the scope of this digest.",
       "tags": [
-        "Tech education",
-        "Training"
+        "Life Sciences",
+        "Market Research"
       ],
       "featured": false,
       "type": "research",
       "category": "Industry news",
       "publishedWindow": "today",
       "image": null,
-      "source": "Big News Network.com",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNdFpmakMtU3B2a0NRTURvOUcxajMzRzZDVW10QWppbkJUYmdtTk1rVmVIMml2NExReHFubTNIRHFER1Nkc2JCNFBrNzBXR0tUc1dOWUlhZjNYWXFYWnBPeU05OGt5azh2UGg2TVNleGh5c0JPSlhZU1Z6bk1GZk5TWGhwYUlILWdiUUh1NnYwaFIydkRqNHZCdEFYUU12bm1kakw5Z2RqeEtJOU45Y1VrZG1RY2o2LWZjTVFyTC1BelhXWUV5ZzdiZDltazAtNFlWUllmeGZEWWcybENxM0ZV?oc=5",
-      "pubDate": "Sat, 28 Nov 2026 08:15:00 GMT"
+      "source": "IndexBox",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSjVSc05YQUFpb0hJZTFRMnhTdHlnbm5fR2RUSVRhNmhZMmkzRFg0R2xuQzlfVnZtTEtybHpGeTNvRTByRDQ0VWVWbHc1V2dQRmRINEl5ZUo1SUxRQkctMEszdl9TelRYMWhOeXQwRTVzQkZqMXBQeEhXS3phSlpsLTFCMmVSLXNzVlE3M0dwTjBJc1Z5VWRjbGdnM2txcHVNaWhPdnphVnRZTVlWczVXVFk1b1RCNmdzYU5TVm5BdV9lcGRIWXUtLXFn?oc=5",
+      "pubDate": "Sun, 29 Nov 2026 10:51:04 GMT"
     },
     {
-      "headline": "Four AI visibility tools compared for search and brand monitoring",
-      "background": "As AI-generated answers increasingly surface in search results and chatbot responses, a new category of tools has emerged to help brands track where and how they appear in AI outputs — sometimes called AI visibility or AEO (Answer Engine Optimization).",
+      "headline": "Design influencer post on adapting to change",
+      "background": "Design-focused creators on Substack and social platforms regularly publish motivational or trend-commentary content aimed at practicing designers navigating rapid shifts in tooling and AI.",
       "keyFindings": [
-        "The piece tests four tools rated highly in 2026 for monitoring brand presence in AI-generated search results",
-        "Tools differ in coverage across AI platforms — some focus on ChatGPT and Perplexity, others include Google AI Overviews",
-        "Pricing and update frequency vary significantly across the four products tested"
+        "No substantive findings available from the snippet — content appears to be a short-form social post or teaser"
       ],
-      "implications": "Relevant to product marketers and growth teams: AI visibility is now a distinct tracking problem from traditional SEO. If your product depends on discoverability, check whether your current analytics stack covers AI answer surfaces.",
+      "implications": "Insufficient content to evaluate. Likely motivational rather than instructional in nature.",
       "tags": [
-        "AI search",
-        "Brand visibility",
-        "SEO"
+        "Design Community",
+        "Social Content"
       ],
       "featured": false,
       "type": "research",
       "category": "Industry news",
       "publishedWindow": "today",
       "image": null,
-      "source": "Analytics Insight",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOV3QtcE5hUjIzZHI4T0JEYVFCR3poYWhIeG9FaGxGa0dwcTBaT1JyM2JKa09CNnBhSVZ5T2V0TWJRTGk2M2ZxQk9KVE82ajBuMkZjUmR3SWp3VXpQdXdSTG9jY1UwWW16N21uZkpMTE00S0l1R1dnTWRSbDJNRHctLWtHZXd0ZGllQXR2U2JkY2VyOTRnN3ozVVZITDRSN0VmSXJ4OGZjQjNhbm9iOUpCX3RhcGlXdHRW0gHGAUFVX3lxTFA4Q2lWQ0JZb1I3WS1CMFpPbkRwbjdoZDhaM3hGVUtPUjlBOERDbTg1a3ZIWXNfaXlwaVpyZnhmMmVvVTJSeXcySVRiTTZmSWZUWHUtZGFWbHB1LU0wbEJMejNDY1lxRzJBa2gxZEhJWU55LWt3MVFsbVZ2YW8xWnVTa19SUF83aW1mUjJ4U3RiY2preFlFWFZWSFg0VkFHYlZCZWlfTF9wbFBDTzdnUDV4akZFWkIyN216NTVrODA0RFFNU3hDQQ?oc=5",
-      "pubDate": "Sat, 28 Nov 2026 07:43:54 GMT"
+      "source": "Substack",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE10eGhVcU5uZjgtOEdxa1R4YTZJeGxKeDJxM3BMSENrYm5lS1dmYVY5YWpoclAzMHdmNldtc2F1TTdwejNlM2s4T3lRdzJVbENDREZVRXduVHFGVGlrcVo0eQ?oc=5",
+      "pubDate": "Sun, 29 Nov 2026 07:05:36 GMT"
     },
     {
-      "headline": "Ant Group open-sources a 6B visual design model",
-      "background": "Open-source multimodal models capable of design-specific tasks have been limited, with most capable visual generation models remaining proprietary. Ant Group's release of Ming-Image-0.2-Design targets design tasks specifically.",
+      "headline": "Alumni reflect on building creative careers",
+      "background": "Student and alumni career outcome stories are a staple of school publications, offering anecdotal data on how creative graduates navigate early career decisions.",
       "keyFindings": [
-        "Ming-Image-0.2-Design is a 6-billion parameter model trained specifically for visual design generation tasks",
-        "It is released open-source under Ant Group's inclusionAI initiative, making it accessible for self-hosted deployment",
-        "The model is positioned for UI/graphic design generation rather than photorealistic image synthesis"
+        "No specific findings available from the snippet — piece appears to be a qualitative alumni roundup"
       ],
-      "implications": "Teams wanting to run design-focused image generation locally without API costs now have a credible open-source option to evaluate. Worth testing against proprietary alternatives if data privacy or cost is a constraint.",
+      "implications": "May be useful for students in creative programs making early career decisions, but offers no generalizable findings for practitioners.",
       "tags": [
-        "Generative AI",
-        "Open source",
-        "Visual design tools"
+        "Career",
+        "Creative Industries"
       ],
       "featured": false,
       "type": "research",
       "category": "Industry news",
       "publishedWindow": "today",
       "image": null,
-      "source": "Pandaily",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1XZ3gxYmZfSTRtWXVudV9NS0lvMlRXZFZkcF9XQ1pCRmRNNUVnVjZiTjFILUZFYmZMTU5nWkRkcmdubXN6S1dKMkpDNS1pVWJ4WFhJQXZ0dFo0YkNJOXV3VHhDeWhCSTJmUm9kYTZoZm0xXzFn?oc=5",
-      "pubDate": "Sat, 28 Nov 2026 04:04:35 GMT"
+      "source": "El Estoque",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMFVxV21UdWp3N2NKVzlCVUs5VUYtVmJ0MGZEX3FtZ1JzNnlOcEZJaTcyajZDMUpJYmpQOXB2cGgwczhYRTlINlIxUktQVGNDSGtDenotam9UZ3dNUVRNakFIdlZsbjQ1bTlWa21wRmZlczUtb2Z6ZUF4eDJHZWtCckxlZ2J2Um1vcHZlS0Q4VElKTnBGRzg5ZzN0anJoZVA3dHcxaXFUMA?oc=5",
+      "pubDate": "Sun, 29 Nov 2026 02:08:07 GMT"
     },
     {
-      "headline": "Peekator adds AI-assisted UX interview capabilities to its platform",
-      "background": "Research platforms have been racing to integrate AI into qualitative research workflows, particularly for interview analysis and synthesis. Peekator's update adds AI-driven interview features to its existing UX research toolset.",
+      "headline": "Two years of observing real AI search behavior: what changed",
+      "background": "AI-powered search tools like Perplexity, ChatGPT search, and Google's AI Overviews have been widely adopted, but most published analysis relies on surveys or usage stats rather than direct behavioral observation of real users.",
       "keyFindings": [
-        "Peekator's upgrade includes AI-assisted interview scheduling, transcription, and insight extraction",
-        "The AI layer is designed to reduce manual synthesis time for UX researchers running moderated studies",
-        "No independent benchmark data on accuracy or time savings is cited in the announcement"
+        "Two years of observation — longer than most published AI search studies — gives the findings more longitudinal weight than typical reports",
+        "Real user behavior with AI search diverges meaningfully from how these tools are marketed or assumed to be used",
+        "Specific behavioral patterns and mental models around AI search results are documented, though details require reading the full piece"
       ],
-      "implications": "Worth evaluating if your team runs high-volume moderated research. As with all AI synthesis tools, validate outputs against raw transcripts — especially for nuanced findings that inform core design decisions.",
+      "implications": "Product teams building on or competing with AI search interfaces should treat this as behavioral evidence, not pundit opinion. Particularly relevant for information architecture and search UX decisions where AI-generated answers are part of the response layer.",
       "tags": [
-        "User research",
-        "Research tools",
-        "AI tools"
+        "AI Search",
+        "User Behavior",
+        "Research"
+      ],
+      "featured": true,
+      "type": "research",
+      "category": "Industry news",
+      "publishedWindow": "week",
+      "image": null,
+      "source": "IT Brief UK",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTFNWdW4yYXMzOFhxMzNkamtLTTlVTHFmOF9Ra210bGpaOFFPUHV5YlpJNTUxWXZINTJqMEhsLUpMXzE1ckZDZnRvaWRNUEhXTnowNjYxT3NyR0RONktDb3JsaUR5ZUVBZUlKNjlXblFnQXpVVm9EYmZseWIwa1FOWlc4Skt1SW4tSjVmWmxINEVMSkFWRTk5a2kwZVd0cEtI?oc=5",
+      "pubDate": "Fri, 27 Nov 2026 22:07:00 GMT"
+    },
+    {
+      "headline": "Inside Rockstar's design and production process for GTA 6",
+      "background": "GTA 6 is among the most anticipated and scrutinized game releases in years, and coverage of Rockstar's development approach offers a rare look at large-scale interactive experience production at the top tier of the industry.",
+      "keyFindings": [
+        "Rockstar's production scale and systemic design decisions for GTA 6 are examined in detail",
+        "The piece focuses on what made the game technically and experientially ambitious relative to prior entries",
+        "Specific design and world-building decisions are discussed, though full detail requires reading the piece"
+      ],
+      "implications": "For product and experience designers, AAA game development at this scale offers relevant lessons in systemic UX, feedback loops, and managing complexity — though the production resources involved don't translate directly to most product contexts.",
+      "tags": [
+        "Game Design",
+        "Large-scale Products",
+        "Experience Design"
       ],
       "featured": false,
       "type": "research",
       "category": "Industry news",
-      "publishedWindow": "today",
+      "publishedWindow": "week",
       "image": null,
-      "source": "MrWeb",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE03ZnRwVXpURXNramY4aGRKLXJja2hXcGhGXzdsVlBrQ3RhWUhkVTl3d0pjV0lfTFFMNTNKRzRpOG1jdmtYaEpYaTYyWUFiRUp5N3c?oc=5",
-      "pubDate": "Sat, 28 Nov 2026 01:43:34 GMT"
-    },
-    {
-      "headline": "AI agents may replace bank app interfaces as the primary entry point",
-      "background": "Mobile banking apps have been the dominant channel for digital banking interaction for over a decade, but the rise of conversational AI and agentic systems is prompting debate about whether the app UI itself remains the right front door.",
-      "keyFindings": [
-        "The piece argues AI assistants capable of executing financial tasks could make traditional app navigation obsolete for many users",
-        "Banks face a structural challenge: their current UX investment is in screen-based flows that an AI front-end would bypass",
-        "Trust, liability, and regulatory compliance are cited as the main friction points slowing AI adoption as a primary banking interface"
-      ],
-      "implications": "For fintech product teams: start pressure-testing whether your core user flows assume a screen-based interaction model. If AI agents become transaction executors, the value of polished app UI diminishes — but the design of AI guardrails and confirmation moments becomes critical.",
-      "tags": [
-        "Fintech",
-        "Conversational UI",
-        "AI agents"
-      ],
-      "featured": false,
-      "type": "research",
-      "category": "Industry news",
-      "publishedWindow": "today",
-      "image": null,
-      "source": "HackerNoon",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5rNzNBamI4ajd0eXVPNFlZUFlwM0lCNkdjTFd5dTh3d1lyQU1RdEdRaDVJUmNMcHV0UEdib003TUhWbzBkZzRaOWtRMGJ6N2pZSUJidnUzNl82MzgxNVZyazVOem9YWmE2LTZ5a3UtRW44NU43ZEZXWVpzVmI?oc=5",
-      "pubDate": "Sat, 28 Nov 2026 01:30:00 GMT"
+      "source": "GamingBolt",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNy1VY0I4aDI0N1dzWjhkX3BEdDc3RW5QYm9MWmJWWUlOR2oweDlzcGMtRkNKS2gyTzJoQ3hkanFOZnhLMWs1NnMwa2NuQkNrYS1BMHZpWnJ5R0hWQUtvN0s2NE1qbHo1YXIyWVRZXzlWa3BmVnVkRVdEb2tyN2FKSFRCYjRyYU0?oc=5",
+      "pubDate": "Fri, 27 Nov 2026 20:43:14 GMT"
     }
   ]
 }
