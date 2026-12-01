@@ -1,84 +1,15 @@
 {
-  "generatedAt": "2026-11-29T20:00:12.996Z",
+  "generatedAt": "2026-12-01T01:14:33.258Z",
   "items": [
     {
-      "headline": "20 PM interview questions worth actually preparing for",
-      "background": "Product Manager interviews increasingly include product sense and design judgment questions, but most prep guides are either too generic or focused purely on frameworks rather than realistic question formats.",
+      "headline": "Craft and impact beat process in design hiring",
+      "background": "Design portfolios are routinely critiqued for being too process-heavy — full of double-diamond diagrams and research artifacts — while hiring managers make fast, pattern-matching judgments. This piece draws on 200+ mentoring sessions to identify what actually moves candidates forward.",
       "keyFindings": [
-        "Covers product sense questions that test candidate ability to evaluate design tradeoffs, not just define target users",
-        "Framed as a multi-part playbook, suggesting structured progression from fundamentals to advanced scenarios",
-        "Targets PMs who may underestimate how much design reasoning interviewers expect"
+        "Hiring decisions are made quickly on visual and impact signals, not process documentation",
+        "Demonstrating measurable outcomes outweighs showing methodology steps",
+        "Age bias is an active factor in design hiring, disadvantaging senior candidates"
       ],
-      "implications": "Useful for PMs preparing for mid-to-senior roles where design collaboration is assumed. Worth cross-referencing with actual job descriptions to prioritize question types by role.",
-      "tags": [
-        "Product Management",
-        "Interview Prep",
-        "Career"
-      ],
-      "featured": false,
-      "type": "opinion",
-      "category": "UX",
-      "publishedWindow": "today",
-      "image": "https://cdn-images-1.medium.com/max/2318/1*HojPzk9vTI3LVhAjrQyFBg.png",
-      "source": "UX on Medium",
-      "link": "https://medium.com/@arushi09rana/20-product-sense-product-design-interview-questions-every-product-manager-should-prepare-for-0b83c29ae620?source=rss------ux-5",
-      "pubDate": "Sun, 29 Nov 2026 19:50:56 GMT"
-    },
-    {
-      "headline": "Bootcamp wireframing exercise: Zalando checkout flow",
-      "background": "UX bootcamp prework exercises are widely shared on Medium, often serving as portfolio starting points for career-changers. Their value varies considerably in terms of rigor and real-world applicability.",
-      "keyFindings": [
-        "Focuses specifically on e-commerce shopping flow wireframing for an existing, well-known platform",
-        "Produced as part of Ironhack prework, so reflects entry-level scope and constraints",
-        "Zalando's established design patterns give a concrete reference point for evaluating decisions"
-      ],
-      "implications": "Primarily relevant as a benchmarking example for bootcamp students or educators reviewing prework quality. Not a source of novel UX methodology.",
-      "tags": [
-        "Wireframing",
-        "E-commerce",
-        "Portfolio"
-      ],
-      "featured": false,
-      "type": "opinion",
-      "category": "UX",
-      "publishedWindow": "today",
-      "image": "https://cdn-images-1.medium.com/max/845/1*SuSmyMTn4rQLtC3YNq9WSA.jpeg",
-      "source": "UX on Medium",
-      "link": "https://medium.com/@ngocs.socialmedia/wireframing-a-zalando-shopping-flow-358c79f706e2?source=rss------ux-5",
-      "pubDate": "Sun, 29 Nov 2026 19:44:44 GMT"
-    },
-    {
-      "headline": "Location-sharing apps still fail when it matters most",
-      "background": "Apps like RedNote and Google Maps have made place discovery social, but the accuracy and usefulness of user-generated location data remains inconsistent — a gap that frustrates both consumers and the businesses being tagged.",
-      "keyFindings": [
-        "Wrong map pins on user-shared location content create a broken discovery-to-visit journey",
-        "Photo-led content on platforms like RedNote prioritizes aesthetics over functional location data",
-        "The piece proposes a concept called Stamped — focused on making place information genuinely usable, not just shareable"
-      ],
-      "implications": "For product teams working on location features or social discovery, this highlights a persistent UX failure: the hand-off between content and accurate geo-data. Pinning and place attribution need active validation, not just user input.",
-      "tags": [
-        "Location UX",
-        "Social Discovery",
-        "Maps"
-      ],
-      "featured": false,
-      "type": "opinion",
-      "category": "Product design",
-      "publishedWindow": "today",
-      "image": "https://cdn-images-1.medium.com/max/1582/1*l3tYlH2i_GagOJs4bwTf4Q.png",
-      "source": "Product Design on Medium",
-      "link": "https://medium.com/@vlee071121/stamped-making-places-real-4233b83a574d?source=rss------product_design-5",
-      "pubDate": "Sun, 29 Nov 2026 19:32:48 GMT"
-    },
-    {
-      "headline": "AI makes polished portfolios cheap — your argument is what counts",
-      "background": "UX hiring has long debated what makes a strong case study, but the widespread availability of AI-generated visuals is collapsing the signal value of visual polish, forcing the question of what actually differentiates candidates.",
-      "keyFindings": [
-        "Hiring managers' evaluation criteria have remained largely stable over seven years, centering on reasoning and decision-making clarity",
-        "AI tools now let anyone produce high-fidelity screens cheaply, making visual quality a weak differentiator",
-        "A case study structured as a persuasive argument — with a clear problem, decisions, and evidence of impact — outperforms one that leads with aesthetics"
-      ],
-      "implications": "UX job seekers should audit existing case studies for argumentative structure: does each section justify a decision or just display an artifact? Teams reviewing portfolios should weight process rationale and outcome framing over visual fidelity.",
+      "implications": "If you're job-searching or mentoring designers, audit portfolios for outcome clarity first — cut process slides that don't directly support a business result. Senior designers should be especially deliberate about framing relevance.",
       "tags": [
         "Portfolio",
         "Hiring",
@@ -86,141 +17,211 @@
       ],
       "featured": true,
       "type": "opinion",
-      "category": "UX",
+      "category": "Product design",
       "publishedWindow": "today",
-      "image": "https://cdn-images-1.medium.com/max/2600/1*FUc5pgpgXCMd0JWbfkxhVQ.png",
-      "source": "UX on Medium",
-      "link": "https://medium.muz.li/your-case-study-is-an-argument-not-a-gallery-16b4c87d578c?source=rss------ux-5",
-      "pubDate": "Sun, 29 Nov 2026 19:14:34 GMT"
+      "image": "https://cdn-images-1.medium.com/max/1280/1*_UnRmsVnfjjeEzmCoSOh5g.jpeg",
+      "source": "Product Design on Medium",
+      "link": "https://medium.com/@jeff.dernbach/hiring-is-a-beauty-contest-your-portfolio-is-the-photograph-ab595d132d23?source=rss------product_design-5",
+      "pubDate": "Tue, 01 Dec 2026 00:47:52 GMT"
     },
     {
-      "headline": "Nigerian state claims digital economy milestone",
-      "background": "Imo State in Nigeria has been promoting digital economy initiatives under Governor Uzodimma, part of broader sub-Saharan African efforts to formalize tech-driven economic development at the state level.",
+      "headline": "Top Singapore finance app dev firms ranked",
+      "background": "Businesses evaluating vendors for fintech app development in Singapore have few curated, region-specific resources beyond generic agency directories.",
       "keyFindings": [
-        "Governor Uzodimma claims Imo State's digital economy goals have moved from aspiration to measurable reality",
-        "No specific metrics or program details are available from the snippet"
+        "Roundup covers 10 development companies operating in Singapore's fintech space"
       ],
-      "implications": "Insufficient detail to draw actionable conclusions for UX or product practitioners. Regional digital infrastructure claims warrant independent verification before use in research or market analysis.",
+      "implications": "Useful only if you're actively vetting vendors in Singapore — treat as a starting list requiring independent due diligence, not an audited ranking.",
       "tags": [
-        "Digital Economy",
-        "Africa",
-        "Policy"
+        "Fintech",
+        "Vendor selection",
+        "Mobile development"
       ],
       "featured": false,
       "type": "research",
       "category": "Industry news",
       "publishedWindow": "today",
       "image": null,
-      "source": "Realnews Magazine",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPd1llTGxralVEMHZubTN6RTlXVjVtbEJVbE1HaUQ2NXpPZkdDZjhPYTVadXlUMFBIRkNnMXBacnIwTGUyNS13R1B4c3ZnRVRMbGY1R2NEN3N3eG5ZZE5SNDJuRWl5VFY3NWVnRDBXdjkzbWJzQzFONk9Rak5Bd1VqS1dERTlNWG90aGZMdEgzZEs2dWFO?oc=5",
-      "pubDate": "Sun, 29 Nov 2026 11:48:15 GMT"
+      "source": "WhaTech",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYzgybnluNWJGYkJlOTFBOVJ1SGg1bWVrQ0h0aDBNbGFpRDJkVnhQWU9QYUNfeU1fMU9lTmFJWjhLVlVYLXFYNU9OX2JLSHVYc3QtU3dxMkVhQldhalFxaHJxTDExXzd3TS11UjFBcE9RVkZqMXdTTTFfWEJjQWJQYmc1SUxwTURycVhYR0pueWVpMEZBOVRiOVR2UTJxUmZHUmt5ZlIzdUFfRlZ4dnow0gGvAUFVX3lxTE1jODJueW41YkZiQmU5MUE5UnVIaDVtZWtDSHRoME1sYWlEMmRWeFBZT1BhQ195TV8xT2VOYUlaOEtWVVgtcVg1T05fYktIdVhzdC1Td3EyRWFCV2FqUXFocnFMMTFfN3dNLXVSMUFwT1FWRmoxd1NNMV9YQmNBYlBiZzVJTHBNRHJxWFhHSm55ZWkwRkE5VGI5VHZRMnFSZkdSa3lmUjN1QV9GVnh2ejA?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 23:49:16 GMT"
     },
     {
-      "headline": "Western transfer buffers market forecast through 2035",
-      "background": "Western blotting is a standard laboratory technique in biologics research, and the consumables market around it — including transfer buffers — is tracked as an indicator of R&D investment trends in life sciences.",
+      "headline": "Top UAE flight booking app dev firms ranked",
+      "background": "Similar to the Singapore fintech list, this is a regional vendor roundup targeting businesses building travel booking products in the UAE market.",
       "keyFindings": [
-        "Market growth is projected to be driven by biologics R&D expansion and demand for reproducible results",
-        "Forecast horizon extends to 2035, suggesting long-cycle investment planning context"
+        "Covers 10 development companies specializing in flight booking apps in the UAE"
       ],
-      "implications": "Not relevant to UX, product design, or tech practice. Outside the scope of this digest.",
+      "implications": "Useful only as a starting point for vendor sourcing in that region — methodology and selection criteria for the ranking are not disclosed.",
       "tags": [
-        "Life Sciences",
-        "Market Research"
+        "Travel tech",
+        "Vendor selection",
+        "Mobile development"
       ],
       "featured": false,
       "type": "research",
       "category": "Industry news",
       "publishedWindow": "today",
       "image": null,
-      "source": "IndexBox",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSjVSc05YQUFpb0hJZTFRMnhTdHlnbm5fR2RUSVRhNmhZMmkzRFg0R2xuQzlfVnZtTEtybHpGeTNvRTByRDQ0VWVWbHc1V2dQRmRINEl5ZUo1SUxRQkctMEszdl9TelRYMWhOeXQwRTVzQkZqMXBQeEhXS3phSlpsLTFCMmVSLXNzVlE3M0dwTjBJc1Z5VWRjbGdnM2txcHVNaWhPdnphVnRZTVlWczVXVFk1b1RCNmdzYU5TVm5BdV9lcGRIWXUtLXFn?oc=5",
-      "pubDate": "Sun, 29 Nov 2026 10:51:04 GMT"
+      "source": "WhaTech",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPb1ZCaC1PX090bHA2aTZReHpBMTZSMENMN3VLeV9UR0pVcFJVQktSQ195a2hGNEFPMU9RdnZrMmZwQUVORGV6aGQyV2xIekdoZUdsVXlfNTZvV1U3bEZEUHZpN2FNYVQ0eDNRc1Q3RXFEa1BKcjh2cVROQUZydE9qaExkaWIydzVtOGZmeDVuZzZpa1NDSklJZUpfbjlNREJma01zbHBMcFFMXzFIcjNoalpRSURWZ9IBtgFBVV95cUxPb1ZCaC1PX090bHA2aTZReHpBMTZSMENMN3VLeV9UR0pVcFJVQktSQ195a2hGNEFPMU9RdnZrMmZwQUVORGV6aGQyV2xIekdoZUdsVXlfNTZvV1U3bEZEUHZpN2FNYVQ0eDNRc1Q3RXFEa1BKcjh2cVROQUZydE9qaExkaWIydzVtOGZmeDVuZzZpa1NDSklJZUpfbjlNREJma01zbHBMcFFMXzFIcjNoalpRSURWZw?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 23:48:39 GMT"
     },
     {
-      "headline": "Design influencer post on adapting to change",
-      "background": "Design-focused creators on Substack and social platforms regularly publish motivational or trend-commentary content aimed at practicing designers navigating rapid shifts in tooling and AI.",
+      "headline": "Five design decisions AI agents can't make without you",
+      "background": "As AI agents become more capable, the design community is debating whether product designers will be displaced or repositioned. This piece argues the question is being framed wrong — it's not about fewer designers, but about where design effort goes.",
       "keyFindings": [
-        "No substantive findings available from the snippet — content appears to be a short-form social post or teaser"
+        "AI products require more design decisions upstream, not fewer — the work shifts from pixel execution to system behavior definition",
+        "Designers are still needed to define agent boundaries, failure states, trust signals, and escalation logic",
+        "Mockup volume decreases but decision complexity and stakes increase"
       ],
-      "implications": "Insufficient content to evaluate. Likely motivational rather than instructional in nature.",
+      "implications": "Product designers working on AI features should invest in skills around conversational flows, error recovery design, and trust-building patterns — areas where visual tooling offers less scaffolding than traditional screen design.",
       "tags": [
-        "Design Community",
-        "Social Content"
-      ],
-      "featured": false,
-      "type": "research",
-      "category": "Industry news",
-      "publishedWindow": "today",
-      "image": null,
-      "source": "Substack",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE10eGhVcU5uZjgtOEdxa1R4YTZJeGxKeDJxM3BMSENrYm5lS1dmYVY5YWpoclAzMHdmNldtc2F1TTdwejNlM2s4T3lRdzJVbENDREZVRXduVHFGVGlrcVo0eQ?oc=5",
-      "pubDate": "Sun, 29 Nov 2026 07:05:36 GMT"
-    },
-    {
-      "headline": "Alumni reflect on building creative careers",
-      "background": "Student and alumni career outcome stories are a staple of school publications, offering anecdotal data on how creative graduates navigate early career decisions.",
-      "keyFindings": [
-        "No specific findings available from the snippet — piece appears to be a qualitative alumni roundup"
-      ],
-      "implications": "May be useful for students in creative programs making early career decisions, but offers no generalizable findings for practitioners.",
-      "tags": [
-        "Career",
-        "Creative Industries"
-      ],
-      "featured": false,
-      "type": "research",
-      "category": "Industry news",
-      "publishedWindow": "today",
-      "image": null,
-      "source": "El Estoque",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMFVxV21UdWp3N2NKVzlCVUs5VUYtVmJ0MGZEX3FtZ1JzNnlOcEZJaTcyajZDMUpJYmpQOXB2cGgwczhYRTlINlIxUktQVGNDSGtDenotam9UZ3dNUVRNakFIdlZsbjQ1bTlWa21wRmZlczUtb2Z6ZUF4eDJHZWtCckxlZ2J2Um1vcHZlS0Q4VElKTnBGRzg5ZzN0anJoZVA3dHcxaXFUMA?oc=5",
-      "pubDate": "Sun, 29 Nov 2026 02:08:07 GMT"
-    },
-    {
-      "headline": "Two years of observing real AI search behavior: what changed",
-      "background": "AI-powered search tools like Perplexity, ChatGPT search, and Google's AI Overviews have been widely adopted, but most published analysis relies on surveys or usage stats rather than direct behavioral observation of real users.",
-      "keyFindings": [
-        "Two years of observation — longer than most published AI search studies — gives the findings more longitudinal weight than typical reports",
-        "Real user behavior with AI search diverges meaningfully from how these tools are marketed or assumed to be used",
-        "Specific behavioral patterns and mental models around AI search results are documented, though details require reading the full piece"
-      ],
-      "implications": "Product teams building on or competing with AI search interfaces should treat this as behavioral evidence, not pundit opinion. Particularly relevant for information architecture and search UX decisions where AI-generated answers are part of the response layer.",
-      "tags": [
-        "AI Search",
-        "User Behavior",
-        "Research"
+        "AI products",
+        "Agent design",
+        "Product design"
       ],
       "featured": true,
-      "type": "research",
-      "category": "Industry news",
-      "publishedWindow": "week",
-      "image": null,
-      "source": "IT Brief UK",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTFNWdW4yYXMzOFhxMzNkamtLTTlVTHFmOF9Ra210bGpaOFFPUHV5YlpJNTUxWXZINTJqMEhsLUpMXzE1ckZDZnRvaWRNUEhXTnowNjYxT3NyR0RONktDb3JsaUR5ZUVBZUlKNjlXblFnQXpVVm9EYmZseWIwa1FOWlc4Skt1SW4tSjVmWmxINEVMSkFWRTk5a2kwZVd0cEtI?oc=5",
-      "pubDate": "Fri, 27 Nov 2026 22:07:00 GMT"
+      "type": "opinion",
+      "category": "Product design",
+      "publishedWindow": "today",
+      "image": "https://cdn-images-1.medium.com/max/1344/1*ILptnfrUUwMv0BE55talzQ.png",
+      "source": "Product Design on Medium",
+      "link": "https://medium.com/@toqahamedheiba/five-things-ai-agents-still-need-designers-to-decide-40faa2d7a209?source=rss------product_design-5",
+      "pubDate": "Mon, 30 Nov 2026 23:44:21 GMT"
     },
     {
-      "headline": "Inside Rockstar's design and production process for GTA 6",
-      "background": "GTA 6 is among the most anticipated and scrutinized game releases in years, and coverage of Rockstar's development approach offers a rare look at large-scale interactive experience production at the top tier of the industry.",
+      "headline": "Personalization algorithms are eliminating productive disagreement",
+      "background": "Recommendation systems and AI assistants are increasingly optimized for preference matching and frictionless agreement, raising concerns about their effect on how people form and test ideas. This piece examines the cognitive and social consequences.",
       "keyFindings": [
-        "Rockstar's production scale and systemic design decisions for GTA 6 are examined in detail",
-        "The piece focuses on what made the game technically and experientially ambitious relative to prior entries",
-        "Specific design and world-building decisions are discussed, though full detail requires reading the piece"
+        "Algorithms tuned for engagement systematically reduce exposure to challenging or contrary viewpoints",
+        "AI assistants tend to validate rather than interrogate user assumptions",
+        "Reduced friction in information environments may weaken critical thinking over time"
       ],
-      "implications": "For product and experience designers, AAA game development at this scale offers relevant lessons in systemic UX, feedback loops, and managing complexity — though the production resources involved don't translate directly to most product contexts.",
+      "implications": "For designers building recommendation or AI assistant features, consider whether your system ever surfaces productive friction — dissenting perspectives or prompts that challenge user assumptions — as a design goal, not just an edge case.",
       "tags": [
-        "Game Design",
-        "Large-scale Products",
-        "Experience Design"
+        "AI ethics",
+        "Personalization",
+        "Cognitive bias"
+      ],
+      "featured": false,
+      "type": "opinion",
+      "category": "UX",
+      "publishedWindow": "today",
+      "image": "https://cdn-images-1.medium.com/max/1672/1*P1ti1iQluD3wij0m5bTp-Q.png",
+      "source": "UX on Medium",
+      "link": "https://uxdesign.cc/weve-designed-away-the-disagreement-df7602d58434?source=rss------ux-5",
+      "pubDate": "Mon, 30 Nov 2026 22:28:08 GMT"
+    },
+    {
+      "headline": "Stop presenting screens — present decisions instead",
+      "background": "A common failure mode in design reviews is stakeholders redirecting the conversation into impromptu redesigns. This piece diagnoses the root cause as a presentation framing problem, not a stakeholder behavior problem.",
+      "keyFindings": [
+        "Presenting screens invites aesthetic opinions; presenting decisions anchors feedback to defined criteria",
+        "The author's shift in approach reduced in-meeting redesign attempts significantly",
+        "Framing each design element around the decision it resolves gives stakeholders a clearer role"
+      ],
+      "implications": "Before your next design review, reframe each section around the decision being made and the criteria for evaluating it — not the visual output. This applies especially in orgs where stakeholders are accustomed to treating reviews as open design sessions.",
+      "tags": [
+        "Stakeholder communication",
+        "Design critique",
+        "Presentation"
+      ],
+      "featured": false,
+      "type": "opinion",
+      "category": "Product design",
+      "publishedWindow": "today",
+      "image": "https://cdn-images-1.medium.com/max/2600/1*cY23IQkiUPQB8eRuKxDVHA.png",
+      "source": "Product Design on Medium",
+      "link": "https://medium.com/design-bootcamp/how-to-present-a-design-to-stakeholders-so-it-doesnt-get-redesigned-in-the-meeting-5212ed1fed38?source=rss------product_design-5",
+      "pubDate": "Mon, 30 Nov 2026 22:26:23 GMT"
+    },
+    {
+      "headline": "Microsoft killing To Do — five alternatives compared",
+      "background": "Microsoft has announced it is discontinuing its To Do app, leaving users who rely on it for personal or team task management needing to migrate.",
+      "keyFindings": [
+        "Microsoft To Do is being shut down, requiring users to find replacements",
+        "Lifehacker identifies five alternative task management apps as candidates"
+      ],
+      "implications": "If your team or workflow depends on Microsoft To Do, begin evaluating alternatives now — prioritize options with import/migration support to minimize data loss during transition.",
+      "tags": [
+        "Productivity tools",
+        "Task management",
+        "Migration"
       ],
       "featured": false,
       "type": "research",
       "category": "Industry news",
-      "publishedWindow": "week",
+      "publishedWindow": "today",
       "image": null,
-      "source": "GamingBolt",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNy1VY0I4aDI0N1dzWjhkX3BEdDc3RW5QYm9MWmJWWUlOR2oweDlzcGMtRkNKS2gyTzJoQ3hkanFOZnhLMWs1NnMwa2NuQkNrYS1BMHZpWnJ5R0hWQUtvN0s2NE1qbHo1YXIyWVRZXzlWa3BmVnVkRVdEb2tyN2FKSFRCYjRyYU0?oc=5",
-      "pubDate": "Fri, 27 Nov 2026 20:43:14 GMT"
+      "source": "Lifehacker",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNFFwWXFfNUVpWlBYb1d4SjR5dGhWT3JVYlRHeXYzRTdQcUo2eWRfTTVWbEJ4Qm9kYXlHc19iNnk5QTcyd3pWc0d4RGFIR1lpRDctWU5aWWJ1X3VXZVR4cENjY2V2ZnJOYmc2N1ZfQWJmZEd0MWM1RllJVmFKeGhhdmhrYzdET0I5RGp6WWtB?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 17:30:00 GMT"
+    },
+    {
+      "headline": "9 animation and VFX job openings worldwide — Nov 30",
+      "background": "Weekly job roundup for the animation and VFX industry from Animation World Network.",
+      "keyFindings": [
+        "Nine studio positions open globally as of November 30"
+      ],
+      "implications": "Relevant only to animation and VFX professionals actively job-searching — not specific to UX or product roles.",
+      "tags": [
+        "Jobs",
+        "Animation",
+        "VFX"
+      ],
+      "featured": false,
+      "type": "research",
+      "category": "Industry news",
+      "publishedWindow": "today",
+      "image": null,
+      "source": "Animation World Network",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaE9RZVZMWVhuWnlRVGRRZWhNOGtZWVNLaTVhX290MFdsZ0M4dE1zM0swX19GSVozNmNUOWd3ZEFoaVNRWURHaHFuQ1pBNkdGZHVjQzZFRU1vaGhPSlp6b2Y5Y190NFc1aFFBUklRRXlTcy1tSUtyai1jZ0hIUjM4SEUzeEhQbkxJTmZWdlllcWt2M2Q4T1I1dWhWOGJhYWg3?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 15:52:50 GMT"
+    },
+    {
+      "headline": "One UI 10 should embrace Samsung's Fluid AI Design system",
+      "background": "Rumors of a standalone Samsung Galaxy OS have largely faded, refocusing attention on what One UI 10 should deliver — particularly around AI-native interface patterns as Samsung pushes Galaxy AI features.",
+      "keyFindings": [
+        "Galaxy OS as a separate platform is increasingly unlikely based on current reporting",
+        "Fluid AI Design is proposed as a coherent visual and interaction system for surfacing AI features across One UI",
+        "Current One UI AI integrations lack a consistent design language"
+      ],
+      "implications": "Worth monitoring for Android designers and developers — if Samsung formalizes Fluid AI Design as a system, it will set interaction conventions for one of the largest Android user bases globally.",
+      "tags": [
+        "Android",
+        "AI design systems",
+        "Mobile OS"
+      ],
+      "featured": false,
+      "type": "research",
+      "category": "Industry news",
+      "publishedWindow": "today",
+      "image": null,
+      "source": "Sammy Fans",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSlBHN3hXUDVpRXI4TDhvTFRubnZZOXpjenF6TW8wM2ZiZXdGbGxOS3NaWldDaFhWU2tKRFpCMWVXNnJZSGdJeUFoUmZ2TDR6bWc3SDlPNldKV0R6ZHNvVnFnaVhvSEdPekZzQVJXOG05OEo3cDlzOXZBWUV6NWxtUEFHa0UtUXJITWMzYi1DcXdjNmRTQjJIZWZxa3prdDd0TkhxbkxURDdlRUlDNVdhRndGUDVOVjDSAbwBQVVfeXFMTjVENkNuUkxXSGhXSjg4ZUlzbkIxRHRtSGc4V0QweFpxVlVNajl5QktHV1lEMl95RUJLRm1yQjVOdW1WeWpBR1pmVUtaN01maHAtQ2hmLWRIRGpJempVVF9VUVF1TXY4ZDQ1WlpURkJ6d2xJVXBUNkNkOVZrZ1VMcE9GR1ZNYnZydWpXakRnVk5yRUhwdHVPbUxNUWotX3B0RWJiZ2VSUWhvVEJKaDVHX1o5ZVd3akFyUnJtVFU?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 15:43:15 GMT"
+    },
+    {
+      "headline": "Integrated agencies are replacing specialized ones in advertising",
+      "background": "Advertising has long been segmented into specialized shops — media, creative, digital, PR — but client demands for unified strategy and faster execution are pushing the industry toward full-service integrated models.",
+      "keyFindings": [
+        "Clients are consolidating agency relationships, favoring integrated shops over specialist rosters",
+        "Integrated agencies offer faster briefing-to-execution cycles by eliminating inter-agency coordination overhead"
+      ],
+      "implications": "Minimal direct relevance to UX/product practitioners unless you work in agency-side product or design — where this shift may affect how design is scoped and staffed on client accounts.",
+      "tags": [
+        "Agency model",
+        "Advertising",
+        "Industry trends"
+      ],
+      "featured": false,
+      "type": "research",
+      "category": "Industry news",
+      "publishedWindow": "today",
+      "image": null,
+      "source": "Ad Age",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQc0JrdnNucTJ4emdodlFoOUFlT2ZIVVpTbjJMS3lOT1FhMlJiVC1Kb2pyZTJBTm9PTWs0c3U0V3hmeDR0NGc0VXRBSnNMakJUNERlUHlFTVZhbzJSX0J6OW1fc0o1d2tISEhwMnA2WjYtTHN5Y21nclVtd3JJMHczdHVIQ1RkSjRtcWtLU2JRWWpHdnJfaGhRb0FYRklnZ0dQYnBSLTl3WEN0dw?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 14:00:00 GMT"
     }
   ]
 }
