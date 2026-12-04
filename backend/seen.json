@@ -1,14 +1,4 @@
 [
-  "https://medium.com/@bartikyunuscan/apple-duo-and-the-dual-screen-paradigm-a-new-era-for-ui-ux-or-just-another-screen-392f6fa138bb?source=rss------ux-5",
-  "https://iamolchavan.medium.com/state-vs-geometry-the-two-things-your-ui-actually-cares-about-b036a3bf2bfd?source=rss------ux-5",
-  "https://medium.com/@hafeezolamide517/why-internal-applications-are-harder-to-design-than-they-look-944462faad1a?source=rss------product_design-5",
-  "https://gvanderloop.medium.com/what-airbus-taught-me-about-building-products-that-scale-6751fd4ef52e?source=rss------product_design-5",
-  "https://news.google.com/rss/articles/CBMieEFVX3lxTE93STRNRnctaGw1OWNVR29Mc0RBaC1FODUzUnpQWlVzRjlGS2YwTjdxVVpVSzFhUnVQTmk5WUlPZWdwLWNkNlhXU19vSzFvSXdtME5pR21URi1DY1hzQXppWUFEMkFqTXR6TjVQZ0lEZFVDSlhXVWJhdg?oc=5",
-  "https://news.google.com/rss/articles/CBMifEFVX3lxTE5ZRGRfS2g1US1DOHpXSnBTbFo0Ml91TXVHX2FQd0FvNEtselRZcW9sLTNvTThkOXZzUlBTVlc1dTNlTjlNVWRTZURCay1BRjdvZ3diTF8yTmhLUERTX3JuV2hwdThNWnZxMERnd2g0Y25tWlpHcWFKaTM5WF8?oc=5",
-  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMzRCU0M1M3RXVFVVM2FyNFRjUjhTSi1LRE9mZkFWWXlhay1NS20wWi1qanpDQk55SlJJeG1RVHJTLU05VVZPSnMyeWNVajVlTDY5ekZOemN6SlF4SlBWWlE3NnViLUxjTzFvQVlZcXRpb1ZTZHZJSy1PZVNzNTlqX0pwNTE4WjFG?oc=5",
-  "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNdlFkTnZybjU3ZE9sMXpZcWRLNnlMM09JakktTnMwMFZ1OF9oQ3M4QmlfanRpd2Y0emNKQXNPRElLT3NhYjlvdWtUazZjSFh0cEp3VHA5QjRuVzhPUHdnNFBTMlpOR2M4NHRsUlhZaHBMVnRSNkwwWXE5LTI4WW13V2cySTRRXzZiTzFRRFpXTUZybXBWRHhQazNaMjdrWnJ6akgtSXlfYlJjWDg1YlRYcTQ4cWtubEgwUTBSWEx3S2JiY1RtODI4d09DdHhSOUxhV3VrYV9Ka2t0X3Zfc3BGa3RUaw?oc=5",
-  "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOYnNldFN0VlhIMEtOSVVPdmVTMDJMaWl5aWNRU2tsbmhnWFF4MkJLcUx4dnVmNjh5eE5EcU5vQUh3ZExNMWxJdnpCUUg4OUZJTkhFS1BkSlhXS203UWJVbUdiNG8zNG5UN0hSUnJ3bmo5WWdsU0FtR3NiNlM2dVVUa0lTLVpoYzdfRnU1UF9iVTh5eFZla3k2UHlRWFF6ZXMzVHlpMmkzVHdzUGVFYUZIT0NyZzg1bzJBNk1LaUdFejgzazBoN3lvdU9TbjlmNDZLSVBkTThBOGtTdGdZZVE?oc=5",
-  "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdUFtdGtYWEJ5Z3lBT3B3OVpVUXpfQ1pOTEVQY0RJNzNaRjQzWGo3bnNjejIwZVBjWXNzclViMGVfUmJvT0VKck1LNXlpUlF2bWlzVjVWT29XemN4WVRheE5LdGxwRzBmU0lPVEJ5NEk3UnFPY1NPX1ZJNDhvX1RRNmcwcndacHFibmtfWmF3?oc=5",
   "https://medium.com/design-bootcamp/the-anti-ai-ui-playbook-stop-making-generic-saas-websites-3574489f2162?source=rss------product_design-5",
   "https://medium.com/@parvaneh.pouladzadeh/what-is-an-ai-agent-a-guide-to-how-agents-actually-work-2368dcd6dda5?source=rss------product_design-5",
   "https://medium.com/@abhishekdesilva/a-debugging-field-guide-for-wso2-api-managers-events-06f9265cb062?source=rss------product_design-5",
@@ -798,5 +788,15 @@
   "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQOG5yX2dhdmJRZnVEeXNqNmpjNmxDclhHalRLVWtaOWVrRFRiN0JJYlJMa09zcU9QQWVZUWM4X1BTQVVjaUJyQjF1UlpHazRKLUFHZUFZdk9EZ0FjNFk0REdYbW5Fd09TWDg0SXpqSy04ZVJ2aGRLSml4WThjdUFWU2NEaHQyYjk1bURpZEU2OGlfWTFIRzQySlJubzVua3pFRnZBbVFrSEtPLVhXR0xaMjFDU2NKSlc3Si1BeG0xdUlVc1c4WWhHUWRfeFVUM0VQNUgtYnNGMlQ2M2ptZFhoN0wwNEE4NmVIc0dGeGk2RkV5UWljcEE?oc=5",
   "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRGZhRm1yUW1BRHBLR0U3WGtiZ0FNamgxNGpFQ19FQnJ0NS02LUlCdjFBVUxoeXhvWmVkT1BHMHlmZ0VSOE1sZzNTOWV3N3hoLVFXdk9vNWhPM1NpUUh3QUxaVWNGWnhsNmota1V0R0kyR3lobU5XZXdjZTRCMWtmOFdxYmtpdXJjM1hnU1VRNnRzWENNMkNaakNINGpsNDdwOTlRSXlndmFBbFJ4aDJ1OUkzbmJ1dw?oc=5",
   "https://news.google.com/rss/articles/CBMidkFVX3lxTE9mclZxSWlfZjdaeFgwTXNRYUJrRjI3aWVPbUN5ZlNoOWRSQlQ3elF6WVBjZzczZGtab1FSVXc1MEQ0RUJoLXR1RzhoUWQteWdOUnhITFZTOTVjd1A0aHVDTUtweHRPa3ppSjVwYlc2aXVPbm5JTnc?oc=5",
-  "https://news.google.com/rss/articles/CBMipwFBVV95cUxQY05Vd1ltYTJPTGw3VnhlRFVsejBldElrdlVZTkYtQTMwTmdrcjNuRVBmOXpfZUw3QmRISFI3djA4dFN3cmRySVVPNzF0NFVyX3YzZ1cxdE0wQlpBSjRYcGhQSGE0MkRCTG5nSURNOEFIV1htN1pZbmxMa3pwT2s2YjhhdTR6VUlsbmVyUTQ3SmRRUGFVOF80UHQySGt0ZlpEY1NOSzdKcw?oc=5"
+  "https://news.google.com/rss/articles/CBMipwFBVV95cUxQY05Vd1ltYTJPTGw3VnhlRFVsejBldElrdlVZTkYtQTMwTmdrcjNuRVBmOXpfZUw3QmRISFI3djA4dFN3cmRySVVPNzF0NFVyX3YzZ1cxdE0wQlpBSjRYcGhQSGE0MkRCTG5nSURNOEFIV1htN1pZbmxMa3pwT2s2YjhhdTR6VUlsbmVyUTQ3SmRRUGFVOF80UHQySGt0ZlpEY1NOSzdKcw?oc=5",
+  "https://medium.com/@lkt.tinie.ux/the-brief-came-from-a-parent-the-problem-was-on-the-other-end-bf854a6f06a7?source=rss------ux_research-5",
+  "https://medium.com/@andreardz_26778/organization-systems-vs-navigation-systems-f7a70acefe82?source=rss------ux_research-5",
+  "https://discoveryleader.medium.com/good-design-starts-with-better-questions-what-i-learned-from-the-mom-test-30335c2328b7?source=rss------product_design-5",
+  "https://medium.com/@karenyalin/%E6%88%91%E5%85%AC%E9%96%8B%E4%BA%86-19-%E5%80%8B%E8%A8%AD%E8%A8%88%E5%B7%A5%E4%BD%9C%E6%B5%81%E7%A8%8B-skills-%E4%B8%80%E5%80%8B%E4%B8%80%E5%80%8B%E4%BB%8B%E7%B4%B9-%E9%99%84%E7%A4%BA%E7%AF%84%E5%9C%96-eb5d8c8c190c?source=rss------product_design-5",
+  "https://medium.com/@karenyalin/19-free-design-workflow-skills-for-ai-agents-explained-one-by-one-6bc819f5caa2?source=rss------product_design-5",
+  "https://medium.com/@LucyReedz/rage-taps-and-dead-taps-detecting-user-frustration-in-react-native-6e7bf3af42d0?source=rss------ux-5",
+  "https://www.nngroup.com/news/item/job-opening-senior-experience-designer-remote-full/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+  "https://www.nngroup.com/news/item/job-opening-senior-experience-designer-remote-us-b/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+  "https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/",
+  "https://smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/"
 ]

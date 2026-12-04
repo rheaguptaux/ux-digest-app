@@ -1,229 +1,232 @@
 {
-  "generatedAt": "2026-12-03T14:36:04.968Z",
+  "generatedAt": "2026-12-04T20:24:39.457Z",
   "items": [
     {
-      "headline": "Building AI Agents With Claude's Latest Autonomous Capabilities",
-      "background": "Anthropic's Claude models have recently expanded their tool-use and multi-step reasoning capabilities, pushing developers to rethink how agentic workflows are architected. Teams building on top of LLMs are increasingly moving from single-prompt interactions to chains of autonomous actions with real-world consequences.",
+      "headline": "Designing Special Ed Software When the Real User Is Hidden",
+      "background": "SaaS platforms for education are often scoped around the buyer — in this case a parent — while the actual end users (teachers, support staff, students) have entirely different needs. This piece documents a real project designing for special education in Vietnam, where that gap created fundamental design challenges.",
       "keyFindings": [
-        "Claude's newer models support more complex, multi-step task completion with reduced need for human checkpointing at each step.",
-        "The 'agents 2.0' framing signals a shift from prompt-chaining to genuinely autonomous task orchestration with tool access.",
-        "Agent reliability now depends heavily on how well developers define task boundaries and failure-handling logic, not just prompt quality."
+        "The brief came from a parent-stakeholder, but the core usability problems surfaced only when the design team engaged with teachers and therapists actually using the system",
+        "Special education contexts in Vietnam involve non-standardized workflows that generic SaaS patterns don't accommodate",
+        "Part 1 focuses on reframing the problem statement before any interface work began"
       ],
-      "implications": "Product teams integrating Claude-based agents need to invest in robust error states and fallback flows — autonomous agents that fail silently or partially complete tasks create worse UX than simpler linear tools. Most applicable to teams building internal tooling or workflow automation rather than consumer-facing features.",
+      "implications": "A reminder that the person commissioning a product and the person using it are often not the same — especially in education and healthcare SaaS. Research access to actual end users should be a precondition, not a bonus.",
       "tags": [
-        "AI agents",
-        "LLM integration",
-        "Product engineering"
+        "EdTech",
+        "Stakeholder Research",
+        "SaaS Design"
       ],
       "featured": false,
       "type": "opinion",
-      "category": "UX",
+      "category": "Research",
       "publishedWindow": "today",
-      "image": "https://cdn-images-1.medium.com/max/1802/1*Zf1lx3PKDld5PPpaWs3obA.png",
-      "source": "UX Planet - Medium",
-      "link": "https://uxplanet.org/claude-agents-2-0-how-to-build-the-new-generation-of-ai-agents-a037251e74b5?source=rss----819cc2aaeee0---4",
-      "pubDate": "Thu, 03 Dec 2026 14:24:05 GMT"
+      "image": "https://cdn-images-1.medium.com/max/2532/1*dzpIgvYro6QoIydk0i85Kg.jpeg",
+      "source": "UX Research on Medium",
+      "link": "https://medium.com/@lkt.tinie.ux/the-brief-came-from-a-parent-the-problem-was-on-the-other-end-bf854a6f06a7?source=rss------ux_research-5",
+      "pubDate": "Fri, 04 Dec 2026 20:00:36 GMT"
     },
     {
-      "headline": "7 Common App UX Mistakes That Drive Users Away",
-      "background": "App abandonment remains a persistent problem, with most apps losing the majority of users within the first week. Identifying the specific interaction and design patterns that trigger exits is a recurring challenge for mobile product teams.",
+      "headline": "Organization Systems and Navigation Systems Are Not the Same Thing",
+      "background": "Information architecture concepts are frequently conflated in practice, with designers and developers treating site navigation and content organization as interchangeable. This piece draws a direct line between the two as distinct IA components.",
       "keyFindings": [
-        "Frustrating exit or offboarding experiences are cited as a primary driver of app abandonment, not just poor onboarding.",
-        "The piece identifies friction in core task flows — not just aesthetics — as the leading cause of user drop-off.",
-        "Common culprits include unclear error states, forced account creation, and navigation patterns that don't match user mental models."
+        "Organization systems define how content is categorized and grouped (e.g., by topic, task, audience)",
+        "Navigation systems are the UI mechanisms that let users move through those categories — they depend on organization systems but are not identical to them",
+        "Confusing the two leads to navigation structures that reflect internal logic rather than user mental models"
       ],
-      "implications": "The snippet is thin and the source (Skill Stuff) is not a primary research outlet, so treat this as a checklist prompt rather than an evidence-based guide. More useful as a heuristic review framework than a source of original insight.",
+      "implications": "Useful grounding for designers doing IA work or audits. If your navigation feels off but you can't pinpoint why, check whether the organization logic was defined first or whether nav was built ad hoc.",
       "tags": [
-        "Mobile UX",
-        "Retention",
-        "Usability"
+        "Information Architecture",
+        "Navigation Design"
       ],
       "featured": false,
       "type": "opinion",
-      "category": "UX",
+      "category": "Research",
       "publishedWindow": "today",
-      "image": "https://cdn-images-1.medium.com/max/1672/1*g50e6PxML9fcMDcxmeBnPg.png",
-      "source": "UX on Medium",
-      "link": "https://medium.com/skillstuff/7-ux-mistakes-that-make-users-leave-your-app-cdb1500d236b?source=rss------ux-5",
-      "pubDate": "Thu, 03 Dec 2026 14:16:32 GMT"
+      "image": "https://cdn-images-1.medium.com/max/1600/1*zklw60gXTJycsutb6gbkjQ.png",
+      "source": "UX Research on Medium",
+      "link": "https://medium.com/@andreardz_26778/organization-systems-vs-navigation-systems-f7a70acefe82?source=rss------ux_research-5",
+      "pubDate": "Fri, 04 Dec 2026 19:52:26 GMT"
     },
     {
-      "headline": "Polished AI Output Is Making Teams Stop Thinking Critically",
-      "background": "As AI writing assistants become standard in professional workflows, there's a growing concern that the apparent quality of AI-generated summaries and drafts is bypassing the critical review they warrant. This is particularly acute in stakeholder communication and project documentation.",
+      "headline": "The Mom Test Applied: Stop Pitching, Start Listening",
+      "background": "Rob Fitzpatrick's The Mom Test is a well-known framework for conducting user interviews without leading witnesses, but designers frequently default to validation-seeking questions rather than exploratory ones. This piece applies its principles to design research practice.",
       "keyFindings": [
-        "Well-formatted, confident-sounding AI output triggers rubber-stamping behavior — people approve it faster precisely because it looks finished.",
-        "AI summaries of stakeholder notes can silently omit dissenting views or nuance, presenting a false consensus that gets forwarded as fact.",
-        "The problem is structural: the same polish that makes AI output useful also suppresses the skepticism that catches errors."
+        "The core Mom Test rule: ask about past behavior, not hypothetical future behavior or opinions about your idea",
+        "Designers tend to frame questions around their proposed solutions, which biases responses toward confirmation",
+        "Reframing questions around users' actual past experiences surfaces problems the design team hadn't anticipated"
       ],
-      "implications": "Teams using AI to synthesize meeting notes, research findings, or decision rationale should establish explicit review checkpoints that treat AI drafts as first-draft raw material — not near-final output. Particularly important in discovery and stakeholder alignment phases where miscaptured nuance has downstream design consequences.",
+      "implications": "Directly applicable to any designer writing interview guides. Before fielding a research script, audit each question: does it ask what someone would do, or what they have done?",
       "tags": [
-        "AI tools",
-        "Decision-making",
-        "Collaboration"
-      ],
-      "featured": true,
-      "type": "opinion",
-      "category": "UX",
-      "publishedWindow": "today",
-      "image": "https://cdn-images-1.medium.com/max/1264/1*eEeiA1MzYJIV9CNn9zerGw.jpeg",
-      "source": "UX on Medium",
-      "link": "https://medium.com/@victoryocco/the-looks-good-trap-why-polished-ai-drafts-invite-rubber-stamping-9d2e2f3a0ab9?source=rss------ux-5",
-      "pubDate": "Thu, 03 Dec 2026 14:01:02 GMT"
-    },
-    {
-      "headline": "Apple Announces 2026 App Store Award Winners",
-      "background": "Apple's annual App Store Awards recognize apps and games across design, innovation, and cultural impact categories. The awards have historically surfaced design and interaction patterns that Apple considers exemplary, making them a loose signal of platform design direction.",
-      "keyFindings": [
-        "Winners span multiple categories including apps, games, and cultural impact, covering both iPhone and other Apple platforms.",
-        "The 2026 cohort reflects Apple's current editorial priorities, though specific winners and their distinguishing design features are not detailed in the snippet.",
-        "App Store Awards visibility can significantly affect download volume and developer credibility."
-      ],
-      "implications": "Worth reviewing the actual winner list on 9to5Mac or Apple's site — awarded apps often demonstrate interaction patterns or accessibility implementations worth studying. Limited actionability from the snippet alone.",
-      "tags": [
-        "App design",
-        "Mobile",
-        "Apple platform"
-      ],
-      "featured": false,
-      "type": "research",
-      "category": "Industry news",
-      "publishedWindow": "today",
-      "image": null,
-      "source": "9to5Mac",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA1ZDUyRkotcWZsUmJCVzhlYzFDcFBZdDFnTzFYVkpWWTJxT3BzZzN2LTczQWdOWTR1TzFlc2ZtZkw3bjF2SXY3V3hlMVhtUHctMTNYa0tQajg2a1JZQ19kdlFYUzJ1UDEzSU5veEJR?oc=5",
-      "pubDate": "Thu, 03 Dec 2026 14:00:00 GMT"
-    },
-    {
-      "headline": "Essay on the Psychology of How Decisions Actually Begin",
-      "background": "Decision-making is a core subject in UX and behavioral design, but most frameworks focus on the moment of choice rather than the conditions that precede it. This Medium essay appears to examine the pre-decisional phase of choosing.",
-      "keyFindings": [
-        "The central claim is that choosing rarely originates with a conscious act of deliberation — context and prior states shape decisions before awareness kicks in.",
-        "The piece is philosophical in framing rather than research-driven, based on the available snippet.",
-        "No specific frameworks, studies, or data points are surfaced in the excerpt."
-      ],
-      "implications": "Insufficient information to assess applicability. The premise is relevant to choice architecture and defaults design, but without reading the full piece, there's no basis for concrete recommendation. Low priority relative to other items in this batch.",
-      "tags": [
-        "Decision-making",
-        "Behavioral design"
+        "User Research",
+        "Interviewing",
+        "Discovery"
       ],
       "featured": false,
       "type": "opinion",
       "category": "Product design",
       "publishedWindow": "today",
-      "image": "https://cdn-images-1.medium.com/max/2268/0*zsbA1Ip20Xs9YzIF",
+      "image": "https://cdn-images-1.medium.com/max/2600/0*tmqvkXKxDFYkkDm_",
       "source": "Product Design on Medium",
-      "link": "https://carolinadotexe.medium.com/the-decision-836818f16e1b?source=rss------product_design-5",
-      "pubDate": "Thu, 03 Dec 2026 13:43:36 GMT"
+      "link": "https://discoveryleader.medium.com/good-design-starts-with-better-questions-what-i-learned-from-the-mom-test-30335c2328b7?source=rss------product_design-5",
+      "pubDate": "Fri, 04 Dec 2026 19:07:24 GMT"
     },
     {
-      "headline": "MICA Promotes Creativity and Innovation Opportunities — No Detail Given",
-      "background": "Maryland Institute College of Art periodically publishes content around design education and creative career pathways. This snippet provides no substantive detail about a specific program, initiative, or finding.",
+      "headline": "19 Free AI Agent Workflow Skills for Design Work — With Examples",
+      "background": "As AI coding and design agents become more capable, the bottleneck is shifting from what agents can do to how well they're instructed. This piece (Chinese-language original) documents a set of 19 reusable workflow prompts for design tasks, published free on GitHub.",
       "keyFindings": [
-        "No concrete claims, data, or findings are present in the available snippet.",
-        "Content appears to be institutional promotional material rather than reportage or research.",
-        "Not actionable for a professional UX/product audience without full article access."
+        "19 structured workflow 'skills' cover tasks including design spec review, accessibility checking, and safe Figma variable editing",
+        "The workflows are written to coordinate handoffs between multiple AI agents, not just single-prompt tasks",
+        "All 19 are open-source and available on GitHub at no cost"
       ],
-      "implications": "Not relevant to include in a professional reference digest without substantive content. Recommend excluding from the feed unless the full article contains specific research or program details.",
+      "implications": "Directly useful for designers experimenting with AI agents in their toolchain. The structured, task-specific format is more reliable than general prompts — worth reviewing even if you adapt rather than adopt them wholesale.",
       "tags": [
-        "Design education"
+        "AI Tools",
+        "Design Workflow",
+        "Figma"
+      ],
+      "featured": true,
+      "type": "opinion",
+      "category": "Product design",
+      "publishedWindow": "today",
+      "image": "https://cdn-images-1.medium.com/max/1440/0*hEeEoTTNOu4ihVTw.png",
+      "source": "Product Design on Medium",
+      "link": "https://medium.com/@karenyalin/%E6%88%91%E5%85%AC%E9%96%8B%E4%BA%86-19-%E5%80%8B%E8%A8%AD%E8%A8%88%E5%B7%A5%E4%BD%9C%E6%B5%81%E7%A8%8B-skills-%E4%B8%80%E5%80%8B%E4%B8%80%E5%80%8B%E4%BB%8B%E7%B4%B9-%E9%99%84%E7%A4%BA%E7%AF%84%E5%9C%96-eb5d8c8c190c?source=rss------product_design-5",
+      "pubDate": "Fri, 04 Dec 2026 19:06:02 GMT"
+    },
+    {
+      "headline": "19 Free AI Agent Workflow Skills for Design Work — With Examples",
+      "background": "As AI coding and design agents become more capable, the bottleneck is shifting from what agents can do to how well they're instructed. This is the English-language version of the same piece documenting 19 reusable workflow prompts for design tasks, published free on GitHub.",
+      "keyFindings": [
+        "Workflows cover screen-vs-spec review, accessibility auditing, and Figma variable editing without breaking component structures",
+        "The system is designed for multi-agent coordination, with explicit handoff logic between agents",
+        "Available free on GitHub with annotated examples for each of the 19 skills"
+      ],
+      "implications": "Directly useful for designers experimenting with AI agents in their toolchain. The structured, task-specific format is more reliable than general prompts — worth reviewing even if you adapt rather than adopt them wholesale.",
+      "tags": [
+        "AI Tools",
+        "Design Workflow",
+        "Figma"
+      ],
+      "featured": true,
+      "type": "opinion",
+      "category": "Product design",
+      "publishedWindow": "today",
+      "image": "https://cdn-images-1.medium.com/max/1440/0*PeQX0Kk5GksyFa7E.png",
+      "source": "Product Design on Medium",
+      "link": "https://medium.com/@karenyalin/19-free-design-workflow-skills-for-ai-agents-explained-one-by-one-6bc819f5caa2?source=rss------product_design-5",
+      "pubDate": "Fri, 04 Dec 2026 19:04:30 GMT"
+    },
+    {
+      "headline": "Detecting Rage Taps and Dead Taps in React Native",
+      "background": "Standard mobile analytics track whether a UI element was tapped, but they don't capture tap frequency or failed interactions — meaning frustrated users are invisible in most dashboards. This piece addresses how to instrument React Native apps to detect these frustration signals.",
+      "keyFindings": [
+        "Rage taps (multiple rapid taps on one element) and dead taps (taps on non-interactive areas) are reliable behavioral indicators of user frustration",
+        "Standard analytics platforms like Firebase don't capture these patterns out of the box — custom instrumentation is required",
+        "The piece provides React Native implementation patterns for detecting and logging both signal types"
+      ],
+      "implications": "Relevant for any mobile product team relying solely on conversion or tap-count metrics. Adding frustration-signal detection can surface UX problems that A/B tests and funnels miss entirely.",
+      "tags": [
+        "Mobile UX",
+        "React Native",
+        "Analytics"
+      ],
+      "featured": false,
+      "type": "opinion",
+      "category": "UX",
+      "publishedWindow": "today",
+      "image": null,
+      "source": "UX on Medium",
+      "link": "https://medium.com/@LucyReedz/rage-taps-and-dead-taps-detecting-user-frustration-in-react-native-6e7bf3af42d0?source=rss------ux-5",
+      "pubDate": "Fri, 04 Dec 2026 19:01:01 GMT"
+    },
+    {
+      "headline": "NN/g Hiring Senior Experience Designer — EU Remote",
+      "background": "Nielsen Norman Group has posted an open role for a Senior Experience Designer to lead UX for nngroup.com, mentor internal designers, and teach a live online course. The role is fully remote and restricted to EU-based applicants.",
+      "keyFindings": [
+        "Role covers nngroup.com UX ownership, internal design mentorship, and live course instruction",
+        "Fully remote, Europe-based only",
+        "Application deadline is December 18, 2026"
+      ],
+      "implications": "A rare senior UX role at one of the field's most established research organizations. Scope includes both hands-on product work and education, so it suits someone with teaching or mentorship experience alongside practice.",
+      "tags": [
+        "Jobs",
+        "Senior UX",
+        "Remote Work"
       ],
       "featured": false,
       "type": "research",
-      "category": "Industry news",
-      "publishedWindow": "today",
+      "category": "Research",
+      "publishedWindow": "week",
       "image": null,
-      "source": "Maryland Institute College of Art",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcUk3SHI3blRINDhVWWlCdTRkcHBxYU45ZWM5eldyaE1Sb2RVdDZ4OHFRMUt6VU1nRFFtd3BMZkpDbUZzdGotd1J6Y3pyUWRWdU1vbThJOG5CME5rY05RaDhfX1V4Q3lJVi1yUkVHNDhrQjRZU1ZOS1BudU8zMmFKLU8xbE5SZHNJT3JKbS1EUWY1OC00?oc=5",
-      "pubDate": "Thu, 03 Dec 2026 13:43:33 GMT"
+      "source": "NN/g latest articles and announcements",
+      "link": "https://www.nngroup.com/news/item/job-opening-senior-experience-designer-remote-full/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+      "pubDate": "Wed, 02 Dec 2026 14:56:43 +0000"
     },
     {
-      "headline": "IIT Guwahati Reports 10% Placement Growth for 2027 Cohort",
-      "background": "Indian Institutes of Technology publish annual placement statistics that are closely watched as indicators of tech hiring trends in the Indian market. IIT Guwahati's 2027 figures show continued demand despite broader global tech hiring uncertainty.",
+      "headline": "NN/g Hiring Senior Experience Designer — US Remote",
+      "background": "Nielsen Norman Group has posted an open role for a Senior Experience Designer to lead UX for nngroup.com, mentor internal designers, and teach a live online course. The role is fully remote and restricted to US-based applicants.",
       "keyFindings": [
-        "850+ job offers were extended by 135 companies, with 721 students placed — a 10% year-over-year growth.",
-        "135 recruiting companies signals broad demand across sectors, not concentration in a single employer or industry.",
-        "No UX or design-specific placement data is surfaced in the snippet."
+        "Role covers nngroup.com UX ownership, internal design mentorship, and live course instruction",
+        "Fully remote, US-based only",
+        "Application deadline is December 18, 2026"
       ],
-      "implications": "Marginally relevant to the core audience. Of possible interest to those tracking tech talent pipelines in South Asia or making hiring decisions in that market. Not a UX/product design story.",
+      "implications": "A rare senior UX role at one of the field's most established research organizations. Scope includes both hands-on product work and education, so it suits someone with teaching or mentorship experience alongside practice.",
       "tags": [
-        "Tech hiring",
-        "Education"
+        "Jobs",
+        "Senior UX",
+        "Remote Work"
       ],
       "featured": false,
       "type": "research",
-      "category": "Industry news",
-      "publishedWindow": "today",
+      "category": "Research",
+      "publishedWindow": "week",
       "image": null,
-      "source": "Education Times",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQOG5yX2dhdmJRZnVEeXNqNmpjNmxDclhHalRLVWtaOWVrRFRiN0JJYlJMa09zcU9QQWVZUWM4X1BTQVVjaUJyQjF1UlpHazRKLUFHZUFZdk9EZ0FjNFk0REdYbW5Fd09TWDg0SXpqSy04ZVJ2aGRLSml4WThjdUFWU2NEaHQyYjk1bURpZEU2OGlfWTFIRzQySlJubzVua3pFRnZBbVFrSEtPLVhXR0xaMjFDU2NKSlc3Si1BeG0xdUlVc1c4WWhHUWRfeFVUM0VQNUgtYnNGMlQ2M2ptZFhoN0wwNEE4NmVIc0dGeGk2RkV5UWljcEE?oc=5",
-      "pubDate": "Thu, 03 Dec 2026 12:16:00 GMT"
+      "source": "NN/g latest articles and announcements",
+      "link": "https://www.nngroup.com/news/item/job-opening-senior-experience-designer-remote-us-b/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+      "pubDate": "Wed, 02 Dec 2026 14:42:28 +0000"
     },
     {
-      "headline": "Trust Signals Are Critical to Credibility in Academic Publishing",
-      "background": "The scholarly publishing industry has faced mounting credibility challenges from predatory journals and AI-generated content. STM (Scientific, Technical, Medical) publishers commissioned research into what trust signals readers and researchers actually rely on when evaluating publication credibility.",
+      "headline": "Build a Cross-Browser Testing Checklist That Actually Holds Up",
+      "background": "Cross-browser compatibility issues remain a persistent source of production bugs, but most teams lack a systematic testing process and instead rely on ad hoc checks or post-release bug reports. This piece documents a practical checklist built from real release failures.",
       "keyFindings": [
-        "Trust signals — such as peer review badges, publisher branding, and DOI presence — measurably affect whether researchers engage with or cite a publication.",
-        "The STM study treats trust as a design and information architecture problem, not purely an editorial one.",
-        "Findings have direct parallels to how credibility cues function in content-heavy product and information design contexts beyond academia."
+        "The checklist covers layout rendering, JavaScript behavior, CSS feature support, and form functionality across browser targets",
+        "Automation hooks are included for integrating checks into CI/CD pipelines on every release",
+        "The approach is informed by documented production failures, not theoretical coverage — edge cases come from real incidents"
       ],
-      "implications": "Directly applicable to teams designing content platforms, data dashboards, or any product where source credibility affects user behavior. The finding that visible trust signals change engagement — not just perception — is worth factoring into information hierarchy decisions.",
+      "implications": "Useful for any front-end or QA team that's been burned by browser-specific bugs. The automation guidance makes this more than a manual checklist — it's a starting point for systematic regression coverage.",
       "tags": [
-        "Content design",
-        "Trust",
-        "Information architecture"
+        "Front-End Development",
+        "Testing",
+        "Cross-Browser"
       ],
       "featured": false,
       "type": "research",
-      "category": "Industry news",
-      "publishedWindow": "today",
-      "image": null,
-      "source": "Research Information",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRGZhRm1yUW1BRHBLR0U3WGtiZ0FNamgxNGpFQ19FQnJ0NS02LUlCdjFBVUxoeXhvWmVkT1BHMHlmZ0VSOE1sZzNTOWV3N3hoLVFXdk9vNWhPM1NpUUh3QUxaVWNGWnhsNmota1V0R0kyR3lobU5XZXdjZTRCMWtmOFdxYmtpdXJjM1hnU1VRNnRzWENNMkNaakNINGpsNDdwOTlRSXlndmFBbFJ4aDJ1OUkzbmJ1dw?oc=5",
-      "pubDate": "Thu, 03 Dec 2026 10:13:50 GMT"
+      "category": "Design & dev",
+      "publishedWindow": "week",
+      "image": "http://files.smashing.media/articles/building-personal-cross-browser-testing-checklist/building-personal-cross-browser-testing-checklist.jpg",
+      "source": "Articles on Smashing Magazine — For Web Designers And Developers",
+      "link": "https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/",
+      "pubDate": "Tue, 01 Dec 2026 10:00:00 GMT"
     },
     {
-      "headline": "High-Paying UK Roles With Work-Life Balance and No Degree Required",
-      "background": "Ongoing debate around degree requirements in tech and adjacent fields has intensified as companies reassess credentialism. UK-focused outlets have been covering the expansion of well-compensated roles accessible without formal degrees.",
+      "headline": "December 2026 Desktop Wallpaper Collection",
+      "background": "Smashing Magazine's regular seasonal wallpaper roundup, this edition covering December 2026 and the holiday season.",
       "keyFindings": [
-        "Roles cited pay up to £87,000 and are described as offering strong work-life balance — specific roles not detailed in the snippet.",
-        "The piece is sourced from The Sun, a mass-market UK tabloid, not a specialist careers or industry outlet.",
-        "No UX, product, or tech-specific role data is identifiable from the available excerpt."
+        "Collection of desktop wallpapers for December 2026",
+        "Available for download in multiple resolutions"
       ],
-      "implications": "Not relevant for a professional UX/product reference digest. Source and framing are not aligned with the audience's information needs.",
+      "implications": "No actionable product or UX relevance. Seasonal content only.",
       "tags": [
-        "Careers"
+        "Design Resources",
+        "Wallpapers"
       ],
       "featured": false,
       "type": "research",
-      "category": "Industry news",
-      "publishedWindow": "today",
-      "image": null,
-      "source": "The Sun",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9mclZxSWlfZjdaeFgwTXNRYUJrRjI3aWVPbUN5ZlNoOWRSQlQ3elF6WVBjZzczZGtab1FSVXc1MEQ0RUJoLXR1RzhoUWQteWdOUnhITFZTOTVjd1A0aHVDTUtweHRPa3ppSjVwYlc2aXVPbm5JTnc?oc=5",
-      "pubDate": "Thu, 03 Dec 2026 09:44:00 GMT"
-    },
-    {
-      "headline": "Edraak Launches Tech Training Program for 450 Jordanian and Syrian Youth",
-      "background": "Edraak is an Arabic-language MOOC platform that has increasingly focused on workforce development in MENA. This program targets displaced and underserved youth populations in Jordan and Syria, addressing the region's digital skills gap.",
-      "keyFindings": [
-        "The program targets 450 participants from Jordanian and Syrian youth populations, combining tech skills with career development.",
-        "Edraak's platform focus on Arabic-language delivery addresses a persistent accessibility gap in tech education for the MENA region.",
-        "No curriculum specifics, tech stack focus areas, or outcome metrics are detailed in the snippet."
-      ],
-      "implications": "Relevant context for UX practitioners and product teams working on localization, accessibility, or digital inclusion in the MENA region. Not broadly actionable without further program detail.",
-      "tags": [
-        "Digital inclusion",
-        "Tech education",
-        "MENA"
-      ],
-      "featured": false,
-      "type": "research",
-      "category": "Industry news",
-      "publishedWindow": "today",
-      "image": null,
-      "source": "وكالة الانباء الاردنية",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQY05Vd1ltYTJPTGw3VnhlRFVsejBldElrdlVZTkYtQTMwTmdrcjNuRVBmOXpfZUw3QmRISFI3djA4dFN3cmRySVVPNzF0NFVyX3YzZ1cxdE0wQlpBSjRYcGhQSGE0MkRCTG5nSURNOEFIV1htN1pZbmxMa3pwT2s2YjhhdTR6VUlsbmVyUTQ3SmRRUGFVOF80UHQySGt0ZlpEY1NOSzdKcw?oc=5",
-      "pubDate": "Thu, 03 Dec 2026 09:40:56 GMT"
+      "category": "Design & dev",
+      "publishedWindow": "week",
+      "image": "http://archive.smashing.media/assets/344dbf88-fdf9-42bb-adb4-46f01eedd629/a6b9bd64-491c-4be4-bb3e-0295fea6f0c6/dec-19-dear-moon-merry-christmas-preview-opt.png",
+      "source": "Articles on Smashing Magazine — For Web Designers And Developers",
+      "link": "https://smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/",
+      "pubDate": "Mon, 30 Nov 2026 10:00:00 GMT"
     }
   ]
 }
