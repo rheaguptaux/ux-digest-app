@@ -1,14 +1,4 @@
 [
-  "https://medium.com/design-bootcamp/the-anti-ai-ui-playbook-stop-making-generic-saas-websites-3574489f2162?source=rss------product_design-5",
-  "https://medium.com/@parvaneh.pouladzadeh/what-is-an-ai-agent-a-guide-to-how-agents-actually-work-2368dcd6dda5?source=rss------product_design-5",
-  "https://medium.com/@abhishekdesilva/a-debugging-field-guide-for-wso2-api-managers-events-06f9265cb062?source=rss------product_design-5",
-  "https://medium.com/@andy.a.g/airbnb-was-making-200-a-week-when-its-founders-flew-to-new-york-with-a-rented-camera-f505166ba682?source=rss------ux-5",
-  "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPSTRhdXNRQjlzMlFaU0piNVdHQjl3ZGhWUVo0VUhKM1RuU2xDZl9YbzZxZ0IzdUhXRXFwNzRNNnVjR1h0UTFWR0pDRnIzMXNWM3ZVYTJGeGFXckNJWW5GaVhtRktYX2VtcFQtcWRnN0NuR1NZMjZvN1FpSFRwYzllV1FVNThhNHBPWDhBSUJBbEo2QmhMd3JVT1EwUHRLanNiOHBqNi1lSElneFJBUUtZbzBUTTJGRXhGZV9SbTVXdUs2ZTdaNUhPTUV1RDAwUlduS1VpUGdLYXpuUW45V2djVjVvbjZkTVNZXzdlXzVyUUxVaTJyVkpNeHJVUVZtek0?oc=5",
-  "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMG9qQlRiM0FVOEZvWGsxbGtuM3o4bGVXcFppeHctV21ucm9iYktkdnJaUmdIVUlWRWdwX0o5aWZBTmtiYlJaR05wVEVCN1ZiN1Q2NlgxYlZXYjBDQmtGaUFiU0Jlak83X201MmFYMllWaFRQckZENjB5OW1kb2MxajNWV1ZPRmsxbVR6MHVONVI5V1h0Zkl4YmdQX2Jma09Fa1MwX3RWMVNGSi1YeGJNRGRuV2lGZw?oc=5",
-  "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNQlFjQjdJUXpPcUhLZkRWVnNXRlFXN0V4ZmNuMGk1dDdzd3drMnpUOVBKMVlPZWppQ0hWS0gtUWhBREIzNldIX01rWklSY0V2c0M1TG5zQURsLURWSHVQRDNSbzh1SnJ2eGQyWVNpbUhqV1NmY0s1aEtiMGZkQTMxNWtPdEFUWW5tcVM2RGpQaW1VWDdZcDJtODlXWHFiSTJ6Szg3OHF1Wm85enhhbXU2ZjFqWXZsUkNRX0VlTFBkbzBVU2dtRVlNVGpvem1yZVJzZ0loTDg2RkNRRHpHVFVBNEdKYXI5UXh0U0dpcA?oc=5",
-  "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPR0dIcjRpTTN4SGxmOERfUDBLMEhneEVDSjZmaHJ1b2h3WUpkdGFVYV9lUWtLNzdvV3I5bWZtVVJub0hoVm5jc0JBdFpnM2hxRWhDVUx1cm9pMjFKcWQ1d2dNWkpUQ09OLTduclVyVW5LbzcyUlZhZUpJSF94VHFENWp6VzVPUjVFMWNZOVp0ODUwVFdYWWxWM1R2bkF5dll3cV9VbmNTYXhPa2ktQWNya2tOVVhlTlY1N0V5b0FWOUhGRzRfcDZob0JrczlSU3c3NzE3N0ZKZUJqM28?oc=5",
-  "https://news.google.com/rss/articles/CBMikwFBVV95cUxOV3NobXdzN29DbFV3VFhJQnV3ejJ5TlpNUGt4M2lpU3RtdWZyUTNTak1tbGppdXhadFFHdzhiLVRDRDJRSFVpQkNVaEVKdXhuTHN2UnhiMkFXSmd0Q0F0MEZMLXhBb1JCZl9IRlhxQUdvejhHVTlBUWlyYzBWaWV6ZWxQQmVQNmdaaUE4ckxwakZ5R2c?oc=5",
-  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWEVZRWlOX0VMc3pocVVqZnR0V3VFQ0cxejJMOTFfMkdaU05TLXNIR1B2TWduenMyN3lyLWxPb05INWJxME9HYUNDR1JSaE9OVEdZMFJXb0FROVN0ci1nT3Rfell0NDRNUTNMeG5VbzY3QzlRd28wZ0d0R2RIZnluRndUMEl0Q3QyS2VSWHZMbFNQcHBUdnNTMVJ6dlVuOXg3bXJwTXNPUXhKVjg?oc=5",
   "https://news.google.com/rss/articles/CBMie0FVX3lxTE83Wm03M0p2ZDN6R1BiSlYzcXVCaDU4YVZSVHdYczQxUkc4NElENW51VGpIUXJ4ZndBc2I5Q21JUkN3S3h5WTBtelNidVR4OVNlbGpsMl8ySnJ5MnNMd1FBOV82RHRZcUhaQ2hiZ1Q1ZWo0WW1zNHpaNFY1bw?oc=5",
   "https://amyxamanda.medium.com/the-middle-perspective-a-designers-view-cbba1c918102?source=rss------ux-5",
   "https://hoomanstudio.medium.com/why-openai-anthropic-and-cognition-all-bet-on-desktop-first-357dd3c87985?source=rss------product_design-5",
@@ -798,5 +788,15 @@
   "https://www.nngroup.com/news/item/job-opening-senior-experience-designer-remote-full/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
   "https://www.nngroup.com/news/item/job-opening-senior-experience-designer-remote-us-b/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
   "https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/",
-  "https://smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/"
+  "https://smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/",
+  "https://medium.com/@mohamedwalled/designing-one-design-system-for-rtl-and-ltr-where-mirroring-breaks-636d5365550c?source=rss------product_design-5",
+  "https://medium.com/@esraa.ux.ui/i-rebuilt-every-case-study-on-my-behance-dc50d0b362b4?source=rss------product_design-5",
+  "https://medium.com/write-a-catalyst/what-ai-unlocks-faster-further-or-afresh-2fb0c81bb09c?source=rss------product_design-5",
+  "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZ1hkTHFESl9RMWp2RERac2ZNNWl4Y2w5d2ZBWVM3c0xTaGhtdU1rY3RtaFR0REhhSFRkbTYwU2loWkx6ODRhRWFHcXFwSUx4RHBqdk5TeExob1oyTWhfZjd6eFdrX0lQWUR2TG91eW1VcEVhS2paUWtONHA5QVo5NGFtVXF0VmpqNVlneENhUEhQTDZ6?oc=5",
+  "https://news.google.com/rss/articles/CBMinAFBVV95cUxNd1BkTmZkcmJISHQzYzZCS0ViTGlnWXFQemM5ampwLUlFbWVFd1ZrWDlGWklHVV9GaURnVDVPWm4yWjdBVjEzZG1ITF8yazFqOU5MOVYzenhPRl9XcUhIZEJydnVMT1lLVEM4MEVwR1BJbXQtZEQ3SWtUamptUERIeTUtV2FoSWNYVlRNMHc2X0o3VHdDMjFDem1NaGk?oc=5",
+  "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZWpmcENrOVN1Z2txSkxnRml0V1lBczEtYVd4MTl2WjVTWk55LVpRUnEyeFBsY2FZREhBMGlxUmdJcVBRZkw2X2h0dktpUG1EQ3hob2VzeEZ2cTh1LXpOU1RyTC1Wc21YaFQ2OHNaY1c5WU1rTnplbkJGQVVNb2hTeXBNUFkwTEVUTlVGMGZNX3l1cGwyTTRLSVlWWnQzS2xQQXc5aTVQSQ?oc=5",
+  "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSEtzdFI2RV94cTUwbmZuWTJlTmlJSEkwTDJYVUZBT3lfSEpYTV9oOWw0OTdVUUxITS1PelZtMmt0RlZCR1pBYVoxQ21kUFNLSkJzVGc3aUF2VlBicXBla18tQ1dCa1lHVDV5VmJuMzhlTWhpVXBJYmtseXdlTXBrTm82UzJQWjJPMkExN2hoOA?oc=5",
+  "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeEpjTlpIV2dWcFV6dm5aVGwzbHlGWTdPMUlWRm9HanZlTlZtSXlmaktoaGxwTjQ3YjV2d2tlZGZQU2RFQlY2dV9CNkFYU2tPUjF0emV1b3p1dGZhRnV3SnJoU3lmMVpHVHpOUXB0dlIzVGxrNTYyLVI0NkZidU15MFh5aHYtYXc?oc=5",
+  "https://news.google.com/rss/articles/CBMimgFBVV95cUxNS0VnNVM0UlpxLUp2UUN5SFRjc2ItaXZhM3VvUVJoTldXYUVfYWZIS1ZJWEJSVklZVGxvYVAyUEM2c2Y2OTNQX1RrRVFscmVOR19wRTkweERTbXJMU3NNd0d6dmNkeWVtOUpTS0N0bFdheHFMdklMLVcyZGp6RElIZEFVVnVUMGp5X2h3d1FhMi1zRnhnbmE3cW5B?oc=5",
+  "https://medium.com/flux-it-thoughts/the-value-behind-data-how-metrics-guide-product-development-bdb85ca556b0?source=rss------product_design-5"
 ]

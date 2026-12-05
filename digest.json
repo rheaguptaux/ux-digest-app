@@ -1,232 +1,234 @@
 {
-  "generatedAt": "2026-12-04T20:24:39.457Z",
+  "generatedAt": "2026-12-05T19:57:32.007Z",
   "items": [
     {
-      "headline": "Designing Special Ed Software When the Real User Is Hidden",
-      "background": "SaaS platforms for education are often scoped around the buyer — in this case a parent — while the actual end users (teachers, support staff, students) have entirely different needs. This piece documents a real project designing for special education in Vietnam, where that gap created fundamental design challenges.",
+      "headline": "Where RTL/LTR mirroring silently breaks design systems",
+      "background": "Bi-directional (RTL/LTR) support is a persistent blind spot in design systems — teams often assume flipping layout direction is sufficient, but subtle failures accumulate in components built on undocumented assumptions about reading direction, iconography, and spacing logic.",
       "keyFindings": [
-        "The brief came from a parent-stakeholder, but the core usability problems surfaced only when the design team engaged with teachers and therapists actually using the system",
-        "Special education contexts in Vietnam involve non-standardized workflows that generic SaaS patterns don't accommodate",
-        "Part 1 focuses on reframing the problem statement before any interface work began"
+        "Most RTL layout bugs originate from implicit directional decisions made during LTR design that were never documented as decisions at all",
+        "Mirroring layout is not equivalent to RTL support — components like progress indicators, sliders, and icons often carry directional meaning that breaks when mechanically flipped",
+        "The absence of written rationale for directional choices makes RTL retrofitting expensive and inconsistent across teams"
       ],
-      "implications": "A reminder that the person commissioning a product and the person using it are often not the same — especially in education and healthcare SaaS. Research access to actual end users should be a precondition, not a bonus.",
+      "implications": "Teams building or auditing a design system should document directionality as an explicit design decision at the component level, not as a post-hoc layout transform. This is especially relevant before internationalizing a product — retrofitting is significantly more costly than building in bi-directional logic from the start.",
       "tags": [
-        "EdTech",
-        "Stakeholder Research",
-        "SaaS Design"
-      ],
-      "featured": false,
-      "type": "opinion",
-      "category": "Research",
-      "publishedWindow": "today",
-      "image": "https://cdn-images-1.medium.com/max/2532/1*dzpIgvYro6QoIydk0i85Kg.jpeg",
-      "source": "UX Research on Medium",
-      "link": "https://medium.com/@lkt.tinie.ux/the-brief-came-from-a-parent-the-problem-was-on-the-other-end-bf854a6f06a7?source=rss------ux_research-5",
-      "pubDate": "Fri, 04 Dec 2026 20:00:36 GMT"
-    },
-    {
-      "headline": "Organization Systems and Navigation Systems Are Not the Same Thing",
-      "background": "Information architecture concepts are frequently conflated in practice, with designers and developers treating site navigation and content organization as interchangeable. This piece draws a direct line between the two as distinct IA components.",
-      "keyFindings": [
-        "Organization systems define how content is categorized and grouped (e.g., by topic, task, audience)",
-        "Navigation systems are the UI mechanisms that let users move through those categories — they depend on organization systems but are not identical to them",
-        "Confusing the two leads to navigation structures that reflect internal logic rather than user mental models"
-      ],
-      "implications": "Useful grounding for designers doing IA work or audits. If your navigation feels off but you can't pinpoint why, check whether the organization logic was defined first or whether nav was built ad hoc.",
-      "tags": [
-        "Information Architecture",
-        "Navigation Design"
-      ],
-      "featured": false,
-      "type": "opinion",
-      "category": "Research",
-      "publishedWindow": "today",
-      "image": "https://cdn-images-1.medium.com/max/1600/1*zklw60gXTJycsutb6gbkjQ.png",
-      "source": "UX Research on Medium",
-      "link": "https://medium.com/@andreardz_26778/organization-systems-vs-navigation-systems-f7a70acefe82?source=rss------ux_research-5",
-      "pubDate": "Fri, 04 Dec 2026 19:52:26 GMT"
-    },
-    {
-      "headline": "The Mom Test Applied: Stop Pitching, Start Listening",
-      "background": "Rob Fitzpatrick's The Mom Test is a well-known framework for conducting user interviews without leading witnesses, but designers frequently default to validation-seeking questions rather than exploratory ones. This piece applies its principles to design research practice.",
-      "keyFindings": [
-        "The core Mom Test rule: ask about past behavior, not hypothetical future behavior or opinions about your idea",
-        "Designers tend to frame questions around their proposed solutions, which biases responses toward confirmation",
-        "Reframing questions around users' actual past experiences surfaces problems the design team hadn't anticipated"
-      ],
-      "implications": "Directly applicable to any designer writing interview guides. Before fielding a research script, audit each question: does it ask what someone would do, or what they have done?",
-      "tags": [
-        "User Research",
-        "Interviewing",
-        "Discovery"
-      ],
-      "featured": false,
-      "type": "opinion",
-      "category": "Product design",
-      "publishedWindow": "today",
-      "image": "https://cdn-images-1.medium.com/max/2600/0*tmqvkXKxDFYkkDm_",
-      "source": "Product Design on Medium",
-      "link": "https://discoveryleader.medium.com/good-design-starts-with-better-questions-what-i-learned-from-the-mom-test-30335c2328b7?source=rss------product_design-5",
-      "pubDate": "Fri, 04 Dec 2026 19:07:24 GMT"
-    },
-    {
-      "headline": "19 Free AI Agent Workflow Skills for Design Work — With Examples",
-      "background": "As AI coding and design agents become more capable, the bottleneck is shifting from what agents can do to how well they're instructed. This piece (Chinese-language original) documents a set of 19 reusable workflow prompts for design tasks, published free on GitHub.",
-      "keyFindings": [
-        "19 structured workflow 'skills' cover tasks including design spec review, accessibility checking, and safe Figma variable editing",
-        "The workflows are written to coordinate handoffs between multiple AI agents, not just single-prompt tasks",
-        "All 19 are open-source and available on GitHub at no cost"
-      ],
-      "implications": "Directly useful for designers experimenting with AI agents in their toolchain. The structured, task-specific format is more reliable than general prompts — worth reviewing even if you adapt rather than adopt them wholesale.",
-      "tags": [
-        "AI Tools",
-        "Design Workflow",
-        "Figma"
+        "Design Systems",
+        "Internationalization",
+        "RTL"
       ],
       "featured": true,
       "type": "opinion",
       "category": "Product design",
       "publishedWindow": "today",
-      "image": "https://cdn-images-1.medium.com/max/1440/0*hEeEoTTNOu4ihVTw.png",
+      "image": "https://cdn-images-1.medium.com/max/1400/1*neLcx7p2xZVeGQ1zbEcKIw.jpeg",
       "source": "Product Design on Medium",
-      "link": "https://medium.com/@karenyalin/%E6%88%91%E5%85%AC%E9%96%8B%E4%BA%86-19-%E5%80%8B%E8%A8%AD%E8%A8%88%E5%B7%A5%E4%BD%9C%E6%B5%81%E7%A8%8B-skills-%E4%B8%80%E5%80%8B%E4%B8%80%E5%80%8B%E4%BB%8B%E7%B4%B9-%E9%99%84%E7%A4%BA%E7%AF%84%E5%9C%96-eb5d8c8c190c?source=rss------product_design-5",
-      "pubDate": "Fri, 04 Dec 2026 19:06:02 GMT"
+      "link": "https://medium.com/@mohamedwalled/designing-one-design-system-for-rtl-and-ltr-where-mirroring-breaks-636d5365550c?source=rss------product_design-5",
+      "pubDate": "Sat, 05 Dec 2026 19:34:05 GMT"
     },
     {
-      "headline": "19 Free AI Agent Workflow Skills for Design Work — With Examples",
-      "background": "As AI coding and design agents become more capable, the bottleneck is shifting from what agents can do to how well they're instructed. This is the English-language version of the same piece documenting 19 reusable workflow prompts for design tasks, published free on GitHub.",
+      "headline": "Rebuilding a Behance portfolio from scratch: what changed",
+      "background": "Behance remains a primary platform for UX and visual designers seeking work, but case study quality and presentation strategy are frequently debated — many portfolios show outputs rather than process or decision-making.",
       "keyFindings": [
-        "Workflows cover screen-vs-spec review, accessibility auditing, and Figma variable editing without breaking component structures",
-        "The system is designed for multi-agent coordination, with explicit handoff logic between agents",
-        "Available free on GitHub with annotated examples for each of the 19 skills"
+        "The author rebuilt every existing case study rather than adding new ones, suggesting presentation framing matters more than volume",
+        "The rebuild focused on repositioning existing work rather than acquiring new projects",
+        "No specific quantitative outcome data (hire rate, views) was included in the available snippet"
       ],
-      "implications": "Directly useful for designers experimenting with AI agents in their toolchain. The structured, task-specific format is more reliable than general prompts — worth reviewing even if you adapt rather than adopt them wholesale.",
+      "implications": "Portfolio strategy for UX practitioners should prioritize depth and decision rationale over quantity of projects. That said, without measurable outcomes reported in this piece, treat it as a directional perspective rather than validated advice.",
+      "tags": [
+        "Portfolio",
+        "Career Development"
+      ],
+      "featured": false,
+      "type": "opinion",
+      "category": "Product design",
+      "publishedWindow": "today",
+      "image": "https://cdn-images-1.medium.com/max/1400/1*lUQiaQS3v9y4IhUyMrQGsg.jpeg",
+      "source": "Product Design on Medium",
+      "link": "https://medium.com/@esraa.ux.ui/i-rebuilt-every-case-study-on-my-behance-dc50d0b362b4?source=rss------product_design-5",
+      "pubDate": "Sat, 05 Dec 2026 19:16:36 GMT"
+    },
+    {
+      "headline": "AI gives developers speed — and sometimes entirely new capabilities",
+      "background": "There is an ongoing debate about whether AI coding tools primarily accelerate existing workflows or genuinely enable work that wasn't previously feasible. Most productivity framing focuses on speed, which may understate the more disruptive effect.",
+      "keyFindings": [
+        "Microsoft surveyed 331 developers; the majority reported AI made them faster, but nearly half described tasks they could not have done at all without AI assistance",
+        "The 'afresh' category — doing genuinely new things — represents a qualitatively different impact than productivity gains and suggests AI is expanding the capability frontier, not just the speed frontier",
+        "The split between 'faster' and 'afresh' responses implies AI's value varies significantly by developer experience level and task type"
+      ],
+      "implications": "Product and UX teams framing AI tool adoption purely around efficiency gains may be miscalibrating — a significant subset of users are using these tools to cross capability thresholds. This has implications for how you scope AI-assisted features and who you design them for.",
       "tags": [
         "AI Tools",
-        "Design Workflow",
-        "Figma"
+        "Developer Experience",
+        "Product Strategy"
       ],
       "featured": true,
       "type": "opinion",
       "category": "Product design",
       "publishedWindow": "today",
-      "image": "https://cdn-images-1.medium.com/max/1440/0*PeQX0Kk5GksyFa7E.png",
+      "image": "https://cdn-images-1.medium.com/max/1536/1*EuRZQ-9Xm7ht7L7VjWQMzA.jpeg",
       "source": "Product Design on Medium",
-      "link": "https://medium.com/@karenyalin/19-free-design-workflow-skills-for-ai-agents-explained-one-by-one-6bc819f5caa2?source=rss------product_design-5",
-      "pubDate": "Fri, 04 Dec 2026 19:04:30 GMT"
+      "link": "https://medium.com/write-a-catalyst/what-ai-unlocks-faster-further-or-afresh-2fb0c81bb09c?source=rss------product_design-5",
+      "pubDate": "Sat, 05 Dec 2026 18:48:35 GMT"
     },
     {
-      "headline": "Detecting Rage Taps and Dead Taps in React Native",
-      "background": "Standard mobile analytics track whether a UI element was tapped, but they don't capture tap frequency or failed interactions — meaning frustrated users are invisible in most dashboards. This piece addresses how to instrument React Native apps to detect these frustration signals.",
+      "headline": "Jensen Huang acknowledges Nvidia chip smuggling to Senate",
+      "background": "Nvidia has faced scrutiny over whether its chips are reaching sanctioned entities despite US export controls. Huang previously denied smuggling activity in 2025, making this Senate admission a significant reversal.",
       "keyFindings": [
-        "Rage taps (multiple rapid taps on one element) and dead taps (taps on non-interactive areas) are reliable behavioral indicators of user frustration",
-        "Standard analytics platforms like Firebase don't capture these patterns out of the box — custom instrumentation is required",
-        "The piece provides React Native implementation patterns for detecting and logging both signal types"
+        "Jensen Huang confirmed to the Senate that Nvidia chips have been smuggled, contradicting his earlier 2025 denial",
+        "The admission has implications for US export control enforcement and Nvidia's regulatory exposure",
+        "No detail on volume, destinations, or remediation steps was available in the snippet"
       ],
-      "implications": "Relevant for any mobile product team relying solely on conversion or tap-count metrics. Adding frustration-signal detection can surface UX problems that A/B tests and funnels miss entirely.",
+      "implications": "For tech product and infrastructure teams relying on Nvidia hardware, this signals ongoing supply chain and regulatory risk. Watch for potential tightening of export controls that could affect chip availability timelines.",
       "tags": [
-        "Mobile UX",
-        "React Native",
-        "Analytics"
+        "Hardware",
+        "Regulation",
+        "Supply Chain"
+      ],
+      "featured": false,
+      "type": "research",
+      "category": "Industry news",
+      "publishedWindow": "today",
+      "image": null,
+      "source": "Pasquale Pillitteri",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZ1hkTHFESl9RMWp2RERac2ZNNWl4Y2w5d2ZBWVM3c0xTaGhtdU1rY3RtaFR0REhhSFRkbTYwU2loWkx6ODRhRWFHcXFwSUx4RHBqdk5TeExob1oyTWhfZjd6eFdrX0lQWUR2TG91eW1VcEVhS2paUWtONHA5QVo5NGFtVXF0VmpqNVlneENhUEhQTDZ6?oc=5",
+      "pubDate": "Sat, 05 Dec 2026 18:41:43 GMT"
+    },
+    {
+      "headline": "Anthropic and OpenAI flag real flaws in internet cryptography",
+      "background": "Cryptographic infrastructure underpins secure communications across the web. AI labs identifying verifiable flaws in existing cryptography is unusual and potentially significant for security engineering teams.",
+      "keyFindings": [
+        "Both Anthropic and OpenAI have confirmed the existence of flaws in current internet cryptography standards",
+        "This represents AI labs contributing to cryptographic vulnerability discovery, not just application security",
+        "No detail on specific protocols affected or severity levels was available from the snippet"
+      ],
+      "implications": "Security and infrastructure teams should monitor disclosures from both labs closely. If the flaws are in widely-used protocols (TLS, certificate infrastructure), remediation timelines could affect broad product and platform security planning.",
+      "tags": [
+        "Cryptography",
+        "Security",
+        "AI Research"
+      ],
+      "featured": false,
+      "type": "research",
+      "category": "Industry news",
+      "publishedWindow": "today",
+      "image": null,
+      "source": "Pasquale Pillitteri",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNd1BkTmZkcmJISHQzYzZCS0ViTGlnWXFQemM5ampwLUlFbWVFd1ZrWDlGWklHVV9GaURnVDVPWm4yWjdBVjEzZG1ITF8yazFqOU5MOVYzenhPRl9XcUhIZEJydnVMT1lLVEM4MEVwR1BJbXQtZEQ3SWtUamptUERIeTUtV2FoSWNYVlRNMHc2X0o3VHdDMjFDem1NaGk?oc=5",
+      "pubDate": "Sat, 05 Dec 2026 18:25:37 GMT"
+    },
+    {
+      "headline": "EU opens DSA consultation — deadline January 2027",
+      "background": "The Digital Services Act imposes obligations on platforms operating in the EU around algorithmic transparency, content moderation, and user rights. The EU periodically opens consultations to refine implementation guidance, and this round runs until January 2027.",
+      "keyFindings": [
+        "The EU has opened a formal public consultation on the Digital Services Act with a deadline of 22 January 2027",
+        "The consultation window gives product and policy teams significant lead time to submit input",
+        "No detail on which specific DSA provisions are under review was available in the snippet"
+      ],
+      "implications": "Product, legal, and policy teams at platforms with EU users should review the consultation scope and consider submitting input — particularly on provisions affecting recommender systems, dark patterns, and user transparency requirements.",
+      "tags": [
+        "Regulation",
+        "EU Policy",
+        "Platform Compliance"
+      ],
+      "featured": false,
+      "type": "research",
+      "category": "Industry news",
+      "publishedWindow": "today",
+      "image": null,
+      "source": "Pasquale Pillitteri",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZWpmcENrOVN1Z2txSkxnRml0V1lBczEtYVd4MTl2WjVTWk55LVpRUnEyeFBsY2FZREhBMGlxUmdJcVBRZkw2X2h0dktpUG1EQ3hob2VzeEZ2cTh1LXpOU1RyTC1Wc21YaFQ2OHNaY1c5WU1rTnplbkJGQVVNb2hTeXBNUFkwTEVUTlVGMGZNX3l1cGwyTTRLSVlWWnQzS2xQQXc5aTVQSQ?oc=5",
+      "pubDate": "Sat, 05 Dec 2026 18:15:32 GMT"
+    },
+    {
+      "headline": "Telegram adds algorithmic news recommendations for Premium users",
+      "background": "Telegram has historically positioned itself as a neutral, unfiltered communication platform. Introducing an algorithmically curated news feed — even gated behind Premium — marks a meaningful product direction shift with implications for how content surfaces on the platform.",
+      "keyFindings": [
+        "Telegram has launched a dedicated News feed with algorithmic recommendations, initially available only to Premium subscribers",
+        "Gating recommendations behind Premium suggests a monetization strategy tied to content discovery, not just messaging features",
+        "No detail on the recommendation algorithm's transparency or editorial controls was available in the snippet"
+      ],
+      "implications": "For product teams designing content recommendation features, Telegram's tiered rollout is worth watching as a model for testing algorithmic feeds without disrupting the core product experience. For users and researchers, the opacity of the recommendation logic warrants scrutiny given Telegram's scale.",
+      "tags": [
+        "Recommendation Systems",
+        "Social Platforms",
+        "Monetization"
+      ],
+      "featured": false,
+      "type": "research",
+      "category": "Industry news",
+      "publishedWindow": "today",
+      "image": null,
+      "source": "Pasquale Pillitteri",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSEtzdFI2RV94cTUwbmZuWTJlTmlJSEkwTDJYVUZBT3lfSEpYTV9oOWw0OTdVUUxITS1PelZtMmt0RlZCR1pBYVoxQ21kUFNLSkJzVGc3aUF2VlBicXBla18tQ1dCa1lHVDV5VmJuMzhlTWhpVXBJYmtseXdlTXBrTm82UzJQWjJPMkExN2hoOA?oc=5",
+      "pubDate": "Sat, 05 Dec 2026 17:37:33 GMT"
+    },
+    {
+      "headline": "California law gives users the right to reach a human agent",
+      "background": "Automated customer service and AI-driven support flows have proliferated, often making it difficult or impossible for users to reach a human. California has historically led US consumer protection legislation, and this law could set a national precedent.",
+      "keyFindings": [
+        "California has passed legislation explicitly granting customers the legal right to reach a human agent when dealing with businesses",
+        "This applies to customer service contexts, directly constraining how companies can design automated support flows in California",
+        "Non-compliance would presumably carry legal liability, making this a design and product compliance issue, not just an ethical one"
+      ],
+      "implications": "Product and CX teams operating in California — or designing support flows for US audiences broadly — need to audit whether their IVR, chatbot, and AI support designs provide a clear, accessible path to human escalation. This is now a legal requirement in California, not a best practice.",
+      "tags": [
+        "Customer Service",
+        "AI Chatbots",
+        "Regulation"
+      ],
+      "featured": true,
+      "type": "research",
+      "category": "Industry news",
+      "publishedWindow": "today",
+      "image": null,
+      "source": "Pasquale Pillitteri",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeEpjTlpIV2dWcFV6dm5aVGwzbHlGWTdPMUlWRm9HanZlTlZtSXlmaktoaGxwTjQ3YjV2d2tlZGZQU2RFQlY2dV9CNkFYU2tPUjF0emV1b3p1dGZhRnV3SnJoU3lmMVpHVHpOUXB0dlIzVGxrNTYyLVI0NkZidU15MFh5aHYtYXc?oc=5",
+      "pubDate": "Sat, 05 Dec 2026 16:31:36 GMT"
+    },
+    {
+      "headline": "Gemini 4 Neon hits 100 trillion tokens; Antigravity DAUs up 60%",
+      "background": "Google's AI product lineup continues to evolve rapidly, with token throughput and daily active user metrics being used as proxy signals for adoption and model capability at scale.",
+      "keyFindings": [
+        "Gemini 4 Neon has processed over 100 trillion tokens, indicating significant deployment scale",
+        "Antigravity — a Google AI product — has seen daily active users increase 60%",
+        "These metrics suggest strong growth in AI-native product usage but reveal nothing about task success, retention depth, or user satisfaction"
+      ],
+      "implications": "Headline usage metrics like token counts and DAU growth are useful competitive signals but should not be conflated with product quality or user value. Teams benchmarking AI tools should weight task completion and satisfaction data more heavily than throughput figures.",
+      "tags": [
+        "AI Products",
+        "Google",
+        "Product Metrics"
+      ],
+      "featured": false,
+      "type": "research",
+      "category": "Industry news",
+      "publishedWindow": "today",
+      "image": null,
+      "source": "Pasquale Pillitteri",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNS0VnNVM0UlpxLUp2UUN5SFRjc2ItaXZhM3VvUVJoTldXYUVfYWZIS1ZJWEJSVklZVGxvYVAyUEM2c2Y2OTNQX1RrRVFscmVOR19wRTkweERTbXJMU3NNd0d6dmNkeWVtOUpTS0N0bFdheHFMdklMLVcyZGp6RElIZEFVVnVUMGp5X2h3d1FhMi1zRnhnbmE3cW5B?oc=5",
+      "pubDate": "Sat, 05 Dec 2026 16:29:21 GMT"
+    },
+    {
+      "headline": "How product metrics should actually shape development decisions",
+      "background": "There is a persistent gap between teams that collect product metrics and teams that use them to make specific development decisions. Data instrumentation is common; acting on it systematically is not.",
+      "keyFindings": [
+        "The piece argues that in a crowded app market, measurement discipline is now a competitive differentiator, not just a hygiene factor",
+        "Metrics should be tied directly to development prioritization decisions, not treated as reporting outputs",
+        "No specific frameworks or metric taxonomies were detailed in the available snippet"
+      ],
+      "implications": "Product teams should audit whether their current metrics are connected to explicit decision triggers — if a metric moves, is there a defined response? Without that link, instrumentation overhead doesn't translate to better products.",
+      "tags": [
+        "Product Metrics",
+        "Data-Driven Design",
+        "Prioritization"
       ],
       "featured": false,
       "type": "opinion",
-      "category": "UX",
+      "category": "Product design",
       "publishedWindow": "today",
-      "image": null,
-      "source": "UX on Medium",
-      "link": "https://medium.com/@LucyReedz/rage-taps-and-dead-taps-detecting-user-frustration-in-react-native-6e7bf3af42d0?source=rss------ux-5",
-      "pubDate": "Fri, 04 Dec 2026 19:01:01 GMT"
-    },
-    {
-      "headline": "NN/g Hiring Senior Experience Designer — EU Remote",
-      "background": "Nielsen Norman Group has posted an open role for a Senior Experience Designer to lead UX for nngroup.com, mentor internal designers, and teach a live online course. The role is fully remote and restricted to EU-based applicants.",
-      "keyFindings": [
-        "Role covers nngroup.com UX ownership, internal design mentorship, and live course instruction",
-        "Fully remote, Europe-based only",
-        "Application deadline is December 18, 2026"
-      ],
-      "implications": "A rare senior UX role at one of the field's most established research organizations. Scope includes both hands-on product work and education, so it suits someone with teaching or mentorship experience alongside practice.",
-      "tags": [
-        "Jobs",
-        "Senior UX",
-        "Remote Work"
-      ],
-      "featured": false,
-      "type": "research",
-      "category": "Research",
-      "publishedWindow": "week",
-      "image": null,
-      "source": "NN/g latest articles and announcements",
-      "link": "https://www.nngroup.com/news/item/job-opening-senior-experience-designer-remote-full/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-      "pubDate": "Wed, 02 Dec 2026 14:56:43 +0000"
-    },
-    {
-      "headline": "NN/g Hiring Senior Experience Designer — US Remote",
-      "background": "Nielsen Norman Group has posted an open role for a Senior Experience Designer to lead UX for nngroup.com, mentor internal designers, and teach a live online course. The role is fully remote and restricted to US-based applicants.",
-      "keyFindings": [
-        "Role covers nngroup.com UX ownership, internal design mentorship, and live course instruction",
-        "Fully remote, US-based only",
-        "Application deadline is December 18, 2026"
-      ],
-      "implications": "A rare senior UX role at one of the field's most established research organizations. Scope includes both hands-on product work and education, so it suits someone with teaching or mentorship experience alongside practice.",
-      "tags": [
-        "Jobs",
-        "Senior UX",
-        "Remote Work"
-      ],
-      "featured": false,
-      "type": "research",
-      "category": "Research",
-      "publishedWindow": "week",
-      "image": null,
-      "source": "NN/g latest articles and announcements",
-      "link": "https://www.nngroup.com/news/item/job-opening-senior-experience-designer-remote-us-b/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-      "pubDate": "Wed, 02 Dec 2026 14:42:28 +0000"
-    },
-    {
-      "headline": "Build a Cross-Browser Testing Checklist That Actually Holds Up",
-      "background": "Cross-browser compatibility issues remain a persistent source of production bugs, but most teams lack a systematic testing process and instead rely on ad hoc checks or post-release bug reports. This piece documents a practical checklist built from real release failures.",
-      "keyFindings": [
-        "The checklist covers layout rendering, JavaScript behavior, CSS feature support, and form functionality across browser targets",
-        "Automation hooks are included for integrating checks into CI/CD pipelines on every release",
-        "The approach is informed by documented production failures, not theoretical coverage — edge cases come from real incidents"
-      ],
-      "implications": "Useful for any front-end or QA team that's been burned by browser-specific bugs. The automation guidance makes this more than a manual checklist — it's a starting point for systematic regression coverage.",
-      "tags": [
-        "Front-End Development",
-        "Testing",
-        "Cross-Browser"
-      ],
-      "featured": false,
-      "type": "research",
-      "category": "Design & dev",
-      "publishedWindow": "week",
-      "image": "http://files.smashing.media/articles/building-personal-cross-browser-testing-checklist/building-personal-cross-browser-testing-checklist.jpg",
-      "source": "Articles on Smashing Magazine — For Web Designers And Developers",
-      "link": "https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/",
-      "pubDate": "Tue, 01 Dec 2026 10:00:00 GMT"
-    },
-    {
-      "headline": "December 2026 Desktop Wallpaper Collection",
-      "background": "Smashing Magazine's regular seasonal wallpaper roundup, this edition covering December 2026 and the holiday season.",
-      "keyFindings": [
-        "Collection of desktop wallpapers for December 2026",
-        "Available for download in multiple resolutions"
-      ],
-      "implications": "No actionable product or UX relevance. Seasonal content only.",
-      "tags": [
-        "Design Resources",
-        "Wallpapers"
-      ],
-      "featured": false,
-      "type": "research",
-      "category": "Design & dev",
-      "publishedWindow": "week",
-      "image": "http://archive.smashing.media/assets/344dbf88-fdf9-42bb-adb4-46f01eedd629/a6b9bd64-491c-4be4-bb3e-0295fea6f0c6/dec-19-dear-moon-merry-christmas-preview-opt.png",
-      "source": "Articles on Smashing Magazine — For Web Designers And Developers",
-      "link": "https://smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/",
-      "pubDate": "Mon, 30 Nov 2026 10:00:00 GMT"
+      "image": "https://cdn-images-1.medium.com/max/2600/1*dX97AoL6mOVxsisEoSBnng.png",
+      "source": "Product Design on Medium",
+      "link": "https://medium.com/flux-it-thoughts/the-value-behind-data-how-metrics-guide-product-development-bdb85ca556b0?source=rss------product_design-5",
+      "pubDate": "Sat, 05 Dec 2026 16:04:07 GMT"
     }
   ]
 }
