@@ -1,87 +1,132 @@
 {
-  "generatedAt": "2026-12-05T19:57:32.007Z",
+  "generatedAt": "2026-12-06T19:56:46.469Z",
   "items": [
     {
-      "headline": "Where RTL/LTR mirroring silently breaks design systems",
-      "background": "Bi-directional (RTL/LTR) support is a persistent blind spot in design systems — teams often assume flipping layout direction is sufficient, but subtle failures accumulate in components built on undocumented assumptions about reading direction, iconography, and spacing logic.",
+      "headline": "Figma plus Claude: a practical design workflow breakdown",
+      "background": "Designers are experimenting with combining AI language models and visual design tools, but most accounts are either surface-level or tool-specific. This piece attempts to describe a concrete personal workflow integrating both.",
       "keyFindings": [
-        "Most RTL layout bugs originate from implicit directional decisions made during LTR design that were never documented as decisions at all",
-        "Mirroring layout is not equivalent to RTL support — components like progress indicators, sliders, and icons often carry directional meaning that breaks when mechanically flipped",
-        "The absence of written rationale for directional choices makes RTL retrofitting expensive and inconsistent across teams"
+        "Author uses Figma for visual structure and Claude for interactive/conversational exploration of design problems",
+        "Treats the two tools as complementary rather than overlapping — different cognitive modes for different stages",
+        "Workflow positions Claude as a thinking partner, not a generator of final assets"
       ],
-      "implications": "Teams building or auditing a design system should document directionality as an explicit design decision at the component level, not as a post-hoc layout transform. This is especially relevant before internationalizing a product — retrofitting is significantly more costly than building in bi-directional logic from the start.",
+      "implications": "Useful framing for designers trying to avoid the trap of using AI tools interchangeably. The two-tool split may help teams define clearer handoff points, but the workflow described is personal and may not transfer directly to collaborative team environments.",
       "tags": [
-        "Design Systems",
-        "Internationalization",
-        "RTL"
-      ],
-      "featured": true,
-      "type": "opinion",
-      "category": "Product design",
-      "publishedWindow": "today",
-      "image": "https://cdn-images-1.medium.com/max/1400/1*neLcx7p2xZVeGQ1zbEcKIw.jpeg",
-      "source": "Product Design on Medium",
-      "link": "https://medium.com/@mohamedwalled/designing-one-design-system-for-rtl-and-ltr-where-mirroring-breaks-636d5365550c?source=rss------product_design-5",
-      "pubDate": "Sat, 05 Dec 2026 19:34:05 GMT"
-    },
-    {
-      "headline": "Rebuilding a Behance portfolio from scratch: what changed",
-      "background": "Behance remains a primary platform for UX and visual designers seeking work, but case study quality and presentation strategy are frequently debated — many portfolios show outputs rather than process or decision-making.",
-      "keyFindings": [
-        "The author rebuilt every existing case study rather than adding new ones, suggesting presentation framing matters more than volume",
-        "The rebuild focused on repositioning existing work rather than acquiring new projects",
-        "No specific quantitative outcome data (hire rate, views) was included in the available snippet"
-      ],
-      "implications": "Portfolio strategy for UX practitioners should prioritize depth and decision rationale over quantity of projects. That said, without measurable outcomes reported in this piece, treat it as a directional perspective rather than validated advice.",
-      "tags": [
-        "Portfolio",
-        "Career Development"
+        "AI tools",
+        "Design workflow",
+        "Figma"
       ],
       "featured": false,
       "type": "opinion",
       "category": "Product design",
       "publishedWindow": "today",
-      "image": "https://cdn-images-1.medium.com/max/1400/1*lUQiaQS3v9y4IhUyMrQGsg.jpeg",
+      "image": "https://cdn-images-1.medium.com/max/1600/1*iZkasmogyv0Cqfqu8zuI0w.png",
       "source": "Product Design on Medium",
-      "link": "https://medium.com/@esraa.ux.ui/i-rebuilt-every-case-study-on-my-behance-dc50d0b362b4?source=rss------product_design-5",
-      "pubDate": "Sat, 05 Dec 2026 19:16:36 GMT"
+      "link": "https://medium.com/@ut.designer/figma-and-claude-two-different-kinds-of-product-leverage-0d242f6f6d6c?source=rss------product_design-5",
+      "pubDate": "Sun, 06 Dec 2026 19:42:15 GMT"
     },
     {
-      "headline": "AI gives developers speed — and sometimes entirely new capabilities",
-      "background": "There is an ongoing debate about whether AI coding tools primarily accelerate existing workflows or genuinely enable work that wasn't previously feasible. Most productivity framing focuses on speed, which may understate the more disruptive effect.",
+      "headline": "A single photo exposed a flawed metric no test had caught",
+      "background": "Usability testing often benchmarks features against themselves rather than against real user mental models. This case study from a streaming product shows how an unconventional external observation exposed a fundamental measurement error in a death counter feature.",
       "keyFindings": [
-        "Microsoft surveyed 331 developers; the majority reported AI made them faster, but nearly half described tasks they could not have done at all without AI assistance",
-        "The 'afresh' category — doing genuinely new things — represents a qualitatively different impact than productivity gains and suggests AI is expanding the capability frontier, not just the speed frontier",
-        "The split between 'faster' and 'afresh' responses implies AI's value varies significantly by developer experience level and task type"
+        "Every internal test compared the counter's number to its own previous state — nobody had evaluated whether the metric answered the question viewers actually had",
+        "A single photo from a streamer revealed the card was being read in a context and sequence designers hadn't accounted for",
+        "The error wasn't in the data or the design execution — it was in the question the metric was built to answer"
       ],
-      "implications": "Product and UX teams framing AI tool adoption purely around efficiency gains may be miscalibrating — a significant subset of users are using these tools to cross capability thresholds. This has implications for how you scope AI-assisted features and who you design them for.",
+      "implications": "A concrete reminder to validate what question a metric is answering, not just whether it displays correctly. QA and usability testing that only compares a feature to itself will miss category-level errors. Bring in real end-user context — even a single external observation — before shipping instrumentation.",
       "tags": [
-        "AI Tools",
-        "Developer Experience",
-        "Product Strategy"
+        "Metrics",
+        "Usability testing",
+        "Game UX"
       ],
       "featured": true,
       "type": "opinion",
       "category": "Product design",
       "publishedWindow": "today",
-      "image": "https://cdn-images-1.medium.com/max/1536/1*EuRZQ-9Xm7ht7L7VjWQMzA.jpeg",
+      "image": "https://cdn-images-1.medium.com/max/1600/1*6KfqTHG5kVETW1ADbD1lbg.jpeg",
       "source": "Product Design on Medium",
-      "link": "https://medium.com/write-a-catalyst/what-ai-unlocks-faster-further-or-afresh-2fb0c81bb09c?source=rss------product_design-5",
-      "pubDate": "Sat, 05 Dec 2026 18:48:35 GMT"
+      "link": "https://parthsamin.medium.com/a-streamer-sent-me-one-photo-and-it-showed-our-death-counter-had-been-answering-the-wrong-question-8cfbe4923fd8?source=rss------product_design-5",
+      "pubDate": "Sun, 06 Dec 2026 19:27:56 GMT"
     },
     {
-      "headline": "Jensen Huang acknowledges Nvidia chip smuggling to Senate",
-      "background": "Nvidia has faced scrutiny over whether its chips are reaching sanctioned entities despite US export controls. Huang previously denied smuggling activity in 2025, making this Senate admission a significant reversal.",
+      "headline": "Weekly roundup: AI costs, design systems, shifting UX roles",
+      "background": "Weekly digest covering the period November 30 to December 6, touching on how AI tools are changing team structures, what designers are worth in AI-assisted workflows, and how startups are approaching design operations.",
       "keyFindings": [
-        "Jensen Huang confirmed to the Senate that Nvidia chips have been smuggled, contradicting his earlier 2025 denial",
-        "The admission has implications for US export control enforcement and Nvidia's regulatory exposure",
-        "No detail on volume, destinations, or remediation steps was available in the snippet"
+        "Flags hidden costs in AI-generated drafts — likely iteration overhead and quality review time not accounted for in productivity claims",
+        "Covers how AI is redistributing responsibilities within cross-functional teams, not just automating tasks",
+        "Includes perspectives on startup design operating systems as a way to maintain coherence at speed"
       ],
-      "implications": "For tech product and infrastructure teams relying on Nvidia hardware, this signals ongoing supply chain and regulatory risk. Watch for potential tightening of export controls that could affect chip availability timelines.",
+      "implications": "Useful as a temperature check on current practitioner discourse, but verify individual claims before citing — roundups aggregate opinions alongside findings. The 'hidden costs of AI drafts' thread is worth following up on with primary sources.",
       "tags": [
-        "Hardware",
-        "Regulation",
-        "Supply Chain"
+        "AI tools",
+        "Design systems",
+        "Design ops"
+      ],
+      "featured": false,
+      "type": "opinion",
+      "category": "UX",
+      "publishedWindow": "today",
+      "image": "https://cdn-images-1.medium.com/max/1400/1*yaYrfi-VFzPNNvGLk18XGw.png",
+      "source": "UX on Medium",
+      "link": "https://medium.com/@usabilitycounts/november-30-december-6-round-up-ai-and-team-collaboration-value-of-designers-startup-design-os-1bd3b56aefd5?source=rss------ux-5",
+      "pubDate": "Sun, 06 Dec 2026 19:11:01 GMT"
+    },
+    {
+      "headline": "32-creator survey shaped an app for underground artists",
+      "background": "Platforms for independent and underground artists tend to be built around feature lists rather than community identity or career needs. This case study covers how a small-scale research effort reframed the design brief for CypherConnect.",
+      "keyFindings": [
+        "A survey of 32 creators shifted the product direction from a feature checklist to identity and community belonging as core values",
+        "Three distinct needs emerged: discovery ('find your people'), performance ('take the mic'), and business literacy ('learn the business')",
+        "Research reframed the design from a tool to a place — a meaningful distinction in information architecture and tone"
+      ],
+      "implications": "A practical example of how even modest qualitative research (n=32) can reframe product scope in ways that affect IA, copy, and feature prioritization. Relevant to anyone scoping a community or creator-facing product without a large research budget.",
+      "tags": [
+        "User research",
+        "Community design",
+        "Creator tools"
+      ],
+      "featured": false,
+      "type": "opinion",
+      "category": "Product design",
+      "publishedWindow": "today",
+      "image": "https://cdn-images-1.medium.com/max/1400/1*omGWUGhYdnCyfFvNx20jFw.png",
+      "source": "Product Design on Medium",
+      "link": "https://medium.com/@tanishqpandey1997/cypherconnect-designing-one-home-for-underground-artists-675fcdc3bbcc?source=rss------product_design-5",
+      "pubDate": "Sun, 06 Dec 2026 18:36:46 GMT"
+    },
+    {
+      "headline": "DNA ladder market forecast to 2035",
+      "background": "Market research report on the DNA ladder reagent segment, driven by growth in genomic research and clinical diagnostics.",
+      "keyFindings": [
+        "Report projects growth in the DNA ladders market through 2035",
+        "Growth attributed to expanding genomic research and diagnostics demand"
+      ],
+      "implications": "Not directly relevant to UX or product practice. Likely misrouted into this content batch.",
+      "tags": [
+        "Market research",
+        "Biotech"
+      ],
+      "featured": false,
+      "type": "research",
+      "category": "Industry news",
+      "publishedWindow": "today",
+      "image": null,
+      "source": "IndexBox",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPV0M4VU83UWpiY0hUcXR0Sm5EN0ZNQ0JmMENhOWYxNDg0MXA3dXBYbDFqdkY2b0Fybnd4STdNYzVQSzYtZy1yNVN3dkt3cnZuV0ZWWTh1Ujd5XzhTNkd4Y3VTeXh5RFZlYlUyY3N0MUtyNXh6QkJkcTJObTlmNmhZLUctZHRsclNUdDhCRHBqSjY2T2M1Z1ZpeGlwZGd2bW5nV1NnR1dTamVSeEdwOE13N2ZKM3EybUpPNWFxSGZoMFJXQQ?oc=5",
+      "pubDate": "Sun, 06 Dec 2026 16:56:08 GMT"
+    },
+    {
+      "headline": "Qualcomm Firewheel leak: AI chip with HBM-class memory",
+      "background": "On-device AI performance is constrained by memory bandwidth, and HBM (high-bandwidth memory) has been largely confined to data center GPUs. A leak suggests Qualcomm's Firewheel may bring HBM-class memory to an AI coprocessor.",
+      "keyFindings": [
+        "Leaked specs point to HBM-class memory in a Qualcomm AI coprocessor, which would be unusual outside server hardware",
+        "If accurate, Firewheel would represent a significant jump in local AI inference capability for edge devices",
+        "Details are unconfirmed — sourced from a leak, not official disclosure"
+      ],
+      "implications": "Treat as unverified. If the specs hold, on-device AI capabilities for mobile and edge products could increase substantially, which would affect design assumptions around latency, offline functionality, and what AI features are viable without cloud calls.",
+      "tags": [
+        "AI hardware",
+        "On-device AI",
+        "Qualcomm"
       ],
       "featured": false,
       "type": "research",
@@ -89,22 +134,45 @@
       "publishedWindow": "today",
       "image": null,
       "source": "Pasquale Pillitteri",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZ1hkTHFESl9RMWp2RERac2ZNNWl4Y2w5d2ZBWVM3c0xTaGhtdU1rY3RtaFR0REhhSFRkbTYwU2loWkx6ODRhRWFHcXFwSUx4RHBqdk5TeExob1oyTWhfZjd6eFdrX0lQWUR2TG91eW1VcEVhS2paUWtONHA5QVo5NGFtVXF0VmpqNVlneENhUEhQTDZ6?oc=5",
-      "pubDate": "Sat, 05 Dec 2026 18:41:43 GMT"
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPc0JWZkJtUGd5cWUwWkI3N3MyT0pWeHU1eWZPUmltU3JBR1ZGTHgzUXdzRXB1THZIQzNZTjVTRF93ZENZV1pEWFVVckV4TkdTVVNKY2dNbGszbzdUQVFrb2N5Nmo0R3B3RWhibFNQVnN4VkI4NktzOHJoTkR5NkNDOXVrZU9iQlZjek1TTko2YTdjVkpNNG9YQjZBazZiRG1rZ3JmY2Nad1JtUQ?oc=5",
+      "pubDate": "Sun, 06 Dec 2026 16:22:02 GMT"
     },
     {
-      "headline": "Anthropic and OpenAI flag real flaws in internet cryptography",
-      "background": "Cryptographic infrastructure underpins secure communications across the web. AI labs identifying verifiable flaws in existing cryptography is unusual and potentially significant for security engineering teams.",
+      "headline": "Microsoft Freehand lets AI models control their own decisions",
+      "background": "Most AI deployment frameworks constrain model behavior tightly through explicit rules or guardrails. Microsoft's Freehand appears to take the opposite approach, giving models more agency over their own decision paths.",
       "keyFindings": [
-        "Both Anthropic and OpenAI have confirmed the existence of flaws in current internet cryptography standards",
-        "This represents AI labs contributing to cryptographic vulnerability discovery, not just application security",
-        "No detail on specific protocols affected or severity levels was available from the snippet"
+        "Freehand is a harness — a framework layer — that allows models to make more autonomous decisions rather than following a fixed instruction chain",
+        "Positions Microsoft in the emerging 'agentic AI' infrastructure space alongside tools like LangGraph and AutoGen",
+        "Degree of model autonomy and what guardrails remain in place are not detailed in the snippet"
       ],
-      "implications": "Security and infrastructure teams should monitor disclosures from both labs closely. If the flaws are in widely-used protocols (TLS, certificate infrastructure), remediation timelines could affect broad product and platform security planning.",
+      "implications": "Relevant for product teams building on Microsoft AI infrastructure or evaluating agentic workflows. More model autonomy raises real questions about predictability and auditability in user-facing products — worth tracking before adopting in production contexts.",
+      "tags": [
+        "Agentic AI",
+        "AI infrastructure",
+        "Microsoft"
+      ],
+      "featured": false,
+      "type": "research",
+      "category": "Industry news",
+      "publishedWindow": "today",
+      "image": null,
+      "source": "Pasquale Pillitteri",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYkxUREU3RFdCdG1wMUFGY2FCd2M0N0RncDlTeFE2bHI4aDFEeWt3d2oxMXJ5WGtyM1h2aGlkdDZlbnNZNUZZWlpDTm9TOGdUaHF3eXZWaDNPUENtb2J3VjVGNHZ5ejJYX25OajNSUV9QN1ZUOXdjNDZBOU5oWk9mTWpjWjR1ZnBURHFKRmEzV0l3VUtDb054MkhTWnVieVk5MjVGcg?oc=5",
+      "pubDate": "Sun, 06 Dec 2026 16:21:49 GMT"
+    },
+    {
+      "headline": "Bitcoin quantum migration modeled at 64 days",
+      "background": "Quantum computing's potential to break elliptic curve cryptography — the basis of Bitcoin's security — has been a theoretical concern for years. Researcher Fisch has now published math estimating how long a migration to quantum-safe cryptography would take.",
+      "keyFindings": [
+        "Fisch's model estimates Bitcoin could be migrated to quantum-resistant cryptography in 64 days under specific conditions",
+        "The analysis focuses on the migration timeline math, not on the imminence of a quantum threat",
+        "Practical execution of such a migration would require broad network consensus, which the model may not fully account for"
+      ],
+      "implications": "Primarily relevant to teams building on blockchain infrastructure or advising on long-term cryptographic risk. The 64-day figure is a modeling output, not a commitment or roadmap — context and assumptions behind it matter before citing it.",
       "tags": [
         "Cryptography",
-        "Security",
-        "AI Research"
+        "Blockchain",
+        "Quantum computing"
       ],
       "featured": false,
       "type": "research",
@@ -112,22 +180,44 @@
       "publishedWindow": "today",
       "image": null,
       "source": "Pasquale Pillitteri",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNd1BkTmZkcmJISHQzYzZCS0ViTGlnWXFQemM5ampwLUlFbWVFd1ZrWDlGWklHVV9GaURnVDVPWm4yWjdBVjEzZG1ITF8yazFqOU5MOVYzenhPRl9XcUhIZEJydnVMT1lLVEM4MEVwR1BJbXQtZEQ3SWtUamptUERIeTUtV2FoSWNYVlRNMHc2X0o3VHdDMjFDem1NaGk?oc=5",
-      "pubDate": "Sat, 05 Dec 2026 18:25:37 GMT"
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeElsbkF4Mmd2TVpJM1J0VGlFOFBDSlVqRWlrX0VkZWN3dGZUQzlEZVZ3S2NQcmpxWFdzNnNTNC15aDh1eVhmazViT014MzZ4bktMdll2SmcyVUxJMnJpU28wSDg0QUhsSjdaLVpFVml5QV9JeDB5czMxdFZrRXFCSDVEVlVIMHZxR0xCVjhhRUlvZw?oc=5",
+      "pubDate": "Sun, 06 Dec 2026 16:17:56 GMT"
     },
     {
-      "headline": "EU opens DSA consultation — deadline January 2027",
-      "background": "The Digital Services Act imposes obligations on platforms operating in the EU around algorithmic transparency, content moderation, and user rights. The EU periodically opens consultations to refine implementation guidance, and this round runs until January 2027.",
+      "headline": "Bulletin board: UX redesigns, Roundabout anniversary, civic tools",
+      "background": "A personal newsletter bulletin covering a mix of UX case studies, a one-year milestone for the Roundabout publication, and a civic personality tool.",
       "keyFindings": [
-        "The EU has opened a formal public consultation on the Digital Services Act with a deadline of 22 January 2027",
-        "The consultation window gives product and policy teams significant lead time to submit input",
-        "No detail on which specific DSA provisions are under review was available in the snippet"
+        "Aggregates UX redesign examples described as 'glow-ups' — before/after improvements",
+        "Marks one year of the Roundabout newsletter",
+        "Includes a civic personality quiz — format and purpose unclear from snippet"
       ],
-      "implications": "Product, legal, and policy teams at platforms with EU users should review the consultation scope and consider submitting input — particularly on provisions affecting recommender systems, dark patterns, and user transparency requirements.",
+      "implications": "Light reading rather than a reference source. The redesign examples may be worth reviewing for inspiration, but no methodological detail is evident from the snippet.",
       "tags": [
-        "Regulation",
-        "EU Policy",
-        "Platform Compliance"
+        "Design inspiration",
+        "Newsletter"
+      ],
+      "featured": false,
+      "type": "research",
+      "category": "Industry news",
+      "publishedWindow": "today",
+      "image": null,
+      "source": "Substack",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0wQklVUVIwdjdWanFaZ2xBZWU2NlpCWGdQZ2d2dmpGWVhNYV9iX2VyYlpGVGNlb28yQ1hjZ0RlQTE3YUZIR2ZOT25yWmJ1OXYzbE16NkFlcUd6cExyekNHU2lrdThZWTlnSG1SWHFkMDlTX3Mx?oc=5",
+      "pubDate": "Sun, 06 Dec 2026 14:15:35 GMT"
+    },
+    {
+      "headline": "Kali Linux setup guide for security testing",
+      "background": "Kali Linux is a standard penetration testing distribution, but its setup has enough configuration steps — particularly for specific hardware and testing environments — that setup guides remain in consistent demand.",
+      "keyFindings": [
+        "Covers installation and initial configuration of Kali Linux specifically oriented toward security testing use cases",
+        "Likely addresses tool activation, network configuration, or VM setup based on typical guides of this type",
+        "No novel findings — this is instructional content"
+      ],
+      "implications": "Useful for product security engineers or developers setting up a testing environment, but not UX or product strategy content. Relevant only if your team is running its own penetration testing.",
+      "tags": [
+        "Security testing",
+        "Developer tools",
+        "Kali Linux"
       ],
       "featured": false,
       "type": "research",
@@ -135,100 +225,8 @@
       "publishedWindow": "today",
       "image": null,
       "source": "Pasquale Pillitteri",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZWpmcENrOVN1Z2txSkxnRml0V1lBczEtYVd4MTl2WjVTWk55LVpRUnEyeFBsY2FZREhBMGlxUmdJcVBRZkw2X2h0dktpUG1EQ3hob2VzeEZ2cTh1LXpOU1RyTC1Wc21YaFQ2OHNaY1c5WU1rTnplbkJGQVVNb2hTeXBNUFkwTEVUTlVGMGZNX3l1cGwyTTRLSVlWWnQzS2xQQXc5aTVQSQ?oc=5",
-      "pubDate": "Sat, 05 Dec 2026 18:15:32 GMT"
-    },
-    {
-      "headline": "Telegram adds algorithmic news recommendations for Premium users",
-      "background": "Telegram has historically positioned itself as a neutral, unfiltered communication platform. Introducing an algorithmically curated news feed — even gated behind Premium — marks a meaningful product direction shift with implications for how content surfaces on the platform.",
-      "keyFindings": [
-        "Telegram has launched a dedicated News feed with algorithmic recommendations, initially available only to Premium subscribers",
-        "Gating recommendations behind Premium suggests a monetization strategy tied to content discovery, not just messaging features",
-        "No detail on the recommendation algorithm's transparency or editorial controls was available in the snippet"
-      ],
-      "implications": "For product teams designing content recommendation features, Telegram's tiered rollout is worth watching as a model for testing algorithmic feeds without disrupting the core product experience. For users and researchers, the opacity of the recommendation logic warrants scrutiny given Telegram's scale.",
-      "tags": [
-        "Recommendation Systems",
-        "Social Platforms",
-        "Monetization"
-      ],
-      "featured": false,
-      "type": "research",
-      "category": "Industry news",
-      "publishedWindow": "today",
-      "image": null,
-      "source": "Pasquale Pillitteri",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSEtzdFI2RV94cTUwbmZuWTJlTmlJSEkwTDJYVUZBT3lfSEpYTV9oOWw0OTdVUUxITS1PelZtMmt0RlZCR1pBYVoxQ21kUFNLSkJzVGc3aUF2VlBicXBla18tQ1dCa1lHVDV5VmJuMzhlTWhpVXBJYmtseXdlTXBrTm82UzJQWjJPMkExN2hoOA?oc=5",
-      "pubDate": "Sat, 05 Dec 2026 17:37:33 GMT"
-    },
-    {
-      "headline": "California law gives users the right to reach a human agent",
-      "background": "Automated customer service and AI-driven support flows have proliferated, often making it difficult or impossible for users to reach a human. California has historically led US consumer protection legislation, and this law could set a national precedent.",
-      "keyFindings": [
-        "California has passed legislation explicitly granting customers the legal right to reach a human agent when dealing with businesses",
-        "This applies to customer service contexts, directly constraining how companies can design automated support flows in California",
-        "Non-compliance would presumably carry legal liability, making this a design and product compliance issue, not just an ethical one"
-      ],
-      "implications": "Product and CX teams operating in California — or designing support flows for US audiences broadly — need to audit whether their IVR, chatbot, and AI support designs provide a clear, accessible path to human escalation. This is now a legal requirement in California, not a best practice.",
-      "tags": [
-        "Customer Service",
-        "AI Chatbots",
-        "Regulation"
-      ],
-      "featured": true,
-      "type": "research",
-      "category": "Industry news",
-      "publishedWindow": "today",
-      "image": null,
-      "source": "Pasquale Pillitteri",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeEpjTlpIV2dWcFV6dm5aVGwzbHlGWTdPMUlWRm9HanZlTlZtSXlmaktoaGxwTjQ3YjV2d2tlZGZQU2RFQlY2dV9CNkFYU2tPUjF0emV1b3p1dGZhRnV3SnJoU3lmMVpHVHpOUXB0dlIzVGxrNTYyLVI0NkZidU15MFh5aHYtYXc?oc=5",
-      "pubDate": "Sat, 05 Dec 2026 16:31:36 GMT"
-    },
-    {
-      "headline": "Gemini 4 Neon hits 100 trillion tokens; Antigravity DAUs up 60%",
-      "background": "Google's AI product lineup continues to evolve rapidly, with token throughput and daily active user metrics being used as proxy signals for adoption and model capability at scale.",
-      "keyFindings": [
-        "Gemini 4 Neon has processed over 100 trillion tokens, indicating significant deployment scale",
-        "Antigravity — a Google AI product — has seen daily active users increase 60%",
-        "These metrics suggest strong growth in AI-native product usage but reveal nothing about task success, retention depth, or user satisfaction"
-      ],
-      "implications": "Headline usage metrics like token counts and DAU growth are useful competitive signals but should not be conflated with product quality or user value. Teams benchmarking AI tools should weight task completion and satisfaction data more heavily than throughput figures.",
-      "tags": [
-        "AI Products",
-        "Google",
-        "Product Metrics"
-      ],
-      "featured": false,
-      "type": "research",
-      "category": "Industry news",
-      "publishedWindow": "today",
-      "image": null,
-      "source": "Pasquale Pillitteri",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNS0VnNVM0UlpxLUp2UUN5SFRjc2ItaXZhM3VvUVJoTldXYUVfYWZIS1ZJWEJSVklZVGxvYVAyUEM2c2Y2OTNQX1RrRVFscmVOR19wRTkweERTbXJMU3NNd0d6dmNkeWVtOUpTS0N0bFdheHFMdklMLVcyZGp6RElIZEFVVnVUMGp5X2h3d1FhMi1zRnhnbmE3cW5B?oc=5",
-      "pubDate": "Sat, 05 Dec 2026 16:29:21 GMT"
-    },
-    {
-      "headline": "How product metrics should actually shape development decisions",
-      "background": "There is a persistent gap between teams that collect product metrics and teams that use them to make specific development decisions. Data instrumentation is common; acting on it systematically is not.",
-      "keyFindings": [
-        "The piece argues that in a crowded app market, measurement discipline is now a competitive differentiator, not just a hygiene factor",
-        "Metrics should be tied directly to development prioritization decisions, not treated as reporting outputs",
-        "No specific frameworks or metric taxonomies were detailed in the available snippet"
-      ],
-      "implications": "Product teams should audit whether their current metrics are connected to explicit decision triggers — if a metric moves, is there a defined response? Without that link, instrumentation overhead doesn't translate to better products.",
-      "tags": [
-        "Product Metrics",
-        "Data-Driven Design",
-        "Prioritization"
-      ],
-      "featured": false,
-      "type": "opinion",
-      "category": "Product design",
-      "publishedWindow": "today",
-      "image": "https://cdn-images-1.medium.com/max/2600/1*dX97AoL6mOVxsisEoSBnng.png",
-      "source": "Product Design on Medium",
-      "link": "https://medium.com/flux-it-thoughts/the-value-behind-data-how-metrics-guide-product-development-bdb85ca556b0?source=rss------product_design-5",
-      "pubDate": "Sat, 05 Dec 2026 16:04:07 GMT"
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMW5SSnFfLWNrM0JCTFF2Z2xKaWtNT0VGalYzSktGMUdsNGhiN1RfVW9FRmIzUGIzRlhrdU5SOE1LMjhPWjV4YTFTYkNob3p1VVF0bGtVbjBPVVBSbFV6TUtISF85ZnM4QjQzX05UVzFyRWFJR2ZiYTVEZHJzZ0pqbV9iME4yd0ZjREdaaVRnRQ?oc=5",
+      "pubDate": "Sun, 06 Dec 2026 08:30:33 GMT"
     }
   ]
 }
