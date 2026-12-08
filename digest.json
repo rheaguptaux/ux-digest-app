@@ -1,130 +1,154 @@
 {
-  "generatedAt": "2026-12-08T01:25:17.211Z",
+  "generatedAt": "2026-12-08T23:12:01.806Z",
   "items": [
     {
-      "headline": "Smart rings live and die by half a millimetre",
-      "background": "Smart ring makers like Oura, Samsung, and RingConn are competing in a market where sizing is a core hardware constraint — unlike smartwatches with adjustable bands, rings must be sized exactly right, making fit a product and UX problem unique to the category.",
+      "headline": "AI Agents Shift UX From Doing to Allowing",
+      "background": "As AI agents capable of taking autonomous actions on behalf of users move from prototype to product, designers face a gap: most interface conventions assume a human is directly performing each step, not granting permission for a system to act.",
       "keyFindings": [
-        "Ring sizing disputes at companies apparently cluster around 0.5mm increments, suggesting tolerance thresholds are genuinely contested internally",
-        "The fit problem is recurring and unresolved across multiple smart ring manufacturers, not unique to one player",
-        "Late-night internal debates over millimetre-level specs signal that hardware tolerances directly drive user experience outcomes in wearables"
+        "The primary interface in agentic systems shifts to permissions, previews, and confirmation flows rather than task UI",
+        "Users' core job becomes granting and revoking allowance, not executing steps",
+        "Progress visibility and mid-task intervention points become critical design surfaces that most current products lack"
       ],
-      "implications": "If you're designing for or evaluating wearable hardware, sizing UX is not a packaging afterthought — it's a primary retention and return-rate driver. Worth auditing how your sizing guidance, try-before-you-buy flows, or size recommendation tools are built.",
+      "implications": "Teams building agentic features need to treat permission design and confirmation choreography as first-class UX work — not afterthoughts bolted onto existing flows. If your product is adding any autonomous action capability, audit what happens when a user wants to pause, review, or undo mid-task.",
       "tags": [
-        "Wearables",
-        "Hardware UX",
-        "Sizing"
-      ],
-      "featured": false,
-      "type": "opinion",
-      "category": "Product design",
-      "publishedWindow": "today",
-      "image": "https://cdn-images-1.medium.com/max/1512/1*KXZLDFTL0VnE-DmKcKQJHQ.png",
-      "source": "Product Design on Medium",
-      "link": "https://medium.com/@amaury.kosman/the-millimetre-problem-5f25a600313f?source=rss------product_design-5",
-      "pubDate": "Tue, 08 Dec 2026 00:56:22 GMT"
-    },
-    {
-      "headline": "How 'reasonable' design decisions erase some users",
-      "background": "Inclusive design discourse often focuses on obvious accessibility failures, but a quieter problem is how default assumptions embedded in normal product decisions — around language, body type, family structure, ability, or behaviour — systematically make certain users invisible without anyone intending harm.",
-      "keyFindings": [
-        "Product decisions framed as reasonable defaults can structurally disadvantage users whose needs don't match the assumed majority",
-        "The piece argues invisibility — not outright exclusion — is the more common and harder-to-detect equity problem in design",
-        "Assumption-laden defaults tend to compound: each individually defensible decision stacks to create a product that works poorly for the same overlooked groups"
-      ],
-      "implications": "During design reviews and user story writing, explicitly naming who your assumptions centre is more effective than generic 'edge case' audits. This applies especially to onboarding flows, form design, and notification logic where defaults are rarely questioned.",
-      "tags": [
-        "Inclusive Design",
-        "Accessibility",
-        "Assumptions"
+        "Agentic AI",
+        "Permissions Design",
+        "Interaction Design"
       ],
       "featured": true,
       "type": "opinion",
       "category": "Product design",
       "publishedWindow": "today",
-      "image": "https://cdn-images-1.medium.com/max/1536/1*bFN94S-QVHIeXCwUZO_ZsQ.png",
+      "image": "https://cdn-images-1.medium.com/max/2600/1*hfbe39ZFGzRlOAOCc6Em9Q.png",
       "source": "Product Design on Medium",
-      "link": "https://zohreabbasi.medium.com/the-assumptions-we-build-into-design-e9da927ae765?source=rss------product_design-5",
-      "pubDate": "Tue, 08 Dec 2026 00:11:29 GMT"
+      "link": "https://medium.com/@sidhanshumonga/part-2-when-ai-starts-acting-for-us-who-controls-the-experience-3d27d58da7c4?source=rss------product_design-5",
+      "pubDate": "Tue, 08 Dec 2026 22:23:59 GMT"
     },
     {
-      "headline": "Missing colour variants cost you the sale — here's the fix",
-      "background": "E-commerce product pages routinely fail to surface variant availability in ways that match how shoppers actually browse — by colour first, then size — leading to silent drop-off when customers can't tell whether alternatives exist.",
+      "headline": "Defining What Design Actually Means Now",
+      "background": "Generative AI tools can produce layouts, copy, and prototypes on demand, which has renewed a longstanding argument about whether design is a craft skill, a thinking process, or something else entirely — and which of those AI can or cannot replace.",
       "keyFindings": [
-        "Shoppers who find a product in the wrong colour but can't see other colour options abandon rather than search, even when variants exist",
-        "The fix is surfacing colour swatches or variant links directly on the product listing page, not just on the product detail page",
-        "The problem is framed as a discoverability failure, not a preference failure — the shopper wanted the product but the UI didn't complete the sale"
+        "The piece questions whether AI output that looks designed is actually the product of design as a discipline",
+        "Distinguishing between design as aesthetic execution versus design as problem framing becomes more urgent as generation tools mature"
       ],
-      "implications": "If your product cards or PDP headers don't show all available colour variants inline, you're likely losing conversion from interested shoppers. Audit whether your variant switcher is visible above the fold before a user has committed to a specific listing.",
+      "implications": "Worth reading critically rather than prescriptively — the piece surfaces a definitional debate that affects how teams justify design headcount and how junior designers position their own value. No single answer, but the question is increasingly unavoidable.",
       "tags": [
-        "E-commerce",
-        "Conversion",
-        "Product Pages"
+        "Design Practice",
+        "AI tools",
+        "Design Strategy"
       ],
       "featured": false,
       "type": "opinion",
       "category": "UX",
       "publishedWindow": "today",
-      "image": "https://cdn-images-1.medium.com/max/1600/1*aanxxoIB_76UhdHiNY4qfg.png",
+      "image": "https://cdn-images-1.medium.com/max/2600/1*cn5eiZvQtz3jfQSMPZUKCg@2x.jpeg",
       "source": "UX on Medium",
-      "link": "https://medium.com/@oliver_44757/why-shoppers-leave-when-they-cant-see-your-other-colors-and-the-simple-fix-e2433a758749?source=rss------ux-5",
-      "pubDate": "Tue, 08 Dec 2026 00:01:35 GMT"
+      "link": "https://medium.com/design-pulse/what-even-is-design-in-the-age-of-ai-9a10faa165f5?source=rss------ux-5",
+      "pubDate": "Tue, 08 Dec 2026 22:02:42 GMT"
     },
     {
-      "headline": "Mobile app designed for Deaf students to find study spaces",
-      "background": "Deaf and hard-of-hearing students face specific friction in shared campus environments — noise level indicators, verbal announcements, and informal social cues about space availability don't work for them — a gap rarely addressed in campus app design.",
+      "headline": "AI Is Speeding Up Design — But Stunting Junior Growth",
+      "background": "Adoption of AI tools in design workflows has accelerated quickly, with many practitioners reporting significant productivity gains. Less discussed is what skill-building looks like when foundational tasks are increasingly delegated to AI before juniors have mastered them.",
       "keyFindings": [
-        "The Over Here app was designed specifically to help Deaf and hard-of-hearing students locate suitable study spaces on campus",
-        "The design process centred the DHH community's actual navigation and communication needs rather than adapting a hearing-first model",
-        "The case study documents inclusive design methodology applied to a spatial/wayfinding problem"
+        "AI tools demonstrably speed up execution tasks like layout, copy iteration, and asset generation",
+        "Junior designers risk skipping the slow, error-prone practice cycles that build judgment and pattern recognition",
+        "The article frames this as a structural problem for the pipeline of senior talent, not just an individual learning issue"
       ],
-      "implications": "Wayfinding and space-finding apps almost universally assume auditory awareness. This project is a useful reference for teams designing campus, library, or coworking tools who want to audit hearing-dependent assumptions in their own products.",
+      "implications": "Design leads hiring or mentoring junior staff should be deliberate about which tasks AI handles and which are preserved as learning surfaces. Speed gains at the team level may trade off against depth of skill development over a 2-3 year horizon.",
       "tags": [
-        "Accessibility",
-        "Wayfinding",
-        "Deaf/HoH"
+        "Design Education",
+        "AI tools",
+        "Team Craft"
       ],
       "featured": false,
       "type": "opinion",
       "category": "Research",
       "publishedWindow": "today",
-      "image": "https://cdn-images-1.medium.com/max/1539/1*7g6ejGaoRXqnCQdeI_oy_g.png",
+      "image": "https://cdn-images-1.medium.com/max/1943/1*Z_ttDx6ZK9P0ifJQTGqY2w.png",
       "source": "UX Research on Medium",
-      "link": "https://medium.com/tylerdi/over-here-mobile-app-f02b13342daf?source=rss------ux_research-5",
-      "pubDate": "Mon, 07 Dec 2026 23:23:49 GMT"
+      "link": "https://medium.com/@bkothari00/designing-under-the-influence-of-ai-3b90111d241a?source=rss------ux_research-5",
+      "pubDate": "Tue, 08 Dec 2026 21:28:36 GMT"
     },
     {
-      "headline": "SEO agency promotional content — not relevant",
-      "background": "This is a press release for a Vietnamese SEO agency and contains no UX, product, or tech research findings.",
+      "headline": "A Speculative Look at Agentic UX Patterns in 2027",
+      "background": "Near-term forecasts for agentic AI products are proliferating, but most focus on capability rather than interaction model. This piece attempts to sketch what the actual user-facing experience of agent-driven products might look like within a few years.",
       "keyFindings": [
-        "Promotional content only",
-        "No findings applicable to UX or product work",
-        "Not editorially relevant to this digest"
+        "Predicts that most user interactions with software will be mediated through intent declaration rather than direct manipulation",
+        "Envisions persistent agents that maintain context across sessions rather than resetting per conversation",
+        "Suggests the dominant UI metaphor may shift from dashboards to briefings or status summaries"
       ],
-      "implications": "Not applicable.",
+      "implications": "Treat as directional provocation rather than a roadmap — useful for scenario planning and design principles work, less so for immediate sprint decisions. Worth sharing with product strategy teams thinking beyond the next 12 months.",
       "tags": [
-        "Off-topic"
+        "Agentic AI",
+        "Futures",
+        "Interaction Design"
+      ],
+      "featured": false,
+      "type": "opinion",
+      "category": "Product design",
+      "publishedWindow": "today",
+      "image": "https://cdn-images-1.medium.com/max/1024/1*jhv_cBoci5Du1VWh6ykk8A.jpeg",
+      "source": "Product Design on Medium",
+      "link": "https://medium.com/@adrien_morvan/the-agentic-product-ux-of-2027-cbb70e28b150?source=rss------product_design-5",
+      "pubDate": "Tue, 08 Dec 2026 20:56:01 GMT"
+    },
+    {
+      "headline": "Typeform Adds AI Layer to Usability Testing",
+      "background": "Usability testing has long suffered from a volume problem: running enough sessions to find meaningful friction is time-consuming and expensive. Typeform is entering a growing space of tools trying to use AI to surface product friction at scale.",
+      "keyFindings": [
+        "Typeform's new feature uses AI to analyze usability test responses and flag friction points automatically",
+        "The tool is positioned to uncover issues that might be buried or missed in manual review of open-ended responses",
+        "Launch targets teams already using Typeform for research who want to close the gap between data collection and insight"
+      ],
+      "implications": "If your team already uses Typeform for unmoderated research, this may reduce synthesis time meaningfully — but AI-identified friction points still need human validation before informing design decisions. Watch for how well it handles nuanced qualitative signal versus surface-level patterns.",
+      "tags": [
+        "Usability Testing",
+        "AI tools",
+        "Research Ops"
       ],
       "featured": false,
       "type": "research",
       "category": "Industry news",
       "publishedWindow": "today",
       "image": null,
-      "source": "openPR.com",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZVN4R0kxRDJxdkhMWTBBMTg5bkthbml2TkpZU042X3N5TXJzUndVdjNBSWstckhwemd6Vm1tdS1Ua3NITFpFeWFJUlJELTJCS0pfVVFodTRVV0JLNTVRcEphTHNPTDNiRTNhNGNUUEZRdzBWOWthTnBrTHlDV3FNdnlodDhqZWhTTWo3MGtWTXU0Vl9JY1VYcklRaDFidw?oc=5",
-      "pubDate": "Mon, 07 Dec 2026 23:13:14 GMT"
+      "source": "The Manila Times",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNSTFkT0xuQUxlR20xb1AxVngxU0FzbGVoU0JhaW9vZkl3cHBtZTN5LTh3dGxkNWIzejVkNzRhMjJTUXNOdFU2Y1U4c2V5REFuaThEQkdiV0NDNllwc2xZbUF4UTRnb1JEa3ZTX0wzQXgxcVhfbm9NNVNxYnZqS1hES0k0Tk94NWtFeThuQVZ3ZHZpZWxSckNsaTlUa2RTVmRURk1oRm9Zem9Fc0E1ajkydjg5YjZXcXJIVjd3RUtWb1pDbTYtYTl4Vl8yR2pWVzVfZWNGemdlS0R5VXl6ZVotS2lfcUhoQ1BWdVU40gHwAUFVX3lxTE1lb05reUdqYm1NRnI2dmJwYlg4RXJsbHNPanRrVVlBLS0zQkM1T0RQUnljaUdFS3hsenZoYmJuVFY1WnE5VDVRTXVSeGZENlJOSG1YNTFUdU1fbU42MXJwMFp0aXc1S2ZsOFFmeXd4ZC0ycWNTNU15cG80bHMyak13S3pXUWxiTThaLXlaTTh1aUVnaTNFV3FnaGhXOWNSZU80SDZvenJZRTV2bmJjMTZqYkZkRFBzVjNuM29vY1ROVGFiTlJUTkFJVkJHRl9EbFdnN3piUTZCdmJnOVo3MDd0bjJyMmRKN190cFhrNXg2NA?oc=5",
+      "pubDate": "Tue, 08 Dec 2026 14:04:41 GMT"
     },
     {
-      "headline": "Astrocyte media market report — not relevant",
-      "background": "This is a biotech/life sciences market forecast report with no connection to UX, product design, or technology practice.",
+      "headline": "How AI Handles Revenue Management in Transit and Events",
+      "background": "Revenue management systems in transportation and live events involve complex, real-time pricing and inventory decisions historically requiring specialized analysts. Wiremind is applying AI to automate and optimize these decisions at scale.",
       "keyFindings": [
-        "Market research content for neuroscience cell culture products",
-        "No findings applicable to UX or product work",
-        "Not editorially relevant to this digest"
+        "Wiremind's platform uses AI to handle dynamic pricing and demand forecasting for transport and events sectors",
+        "CEO Colin Girault-Matz describes the system as augmenting analyst decisions rather than fully replacing them",
+        "The company operates in a niche where pricing errors have immediate, significant revenue consequences"
       ],
-      "implications": "Not applicable.",
+      "implications": "Peripheral to most UX and product work, but relevant for anyone designing decision-support tools in high-stakes domains — the augmentation framing and error-cost context are worth noting.",
       "tags": [
-        "Off-topic"
+        "AI Decision Systems",
+        "Revenue Management",
+        "Enterprise AI"
+      ],
+      "featured": false,
+      "type": "research",
+      "category": "Industry news",
+      "publishedWindow": "today",
+      "image": null,
+      "source": "Pulse 2.0",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBqd1lpRTl6VGRKRFRRbHR4THp6dlRFSmF5WHVGS3cwV3FxbTNEOFhxemlzbG5nV29TdzVYSGd2bkVkZ2pIU3VveUd4bGNMRVlDMUJTX2xtQUxGUGpicG1sOFZ1NS1MbFBDNGw0ZUo4SUpWSTA?oc=5",
+      "pubDate": "Tue, 08 Dec 2026 13:00:21 GMT"
+    },
+    {
+      "headline": "Nitrogen Evaporators Market Forecast to 2035",
+      "background": "This is a market research report on laboratory equipment used in biomarker and metabolomics research. It has no relevance to UX, product design, or technology practice.",
+      "keyFindings": [
+        "Report covers nitrogen evaporator market growth projections through 2035",
+        "Driven by demand in biomarker validation and metabolomics research"
+      ],
+      "implications": "No applicable takeaway for UX, product, or tech practitioners. This article appears to have been included in error.",
+      "tags": [
+        "Market Research",
+        "Life Sciences"
       ],
       "featured": false,
       "type": "research",
@@ -132,98 +156,73 @@
       "publishedWindow": "today",
       "image": null,
       "source": "IndexBox",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdGFWeWVaSkx3eG5wNVliek5GalJjRVZQR0N1VGZWY1RaZTFDOHA0aEhTdGRkVnVjNWR0M2R0ZDI1TzFwYlJ6VFlrT0FvSkN2S2Z5YWs2Qzl1ZHY0SnRaZUdxcHhvOVRRT3RZUWdEUDVTaVp3QjF3Qk40R3AzN0pRdFVqU0xsRFVKT0FLZlQ2Rk5mMFVqd0N3VTBidkxpTFRYM2V6WEkyMHZoTmpTbF9ETGF2NlVYYmp2UTdmWXZTdUZKckJ5UkcwRFpUSHNwUmhOeUtF?oc=5",
-      "pubDate": "Mon, 07 Dec 2026 22:26:15 GMT"
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPVWlUSnRwRjlfUGI3bnAxd0ItYmtUMXlrUC1zUmQwamdCYjdJc21FT2FsTm92R0VObUE5X1BvdVd2ZmQ2MS10aVBNcEYzVkhMWW11bEFQMnprYndmb2J5STZ3OGI1cTlVUUxLZ2E2SFM0NzVZOW1fVUZDNVBXVW9qOEx4UUw2eFlhT2hzaUNHa1lNdlR0Nlh4bjlRV1NLSWtpTXhFcjhZdy1PSVBTYndOaHU1Q1NIWHYySXgwcWd2bzhMWDhlZjBQQnJBbDljTTBibnpubUtVR0d2NHRWdlFCazBnUks?oc=5",
+      "pubDate": "Tue, 08 Dec 2026 11:11:12 GMT"
     },
     {
-      "headline": "PCR polymerase market report — not relevant",
-      "background": "This is a life sciences industry market forecast with no connection to UX, product design, or technology practice.",
+      "headline": "Make Your Design System Docs Readable by AI Agents",
+      "background": "As AI coding and design agents increasingly consume documentation to generate UI components and make implementation decisions, design system docs written for human readers are turning out to be poorly structured for machine interpretation — causing agent errors and inconsistent output.",
       "keyFindings": [
-        "Market research content for clinical diagnostics reagents",
-        "No findings applicable to UX or product work",
-        "Not editorially relevant to this digest"
+        "Findings from approximately 1,000 agent runs show agents frequently misinterpret or ignore ambiguously structured design system docs",
+        "Common failure points include implicit context, inconsistent naming conventions, and prose descriptions where structured data would work better",
+        "Murphy identifies specific page-level changes — like explicit state tables and machine-readable token references — that measurably improve agent accuracy"
       ],
-      "implications": "Not applicable.",
+      "implications": "If your design system is being consumed by AI agents in any part of your stack — Copilot, Cursor, internal tooling — this is immediately actionable. Audit docs for implicit assumptions and replace narrative descriptions of component behavior with structured, explicit formats.",
       "tags": [
-        "Off-topic"
-      ],
-      "featured": false,
-      "type": "research",
-      "category": "Industry news",
-      "publishedWindow": "today",
-      "image": null,
-      "source": "IndexBox",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNU2RUOUVmN25HSGFrZUtGcDNjczZHaFRpVDJaaFJPRlZ1dWp2SUFITXNhYmxVcG16c1B2WFZfSzE3SHA0bUJiMmg2OEd6OXdwUFYxeUxEcUszNzU2NlBLaTRORnRQUGR6QkxuUl9ucEFGcEtKMmo1MERWZ2JTeGFsbnJpZVZqOHNfUDZrM1NYUFdxUmVVRV9EelJTNEFLV3NGQUE0RW9mM3IwaGp1amZMRTdIdFdGY2FuSGgtMGZBTkFkcGdmUmxlS1N6QU93cHlNaUtTWkczMUxBNjdmcFpnWEZ3MFd4eFBKQjFj?oc=5",
-      "pubDate": "Mon, 07 Dec 2026 22:16:12 GMT"
-    },
-    {
-      "headline": "Seven UX/UI skills to build before 2027",
-      "background": "As AI tools reshape the UX practitioner's toolkit and product teams get leaner, there's ongoing debate about which skills will differentiate designers in the near term versus which are being automated or commoditised.",
-      "keyFindings": [
-        "The piece identifies seven specific skills worth investing in ahead of 2027, though the snippet doesn't enumerate them — click-through required for the full list",
-        "The framing implies some current UX skills are losing value, making the selection criteria itself a signal worth examining",
-        "Published on Medium, so treat as practitioner opinion rather than research-backed analysis"
-      ],
-      "implications": "Useful for personal development planning or team hiring rubrics, but verify the rationale behind each skill recommendation — opinion pieces on 'future skills' vary widely in rigour. Cross-reference against job posting trends for harder signal.",
-      "tags": [
-        "Career Development",
-        "Design Skills",
-        "AI tools"
-      ],
-      "featured": false,
-      "type": "research",
-      "category": "Industry news",
-      "publishedWindow": "today",
-      "image": null,
-      "source": "Medium",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNX01VRXVBTFVnLVBua1N3SEswRTZBVFpTZEQ1anRkVTF3SnlQakl2OGRmX2NBTFZmV1pHa2ZVc0c4Y1JsVEk5RHF2Nzg1VThXRUx4QmV2VXNUNXowZDQyZ1RMRlh6VkRCMXZwUlB0N2V4YUZkU3dkR2lfVzBDaEJKVUNfc25oSmxtc0Nn?oc=5",
-      "pubDate": "Mon, 07 Dec 2026 20:04:03 GMT"
-    },
-    {
-      "headline": "Critical Shibboleth flaw allows full authentication bypass",
-      "background": "Shibboleth is a widely used federated identity and SSO system deployed across universities, government agencies, and enterprises. An authentication bypass vulnerability in a system like this is high severity because it affects every service behind that identity provider.",
-      "keyFindings": [
-        "The flaw allows attackers to authenticate as any user without valid credentials, constituting a complete authentication bypass",
-        "Shibboleth's prevalence in higher education and public sector makes the blast radius unusually wide",
-        "The severity is classified as critical — patch urgency is high for any organisation running Shibboleth as an identity provider"
-      ],
-      "implications": "If your organisation or any of your enterprise clients uses Shibboleth for SSO, treat this as an immediate ops escalation, not a scheduled patch. Product teams building on top of Shibboleth-backed auth should verify their IdP version and confirm patching status with their infrastructure team.",
-      "tags": [
-        "Security",
-        "Authentication",
-        "SSO"
+        "Design Systems",
+        "AI tools",
+        "Documentation"
       ],
       "featured": true,
       "type": "research",
-      "category": "Industry news",
+      "category": "Design & dev",
       "publishedWindow": "today",
-      "image": null,
-      "source": "Pasquale Pillitteri",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPV0xCLWlaeW9vQ2NQMmpjczBnWnBCbVBMdzh2aHhESmwwaFhINFd6R0VkWXFYb3QyZ01XLTVkekcwVU14OF9HUVRvbFZOd3VjdWNTMEZ3eXkxM0dNTmNWLVpVZUxJNTJYc2R5RGlvemZHYUhzUzgzZjdTV3AzOWw1eWNEUXFETlN6Y29ScHdNZUM?oc=5",
-      "pubDate": "Mon, 07 Dec 2026 19:09:42 GMT"
+      "image": "http://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/how-make-design-system-documentation-ai-ready.jpg",
+      "source": "Articles on Smashing Magazine — For Web Designers And Developers",
+      "link": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
+      "pubDate": "Tue, 08 Dec 2026 10:00:00 GMT"
     },
     {
-      "headline": "Pomelli auto-generates promo videos from your camera roll",
-      "background": "Short-form video content creation remains a bottleneck for small businesses and indie makers who lack video production skills or budget — a gap several AI-assisted tools are attempting to close with varying levels of output quality.",
+      "headline": "UX Conference Announced March 15–26, 2026",
+      "background": "This is a promotional listing for a multi-week online UX training conference with no specific agenda or speaker information provided in the snippet.",
       "keyFindings": [
-        "Pomelli offers three distinct promo video formats generated directly from photos in a user's camera roll",
-        "The workflow requires no manual editing — input is existing photos, output is a formatted promo video",
-        "The launch targets small business owners and solo creators who need social-ready video without production overhead"
+        "Event runs March 15–26, 2026",
+        "Offers up to 5 in-depth training courses for UX professionals"
       ],
-      "implications": "Worth evaluating if you're advising clients on content workflows or building marketing tooling into a product. The key question is output quality consistency across varied photo inputs — test before recommending for client-facing content.",
+      "implications": "No detail available to evaluate relevance or quality. Check the full program before committing time.",
       "tags": [
-        "AI tools",
-        "Content Creation",
-        "Video"
+        "UX Training",
+        "Events"
+      ],
+      "featured": false,
+      "type": "research",
+      "category": "Research",
+      "publishedWindow": "today",
+      "image": null,
+      "source": "NN/g latest articles and announcements",
+      "link": "https://www.nngroup.com/training/march/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+      "pubDate": "Tue, 08 Dec 2026 06:58:29 +0000"
+    },
+    {
+      "headline": "IIM Nagpur Launches Blended MBA in Data Science",
+      "background": "Indian management institutions have been expanding professional and blended-learning programs as demand grows for managers who can work alongside data and AI systems.",
+      "keyFindings": [
+        "IIM Nagpur's new program combines data science and management for working professionals",
+        "Blended format targets practitioners already in industry rather than full-time students"
+      ],
+      "implications": "Relevant only if you or your team are actively evaluating data science credentials in India. Not directly applicable to day-to-day UX or product practice.",
+      "tags": [
+        "Data Science Education",
+        "Professional Development"
       ],
       "featured": false,
       "type": "research",
       "category": "Industry news",
       "publishedWindow": "today",
       "image": null,
-      "source": "Pasquale Pillitteri",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdWUwSmJLMzBLaFk3MFF1d2ZzeUZQYVVGR2RUMVkzdXhIenNZZFhGTzc1OGtBOWU2OFlsLUotNXNKSGh5Zng2S3ZFUEo1d3NnVTVpN1hVcFFpem5qTHpyeWs4alVBb3NQX1BDUFdEb2pYOUpad2RCemhUc1Z1MmJJWjdMNllLV21OU2JyWklvcw?oc=5",
-      "pubDate": "Mon, 07 Dec 2026 18:57:43 GMT"
+      "source": "The Indian Express",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVmpTbzVLM3dJU1ZuYlBlR1F1M0Q3WkFHYUZ6Z0tITnF3MkUwb0dEMG1fVDNBU2FHTHZ2bHZVZmVhU1A5bkRzbmhuNHhkT2VuUmJTWm1LdnVqVW8ycWRGMW4zXzBuNE9nUUVZdm5LVnFWTEROZUxXVkxQVW5WdHlLd3pieVIzM0dtYXFhdTkwOFZfaVhXV2kwTjhMVXN3LTZNZGpXNW1ZQ1RFV2oydDdhRFN1ZmZjUG5RckZCcThUSmpXUmZIX2hhcEZrcFJVdmvSAdYBQVVfeXFMUHQzQTdZcUstWmVxTzVvcjV5dzZLRHM3WWlRNVBNRjdrVnBQcW14cF9OcmlhbnlmREFhVVVrSlZrZEh0U3pYcEtLYm5rNTUxekpaZ1NQajR5aWV6YWNkeERzRmwyMm5vUWw5NUpadUlXNWRXblI5Z1FBcGF2TFRuUk1Ja1NzWkgtbWR4M1d3RjdnYWRkV0piU0s4UGRfVXpzT1VIUVI1eXBtd1UyVlluM01BaHZ5V09pcFBhOHdiUk1kUUJzYmtfU1lkaVZTSWk4QXpESUxoUQ?oc=5",
+      "pubDate": "Tue, 08 Dec 2026 06:20:43 GMT"
     }
   ]
 }
