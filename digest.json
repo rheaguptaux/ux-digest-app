@@ -1,109 +1,130 @@
 {
-  "generatedAt": "2026-12-06T19:56:46.469Z",
+  "generatedAt": "2026-12-08T01:25:17.211Z",
   "items": [
     {
-      "headline": "Figma plus Claude: a practical design workflow breakdown",
-      "background": "Designers are experimenting with combining AI language models and visual design tools, but most accounts are either surface-level or tool-specific. This piece attempts to describe a concrete personal workflow integrating both.",
+      "headline": "Smart rings live and die by half a millimetre",
+      "background": "Smart ring makers like Oura, Samsung, and RingConn are competing in a market where sizing is a core hardware constraint — unlike smartwatches with adjustable bands, rings must be sized exactly right, making fit a product and UX problem unique to the category.",
       "keyFindings": [
-        "Author uses Figma for visual structure and Claude for interactive/conversational exploration of design problems",
-        "Treats the two tools as complementary rather than overlapping — different cognitive modes for different stages",
-        "Workflow positions Claude as a thinking partner, not a generator of final assets"
+        "Ring sizing disputes at companies apparently cluster around 0.5mm increments, suggesting tolerance thresholds are genuinely contested internally",
+        "The fit problem is recurring and unresolved across multiple smart ring manufacturers, not unique to one player",
+        "Late-night internal debates over millimetre-level specs signal that hardware tolerances directly drive user experience outcomes in wearables"
       ],
-      "implications": "Useful framing for designers trying to avoid the trap of using AI tools interchangeably. The two-tool split may help teams define clearer handoff points, but the workflow described is personal and may not transfer directly to collaborative team environments.",
+      "implications": "If you're designing for or evaluating wearable hardware, sizing UX is not a packaging afterthought — it's a primary retention and return-rate driver. Worth auditing how your sizing guidance, try-before-you-buy flows, or size recommendation tools are built.",
       "tags": [
-        "AI tools",
-        "Design workflow",
-        "Figma"
+        "Wearables",
+        "Hardware UX",
+        "Sizing"
       ],
       "featured": false,
       "type": "opinion",
       "category": "Product design",
       "publishedWindow": "today",
-      "image": "https://cdn-images-1.medium.com/max/1600/1*iZkasmogyv0Cqfqu8zuI0w.png",
+      "image": "https://cdn-images-1.medium.com/max/1512/1*KXZLDFTL0VnE-DmKcKQJHQ.png",
       "source": "Product Design on Medium",
-      "link": "https://medium.com/@ut.designer/figma-and-claude-two-different-kinds-of-product-leverage-0d242f6f6d6c?source=rss------product_design-5",
-      "pubDate": "Sun, 06 Dec 2026 19:42:15 GMT"
+      "link": "https://medium.com/@amaury.kosman/the-millimetre-problem-5f25a600313f?source=rss------product_design-5",
+      "pubDate": "Tue, 08 Dec 2026 00:56:22 GMT"
     },
     {
-      "headline": "A single photo exposed a flawed metric no test had caught",
-      "background": "Usability testing often benchmarks features against themselves rather than against real user mental models. This case study from a streaming product shows how an unconventional external observation exposed a fundamental measurement error in a death counter feature.",
+      "headline": "How 'reasonable' design decisions erase some users",
+      "background": "Inclusive design discourse often focuses on obvious accessibility failures, but a quieter problem is how default assumptions embedded in normal product decisions — around language, body type, family structure, ability, or behaviour — systematically make certain users invisible without anyone intending harm.",
       "keyFindings": [
-        "Every internal test compared the counter's number to its own previous state — nobody had evaluated whether the metric answered the question viewers actually had",
-        "A single photo from a streamer revealed the card was being read in a context and sequence designers hadn't accounted for",
-        "The error wasn't in the data or the design execution — it was in the question the metric was built to answer"
+        "Product decisions framed as reasonable defaults can structurally disadvantage users whose needs don't match the assumed majority",
+        "The piece argues invisibility — not outright exclusion — is the more common and harder-to-detect equity problem in design",
+        "Assumption-laden defaults tend to compound: each individually defensible decision stacks to create a product that works poorly for the same overlooked groups"
       ],
-      "implications": "A concrete reminder to validate what question a metric is answering, not just whether it displays correctly. QA and usability testing that only compares a feature to itself will miss category-level errors. Bring in real end-user context — even a single external observation — before shipping instrumentation.",
+      "implications": "During design reviews and user story writing, explicitly naming who your assumptions centre is more effective than generic 'edge case' audits. This applies especially to onboarding flows, form design, and notification logic where defaults are rarely questioned.",
       "tags": [
-        "Metrics",
-        "Usability testing",
-        "Game UX"
+        "Inclusive Design",
+        "Accessibility",
+        "Assumptions"
       ],
       "featured": true,
       "type": "opinion",
       "category": "Product design",
       "publishedWindow": "today",
-      "image": "https://cdn-images-1.medium.com/max/1600/1*6KfqTHG5kVETW1ADbD1lbg.jpeg",
+      "image": "https://cdn-images-1.medium.com/max/1536/1*bFN94S-QVHIeXCwUZO_ZsQ.png",
       "source": "Product Design on Medium",
-      "link": "https://parthsamin.medium.com/a-streamer-sent-me-one-photo-and-it-showed-our-death-counter-had-been-answering-the-wrong-question-8cfbe4923fd8?source=rss------product_design-5",
-      "pubDate": "Sun, 06 Dec 2026 19:27:56 GMT"
+      "link": "https://zohreabbasi.medium.com/the-assumptions-we-build-into-design-e9da927ae765?source=rss------product_design-5",
+      "pubDate": "Tue, 08 Dec 2026 00:11:29 GMT"
     },
     {
-      "headline": "Weekly roundup: AI costs, design systems, shifting UX roles",
-      "background": "Weekly digest covering the period November 30 to December 6, touching on how AI tools are changing team structures, what designers are worth in AI-assisted workflows, and how startups are approaching design operations.",
+      "headline": "Missing colour variants cost you the sale — here's the fix",
+      "background": "E-commerce product pages routinely fail to surface variant availability in ways that match how shoppers actually browse — by colour first, then size — leading to silent drop-off when customers can't tell whether alternatives exist.",
       "keyFindings": [
-        "Flags hidden costs in AI-generated drafts — likely iteration overhead and quality review time not accounted for in productivity claims",
-        "Covers how AI is redistributing responsibilities within cross-functional teams, not just automating tasks",
-        "Includes perspectives on startup design operating systems as a way to maintain coherence at speed"
+        "Shoppers who find a product in the wrong colour but can't see other colour options abandon rather than search, even when variants exist",
+        "The fix is surfacing colour swatches or variant links directly on the product listing page, not just on the product detail page",
+        "The problem is framed as a discoverability failure, not a preference failure — the shopper wanted the product but the UI didn't complete the sale"
       ],
-      "implications": "Useful as a temperature check on current practitioner discourse, but verify individual claims before citing — roundups aggregate opinions alongside findings. The 'hidden costs of AI drafts' thread is worth following up on with primary sources.",
+      "implications": "If your product cards or PDP headers don't show all available colour variants inline, you're likely losing conversion from interested shoppers. Audit whether your variant switcher is visible above the fold before a user has committed to a specific listing.",
       "tags": [
-        "AI tools",
-        "Design systems",
-        "Design ops"
+        "E-commerce",
+        "Conversion",
+        "Product Pages"
       ],
       "featured": false,
       "type": "opinion",
       "category": "UX",
       "publishedWindow": "today",
-      "image": "https://cdn-images-1.medium.com/max/1400/1*yaYrfi-VFzPNNvGLk18XGw.png",
+      "image": "https://cdn-images-1.medium.com/max/1600/1*aanxxoIB_76UhdHiNY4qfg.png",
       "source": "UX on Medium",
-      "link": "https://medium.com/@usabilitycounts/november-30-december-6-round-up-ai-and-team-collaboration-value-of-designers-startup-design-os-1bd3b56aefd5?source=rss------ux-5",
-      "pubDate": "Sun, 06 Dec 2026 19:11:01 GMT"
+      "link": "https://medium.com/@oliver_44757/why-shoppers-leave-when-they-cant-see-your-other-colors-and-the-simple-fix-e2433a758749?source=rss------ux-5",
+      "pubDate": "Tue, 08 Dec 2026 00:01:35 GMT"
     },
     {
-      "headline": "32-creator survey shaped an app for underground artists",
-      "background": "Platforms for independent and underground artists tend to be built around feature lists rather than community identity or career needs. This case study covers how a small-scale research effort reframed the design brief for CypherConnect.",
+      "headline": "Mobile app designed for Deaf students to find study spaces",
+      "background": "Deaf and hard-of-hearing students face specific friction in shared campus environments — noise level indicators, verbal announcements, and informal social cues about space availability don't work for them — a gap rarely addressed in campus app design.",
       "keyFindings": [
-        "A survey of 32 creators shifted the product direction from a feature checklist to identity and community belonging as core values",
-        "Three distinct needs emerged: discovery ('find your people'), performance ('take the mic'), and business literacy ('learn the business')",
-        "Research reframed the design from a tool to a place — a meaningful distinction in information architecture and tone"
+        "The Over Here app was designed specifically to help Deaf and hard-of-hearing students locate suitable study spaces on campus",
+        "The design process centred the DHH community's actual navigation and communication needs rather than adapting a hearing-first model",
+        "The case study documents inclusive design methodology applied to a spatial/wayfinding problem"
       ],
-      "implications": "A practical example of how even modest qualitative research (n=32) can reframe product scope in ways that affect IA, copy, and feature prioritization. Relevant to anyone scoping a community or creator-facing product without a large research budget.",
+      "implications": "Wayfinding and space-finding apps almost universally assume auditory awareness. This project is a useful reference for teams designing campus, library, or coworking tools who want to audit hearing-dependent assumptions in their own products.",
       "tags": [
-        "User research",
-        "Community design",
-        "Creator tools"
+        "Accessibility",
+        "Wayfinding",
+        "Deaf/HoH"
       ],
       "featured": false,
       "type": "opinion",
-      "category": "Product design",
+      "category": "Research",
       "publishedWindow": "today",
-      "image": "https://cdn-images-1.medium.com/max/1400/1*omGWUGhYdnCyfFvNx20jFw.png",
-      "source": "Product Design on Medium",
-      "link": "https://medium.com/@tanishqpandey1997/cypherconnect-designing-one-home-for-underground-artists-675fcdc3bbcc?source=rss------product_design-5",
-      "pubDate": "Sun, 06 Dec 2026 18:36:46 GMT"
+      "image": "https://cdn-images-1.medium.com/max/1539/1*7g6ejGaoRXqnCQdeI_oy_g.png",
+      "source": "UX Research on Medium",
+      "link": "https://medium.com/tylerdi/over-here-mobile-app-f02b13342daf?source=rss------ux_research-5",
+      "pubDate": "Mon, 07 Dec 2026 23:23:49 GMT"
     },
     {
-      "headline": "DNA ladder market forecast to 2035",
-      "background": "Market research report on the DNA ladder reagent segment, driven by growth in genomic research and clinical diagnostics.",
+      "headline": "SEO agency promotional content — not relevant",
+      "background": "This is a press release for a Vietnamese SEO agency and contains no UX, product, or tech research findings.",
       "keyFindings": [
-        "Report projects growth in the DNA ladders market through 2035",
-        "Growth attributed to expanding genomic research and diagnostics demand"
+        "Promotional content only",
+        "No findings applicable to UX or product work",
+        "Not editorially relevant to this digest"
       ],
-      "implications": "Not directly relevant to UX or product practice. Likely misrouted into this content batch.",
+      "implications": "Not applicable.",
       "tags": [
-        "Market research",
-        "Biotech"
+        "Off-topic"
+      ],
+      "featured": false,
+      "type": "research",
+      "category": "Industry news",
+      "publishedWindow": "today",
+      "image": null,
+      "source": "openPR.com",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZVN4R0kxRDJxdkhMWTBBMTg5bkthbml2TkpZU042X3N5TXJzUndVdjNBSWstckhwemd6Vm1tdS1Ua3NITFpFeWFJUlJELTJCS0pfVVFodTRVV0JLNTVRcEphTHNPTDNiRTNhNGNUUEZRdzBWOWthTnBrTHlDV3FNdnlodDhqZWhTTWo3MGtWTXU0Vl9JY1VYcklRaDFidw?oc=5",
+      "pubDate": "Mon, 07 Dec 2026 23:13:14 GMT"
+    },
+    {
+      "headline": "Astrocyte media market report — not relevant",
+      "background": "This is a biotech/life sciences market forecast report with no connection to UX, product design, or technology practice.",
+      "keyFindings": [
+        "Market research content for neuroscience cell culture products",
+        "No findings applicable to UX or product work",
+        "Not editorially relevant to this digest"
+      ],
+      "implications": "Not applicable.",
+      "tags": [
+        "Off-topic"
       ],
       "featured": false,
       "type": "research",
@@ -111,22 +132,89 @@
       "publishedWindow": "today",
       "image": null,
       "source": "IndexBox",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPV0M4VU83UWpiY0hUcXR0Sm5EN0ZNQ0JmMENhOWYxNDg0MXA3dXBYbDFqdkY2b0Fybnd4STdNYzVQSzYtZy1yNVN3dkt3cnZuV0ZWWTh1Ujd5XzhTNkd4Y3VTeXh5RFZlYlUyY3N0MUtyNXh6QkJkcTJObTlmNmhZLUctZHRsclNUdDhCRHBqSjY2T2M1Z1ZpeGlwZGd2bW5nV1NnR1dTamVSeEdwOE13N2ZKM3EybUpPNWFxSGZoMFJXQQ?oc=5",
-      "pubDate": "Sun, 06 Dec 2026 16:56:08 GMT"
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdGFWeWVaSkx3eG5wNVliek5GalJjRVZQR0N1VGZWY1RaZTFDOHA0aEhTdGRkVnVjNWR0M2R0ZDI1TzFwYlJ6VFlrT0FvSkN2S2Z5YWs2Qzl1ZHY0SnRaZUdxcHhvOVRRT3RZUWdEUDVTaVp3QjF3Qk40R3AzN0pRdFVqU0xsRFVKT0FLZlQ2Rk5mMFVqd0N3VTBidkxpTFRYM2V6WEkyMHZoTmpTbF9ETGF2NlVYYmp2UTdmWXZTdUZKckJ5UkcwRFpUSHNwUmhOeUtF?oc=5",
+      "pubDate": "Mon, 07 Dec 2026 22:26:15 GMT"
     },
     {
-      "headline": "Qualcomm Firewheel leak: AI chip with HBM-class memory",
-      "background": "On-device AI performance is constrained by memory bandwidth, and HBM (high-bandwidth memory) has been largely confined to data center GPUs. A leak suggests Qualcomm's Firewheel may bring HBM-class memory to an AI coprocessor.",
+      "headline": "PCR polymerase market report — not relevant",
+      "background": "This is a life sciences industry market forecast with no connection to UX, product design, or technology practice.",
       "keyFindings": [
-        "Leaked specs point to HBM-class memory in a Qualcomm AI coprocessor, which would be unusual outside server hardware",
-        "If accurate, Firewheel would represent a significant jump in local AI inference capability for edge devices",
-        "Details are unconfirmed — sourced from a leak, not official disclosure"
+        "Market research content for clinical diagnostics reagents",
+        "No findings applicable to UX or product work",
+        "Not editorially relevant to this digest"
       ],
-      "implications": "Treat as unverified. If the specs hold, on-device AI capabilities for mobile and edge products could increase substantially, which would affect design assumptions around latency, offline functionality, and what AI features are viable without cloud calls.",
+      "implications": "Not applicable.",
       "tags": [
-        "AI hardware",
-        "On-device AI",
-        "Qualcomm"
+        "Off-topic"
+      ],
+      "featured": false,
+      "type": "research",
+      "category": "Industry news",
+      "publishedWindow": "today",
+      "image": null,
+      "source": "IndexBox",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNU2RUOUVmN25HSGFrZUtGcDNjczZHaFRpVDJaaFJPRlZ1dWp2SUFITXNhYmxVcG16c1B2WFZfSzE3SHA0bUJiMmg2OEd6OXdwUFYxeUxEcUszNzU2NlBLaTRORnRQUGR6QkxuUl9ucEFGcEtKMmo1MERWZ2JTeGFsbnJpZVZqOHNfUDZrM1NYUFdxUmVVRV9EelJTNEFLV3NGQUE0RW9mM3IwaGp1amZMRTdIdFdGY2FuSGgtMGZBTkFkcGdmUmxlS1N6QU93cHlNaUtTWkczMUxBNjdmcFpnWEZ3MFd4eFBKQjFj?oc=5",
+      "pubDate": "Mon, 07 Dec 2026 22:16:12 GMT"
+    },
+    {
+      "headline": "Seven UX/UI skills to build before 2027",
+      "background": "As AI tools reshape the UX practitioner's toolkit and product teams get leaner, there's ongoing debate about which skills will differentiate designers in the near term versus which are being automated or commoditised.",
+      "keyFindings": [
+        "The piece identifies seven specific skills worth investing in ahead of 2027, though the snippet doesn't enumerate them — click-through required for the full list",
+        "The framing implies some current UX skills are losing value, making the selection criteria itself a signal worth examining",
+        "Published on Medium, so treat as practitioner opinion rather than research-backed analysis"
+      ],
+      "implications": "Useful for personal development planning or team hiring rubrics, but verify the rationale behind each skill recommendation — opinion pieces on 'future skills' vary widely in rigour. Cross-reference against job posting trends for harder signal.",
+      "tags": [
+        "Career Development",
+        "Design Skills",
+        "AI tools"
+      ],
+      "featured": false,
+      "type": "research",
+      "category": "Industry news",
+      "publishedWindow": "today",
+      "image": null,
+      "source": "Medium",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNX01VRXVBTFVnLVBua1N3SEswRTZBVFpTZEQ1anRkVTF3SnlQakl2OGRmX2NBTFZmV1pHa2ZVc0c4Y1JsVEk5RHF2Nzg1VThXRUx4QmV2VXNUNXowZDQyZ1RMRlh6VkRCMXZwUlB0N2V4YUZkU3dkR2lfVzBDaEJKVUNfc25oSmxtc0Nn?oc=5",
+      "pubDate": "Mon, 07 Dec 2026 20:04:03 GMT"
+    },
+    {
+      "headline": "Critical Shibboleth flaw allows full authentication bypass",
+      "background": "Shibboleth is a widely used federated identity and SSO system deployed across universities, government agencies, and enterprises. An authentication bypass vulnerability in a system like this is high severity because it affects every service behind that identity provider.",
+      "keyFindings": [
+        "The flaw allows attackers to authenticate as any user without valid credentials, constituting a complete authentication bypass",
+        "Shibboleth's prevalence in higher education and public sector makes the blast radius unusually wide",
+        "The severity is classified as critical — patch urgency is high for any organisation running Shibboleth as an identity provider"
+      ],
+      "implications": "If your organisation or any of your enterprise clients uses Shibboleth for SSO, treat this as an immediate ops escalation, not a scheduled patch. Product teams building on top of Shibboleth-backed auth should verify their IdP version and confirm patching status with their infrastructure team.",
+      "tags": [
+        "Security",
+        "Authentication",
+        "SSO"
+      ],
+      "featured": true,
+      "type": "research",
+      "category": "Industry news",
+      "publishedWindow": "today",
+      "image": null,
+      "source": "Pasquale Pillitteri",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPV0xCLWlaeW9vQ2NQMmpjczBnWnBCbVBMdzh2aHhESmwwaFhINFd6R0VkWXFYb3QyZ01XLTVkekcwVU14OF9HUVRvbFZOd3VjdWNTMEZ3eXkxM0dNTmNWLVpVZUxJNTJYc2R5RGlvemZHYUhzUzgzZjdTV3AzOWw1eWNEUXFETlN6Y29ScHdNZUM?oc=5",
+      "pubDate": "Mon, 07 Dec 2026 19:09:42 GMT"
+    },
+    {
+      "headline": "Pomelli auto-generates promo videos from your camera roll",
+      "background": "Short-form video content creation remains a bottleneck for small businesses and indie makers who lack video production skills or budget — a gap several AI-assisted tools are attempting to close with varying levels of output quality.",
+      "keyFindings": [
+        "Pomelli offers three distinct promo video formats generated directly from photos in a user's camera roll",
+        "The workflow requires no manual editing — input is existing photos, output is a formatted promo video",
+        "The launch targets small business owners and solo creators who need social-ready video without production overhead"
+      ],
+      "implications": "Worth evaluating if you're advising clients on content workflows or building marketing tooling into a product. The key question is output quality consistency across varied photo inputs — test before recommending for client-facing content.",
+      "tags": [
+        "AI tools",
+        "Content Creation",
+        "Video"
       ],
       "featured": false,
       "type": "research",
@@ -134,99 +222,8 @@
       "publishedWindow": "today",
       "image": null,
       "source": "Pasquale Pillitteri",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPc0JWZkJtUGd5cWUwWkI3N3MyT0pWeHU1eWZPUmltU3JBR1ZGTHgzUXdzRXB1THZIQzNZTjVTRF93ZENZV1pEWFVVckV4TkdTVVNKY2dNbGszbzdUQVFrb2N5Nmo0R3B3RWhibFNQVnN4VkI4NktzOHJoTkR5NkNDOXVrZU9iQlZjek1TTko2YTdjVkpNNG9YQjZBazZiRG1rZ3JmY2Nad1JtUQ?oc=5",
-      "pubDate": "Sun, 06 Dec 2026 16:22:02 GMT"
-    },
-    {
-      "headline": "Microsoft Freehand lets AI models control their own decisions",
-      "background": "Most AI deployment frameworks constrain model behavior tightly through explicit rules or guardrails. Microsoft's Freehand appears to take the opposite approach, giving models more agency over their own decision paths.",
-      "keyFindings": [
-        "Freehand is a harness — a framework layer — that allows models to make more autonomous decisions rather than following a fixed instruction chain",
-        "Positions Microsoft in the emerging 'agentic AI' infrastructure space alongside tools like LangGraph and AutoGen",
-        "Degree of model autonomy and what guardrails remain in place are not detailed in the snippet"
-      ],
-      "implications": "Relevant for product teams building on Microsoft AI infrastructure or evaluating agentic workflows. More model autonomy raises real questions about predictability and auditability in user-facing products — worth tracking before adopting in production contexts.",
-      "tags": [
-        "Agentic AI",
-        "AI infrastructure",
-        "Microsoft"
-      ],
-      "featured": false,
-      "type": "research",
-      "category": "Industry news",
-      "publishedWindow": "today",
-      "image": null,
-      "source": "Pasquale Pillitteri",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYkxUREU3RFdCdG1wMUFGY2FCd2M0N0RncDlTeFE2bHI4aDFEeWt3d2oxMXJ5WGtyM1h2aGlkdDZlbnNZNUZZWlpDTm9TOGdUaHF3eXZWaDNPUENtb2J3VjVGNHZ5ejJYX25OajNSUV9QN1ZUOXdjNDZBOU5oWk9mTWpjWjR1ZnBURHFKRmEzV0l3VUtDb054MkhTWnVieVk5MjVGcg?oc=5",
-      "pubDate": "Sun, 06 Dec 2026 16:21:49 GMT"
-    },
-    {
-      "headline": "Bitcoin quantum migration modeled at 64 days",
-      "background": "Quantum computing's potential to break elliptic curve cryptography — the basis of Bitcoin's security — has been a theoretical concern for years. Researcher Fisch has now published math estimating how long a migration to quantum-safe cryptography would take.",
-      "keyFindings": [
-        "Fisch's model estimates Bitcoin could be migrated to quantum-resistant cryptography in 64 days under specific conditions",
-        "The analysis focuses on the migration timeline math, not on the imminence of a quantum threat",
-        "Practical execution of such a migration would require broad network consensus, which the model may not fully account for"
-      ],
-      "implications": "Primarily relevant to teams building on blockchain infrastructure or advising on long-term cryptographic risk. The 64-day figure is a modeling output, not a commitment or roadmap — context and assumptions behind it matter before citing it.",
-      "tags": [
-        "Cryptography",
-        "Blockchain",
-        "Quantum computing"
-      ],
-      "featured": false,
-      "type": "research",
-      "category": "Industry news",
-      "publishedWindow": "today",
-      "image": null,
-      "source": "Pasquale Pillitteri",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeElsbkF4Mmd2TVpJM1J0VGlFOFBDSlVqRWlrX0VkZWN3dGZUQzlEZVZ3S2NQcmpxWFdzNnNTNC15aDh1eVhmazViT014MzZ4bktMdll2SmcyVUxJMnJpU28wSDg0QUhsSjdaLVpFVml5QV9JeDB5czMxdFZrRXFCSDVEVlVIMHZxR0xCVjhhRUlvZw?oc=5",
-      "pubDate": "Sun, 06 Dec 2026 16:17:56 GMT"
-    },
-    {
-      "headline": "Bulletin board: UX redesigns, Roundabout anniversary, civic tools",
-      "background": "A personal newsletter bulletin covering a mix of UX case studies, a one-year milestone for the Roundabout publication, and a civic personality tool.",
-      "keyFindings": [
-        "Aggregates UX redesign examples described as 'glow-ups' — before/after improvements",
-        "Marks one year of the Roundabout newsletter",
-        "Includes a civic personality quiz — format and purpose unclear from snippet"
-      ],
-      "implications": "Light reading rather than a reference source. The redesign examples may be worth reviewing for inspiration, but no methodological detail is evident from the snippet.",
-      "tags": [
-        "Design inspiration",
-        "Newsletter"
-      ],
-      "featured": false,
-      "type": "research",
-      "category": "Industry news",
-      "publishedWindow": "today",
-      "image": null,
-      "source": "Substack",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0wQklVUVIwdjdWanFaZ2xBZWU2NlpCWGdQZ2d2dmpGWVhNYV9iX2VyYlpGVGNlb28yQ1hjZ0RlQTE3YUZIR2ZOT25yWmJ1OXYzbE16NkFlcUd6cExyekNHU2lrdThZWTlnSG1SWHFkMDlTX3Mx?oc=5",
-      "pubDate": "Sun, 06 Dec 2026 14:15:35 GMT"
-    },
-    {
-      "headline": "Kali Linux setup guide for security testing",
-      "background": "Kali Linux is a standard penetration testing distribution, but its setup has enough configuration steps — particularly for specific hardware and testing environments — that setup guides remain in consistent demand.",
-      "keyFindings": [
-        "Covers installation and initial configuration of Kali Linux specifically oriented toward security testing use cases",
-        "Likely addresses tool activation, network configuration, or VM setup based on typical guides of this type",
-        "No novel findings — this is instructional content"
-      ],
-      "implications": "Useful for product security engineers or developers setting up a testing environment, but not UX or product strategy content. Relevant only if your team is running its own penetration testing.",
-      "tags": [
-        "Security testing",
-        "Developer tools",
-        "Kali Linux"
-      ],
-      "featured": false,
-      "type": "research",
-      "category": "Industry news",
-      "publishedWindow": "today",
-      "image": null,
-      "source": "Pasquale Pillitteri",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMW5SSnFfLWNrM0JCTFF2Z2xKaWtNT0VGalYzSktGMUdsNGhiN1RfVW9FRmIzUGIzRlhrdU5SOE1LMjhPWjV4YTFTYkNob3p1VVF0bGtVbjBPVVBSbFV6TUtISF85ZnM4QjQzX05UVzFyRWFJR2ZiYTVEZHJzZ0pqbV9iME4yd0ZjREdaaVRnRQ?oc=5",
-      "pubDate": "Sun, 06 Dec 2026 08:30:33 GMT"
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdWUwSmJLMzBLaFk3MFF1d2ZzeUZQYVVGR2RUMVkzdXhIenNZZFhGTzc1OGtBOWU2OFlsLUotNXNKSGh5Zng2S3ZFUEo1d3NnVTVpN1hVcFFpem5qTHpyeWs4alVBb3NQX1BDUFdEb2pYOUpad2RCemhUc1Z1MmJJWjdMNllLV21OU2JyWklvcw?oc=5",
+      "pubDate": "Mon, 07 Dec 2026 18:57:43 GMT"
     }
   ]
 }
