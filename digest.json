@@ -1,42 +1,19 @@
 {
-  "generatedAt": "2026-12-11T05:25:04.214Z",
+  "generatedAt": "2026-12-12T05:16:04.247Z",
   "items": [
     {
-      "headline": "AI Evaluation Is the UX Skill That Actually Matters Now",
-      "background": "Most UX discourse around AI has focused on prompt engineering and designing chat interfaces. This piece argues that's the wrong priority — that the more consequential skill is knowing how to judge whether an AI experience is actually working.",
+      "headline": "How reading time estimates are actually calculated",
+      "background": "'X min read' labels are ubiquitous on Medium, newsletters, and blogs, but the formula behind them is rarely explained, leading to inconsistent or misleading estimates that affect whether readers click through or bounce.",
       "keyFindings": [
-        "The author distinguishes 'designing AI interfaces' from 'evaluating intelligent experiences' — the latter requires assessing output quality, failure modes, and user trust calibration",
-        "Experience designers are positioned to catch problems that engineers miss: inconsistent tone, hallucinated content presented with false confidence, and mismatched user mental models",
-        "AI evaluation is framed as a craft skill requiring structured rubrics and test scenarios, not just gut-feel review"
+        "Medium bases its estimate on an average adult reading speed of roughly 200–250 words per minute",
+        "Code blocks, images, and embedded media each add fixed time increments on top of raw word count",
+        "You can calculate your own post's reading time manually by dividing total word count by your assumed WPM baseline"
       ],
-      "implications": "If you're a UX practitioner working on AI products, this is a prompt to formalize your evaluation process — build test sets, define failure criteria, and document edge cases rather than relying on ad hoc review. Applies especially to teams shipping LLM-powered features without dedicated AI quality roles.",
+      "implications": "If you're designing content experiences with reading time labels, understand that the number is a convention, not a measurement — calibrate it to your specific audience's literacy level and content density, especially for technical or instructional material.",
       "tags": [
-        "AI evaluation",
-        "AI product design",
-        "LLM quality"
-      ],
-      "featured": true,
-      "type": "opinion",
-      "category": "Product design",
-      "publishedWindow": "today",
-      "image": "https://cdn-images-1.medium.com/max/1672/1*Pys4PAMHKsgZcqSXUeQAWQ.png",
-      "source": "Product Design on Medium",
-      "link": "https://medium.com/@sharma.antra0003/your-next-ux-superpower-might-not-be-prompt-engineering-it-might-be-ai-evaluation-90d33524c710?source=rss------product_design-5",
-      "pubDate": "Fri, 11 Dec 2026 05:00:43 GMT"
-    },
-    {
-      "headline": "Forward Deployed Engineers: What They Own and Why It Matters",
-      "background": "As enterprise software gets more complex, a gap has emerged between what product engineering ships and what customers actually need in the field. The 'forward deployed engineer' role — popularized by Palantir — is being reconsidered as a structural solution for 2025 and beyond.",
-      "keyFindings": [
-        "The piece uses a freight hub logistics scenario to delineate a clear boundary: forward deployed engineers own the last-mile configuration and integration work that product teams can't anticipate from headquarters",
-        "The role is distinct from solutions engineering or customer success — it requires writing production-quality code in customer environments",
-        "The author projects this role becoming a formal headcount category at large enterprises by 2027 as AI tools lower the floor for custom tooling"
-      ],
-      "implications": "Product and UX teams should understand this role as a signal about where their designs break down in the real world. If your enterprise product requires significant on-site configuration to work, that's a design and scoping problem worth addressing upstream.",
-      "tags": [
-        "Enterprise software",
-        "Product roles",
-        "Deployment"
+        "Content Design",
+        "Reading Patterns",
+        "Microcopy"
       ],
       "featured": false,
       "type": "opinion",
@@ -44,190 +21,210 @@
       "publishedWindow": "today",
       "image": null,
       "source": "UX on Medium",
-      "link": "https://medium.com/@polurus/the-rise-of-the-forward-deployed-engineer-why-enterprises-need-this-role-in-2027-a1eed028455b?source=rss------ux-5",
-      "pubDate": "Fri, 11 Dec 2026 05:00:10 GMT"
+      "link": "https://medium.com/@techbelievers/what-5-min-read-actually-means-and-how-to-calculate-it-for-your-own-posts-80f05150bbaf?source=rss------ux-5",
+      "pubDate": "Sat, 12 Dec 2026 04:44:43 GMT"
     },
     {
-      "headline": "One Developer Rebuilt Whoop's Core Features on Garmin Data in a Day",
-      "background": "Wearable fitness platforms like Whoop charge subscription fees for recovery and strain analytics, but the underlying sensor data often sits in first-party ecosystems like Garmin Connect. Developers have started asking whether the analytical layer is really that defensible.",
+      "headline": "A tool designed to make accessibility audits team-actionable",
+      "background": "Accessibility audits frequently produce reports that sit unused — findings are technical, ownership is unclear, and there's no built-in workflow to move from issue identification to resolution across design and engineering teams.",
       "keyFindings": [
-        "The author pulled Garmin data via API and replicated core Whoop metrics — recovery score, training load, sleep stages — in a single development session starting at 1 AM",
-        "The project demonstrates that the core value of platforms like Whoop is the algorithm and UI layer, not proprietary hardware, since Garmin devices collect equivalent raw data",
-        "Built in one day, suggesting the barrier to replicating consumer health analytics is lower than subscription pricing implies"
+        "The tool (ACT) structures audit output around assignable issues rather than flat compliance checklists",
+        "It surfaces contextual guidance per issue so team members without accessibility expertise can understand and act on findings",
+        "The design centers on collaboration between auditors, designers, and developers rather than treating audits as a solo consultant deliverable"
       ],
-      "implications": "For product designers and strategists working on health/fitness apps: the defensible moat is not data collection, it's interpretation, personalization, and behavior change design. If your product's value is analytics on data the user already owns, expect this kind of disintermediation.",
+      "implications": "Teams running audits should evaluate whether their current tooling (spreadsheets, PDFs, Jira tickets) creates the cross-functional clarity ACT is designed around — if handoff is where accessibility work stalls, the workflow structure matters as much as the audit itself.",
       "tags": [
-        "Health tech",
-        "Wearables",
+        "Accessibility",
+        "Design Systems",
+        "Collaboration Tools"
+      ],
+      "featured": true,
+      "type": "opinion",
+      "category": "Product design",
+      "publishedWindow": "today",
+      "image": "https://cdn-images-1.medium.com/max/2600/1*zzbnI6scsS3DEPjjcrIOkA.png",
+      "source": "Product Design on Medium",
+      "link": "https://medium.com/@avl227/act-making-accessibility-audits-more-actionable-c98ed1ca5bcc?source=rss------product_design-5",
+      "pubDate": "Sat, 12 Dec 2026 04:37:34 GMT"
+    },
+    {
+      "headline": "Freight booking redesigned from emails and spreadsheets to one platform",
+      "background": "Many logistics and freight operations still rely on fragmented tooling — quote requests over email, shipment tracking via WhatsApp threads, and status management across multiple spreadsheets — creating high error risk and slow turnaround.",
+      "keyFindings": [
+        "The Quimera redesign consolidated quote generation, booking, and tracking into a single web interface plus one admin panel",
+        "The target outcome was reducing freight booking time to under 30 seconds, down from a multi-step async process",
+        "The case study documents the replacement of five separate spreadsheets, indicating significant data fragmentation before the redesign"
+      ],
+      "implications": "This is a useful reference for product teams working on B2B operations software or internal tooling — the value proposition is consolidation and speed, not new features, which is a pattern worth studying when scoping legacy workflow replacements.",
+      "tags": [
+        "B2B Product Design",
+        "Operations",
+        "Case Study"
+      ],
+      "featured": false,
+      "type": "opinion",
+      "category": "Product design",
+      "publishedWindow": "today",
+      "image": "https://cdn-images-1.medium.com/max/1400/1*orBpWuuh3ArPOmTDREVAeA.png",
+      "source": "Product Design on Medium",
+      "link": "https://medium.com/@mohdbasit/quimera-freight-booking-in-thirty-seconds-6d9a627642ed?source=rss------product_design-5",
+      "pubDate": "Sat, 12 Dec 2026 04:31:02 GMT"
+    },
+    {
+      "headline": "Duolingo streaks are really about anxiety loops, not learning",
+      "background": "Duolingo's streak mechanic is one of the most studied examples of habit-forming design, but most analysis focuses on engagement metrics rather than the subjective experience and behavioral dynamics users actually live with over months of use.",
+      "keyFindings": [
+        "The author describes the streak becoming a loss-aversion mechanism — completing lessons primarily to avoid breaking the streak rather than to learn",
+        "The 11:55 p.m. panic pattern suggests the streak timer functions more as a deadline stressor than a motivator",
+        "Over 200 days, the nominal goal (learning Korean) became secondary to the gamified retention mechanic itself"
+      ],
+      "implications": "Designers building streak or habit mechanics should audit whether the dominant user emotion is anticipation or anxiety — loss-aversion-driven engagement often inflates retention metrics while degrading actual product value and user wellbeing.",
+      "tags": [
+        "Gamification",
+        "Behavioral Design",
+        "Retention Mechanics"
+      ],
+      "featured": true,
+      "type": "opinion",
+      "category": "UX",
+      "publishedWindow": "today",
+      "image": "https://cdn-images-1.medium.com/max/888/0*HP5GE0a2kX7TtV2Z.jpeg",
+      "source": "UX on Medium",
+      "link": "https://medium.com/@yinuow_16557/my-200-day-duolingo-streak-was-never-really-about-korean-223935b2be08?source=rss------ux-5",
+      "pubDate": "Sat, 12 Dec 2026 04:28:28 GMT"
+    },
+    {
+      "headline": "Niche lab kit market forecast — not relevant to this digest",
+      "background": "This is a market research bulletin covering MST Capillary Kits used in biologics manufacturing, with no connection to UX, product design, or technology practice.",
+      "keyFindings": [
+        "Covers projected market growth to 2035 driven by biologics demand",
+        "Published by IndexBox as a statistics and news brief",
+        "No design, product, or technology application"
+      ],
+      "implications": "Not applicable to UX, product, or tech practitioners. Likely a feed ingestion error.",
+      "tags": [
+        "Out of Scope"
+      ],
+      "featured": false,
+      "type": "research",
+      "category": "Industry news",
+      "publishedWindow": "today",
+      "image": null,
+      "source": "IndexBox",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcnMyRXp0NTRDMnFMT3F2dnU5dHpvMHU2Y3BVWk03aGp6QWhPSlFOVWY3RHVCMjIyem1NdG1CVmpMb0xUeWRSTXV1LWNsUVhab1l0dmswN1E0dmtBWXFrd1dGV3NjQmpIMUY0SXltVno4blFESXBPd1NtbXZLWnktd24zMy1RMlRzdEVmaEVZLUtRTjJEelRKYlhDSHU4Q0RDVFlPcHoxaDI5bXBTOF9KYg?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 22:51:06 GMT"
+    },
+    {
+      "headline": "Flow cytometry dye market forecast — not relevant to this digest",
+      "background": "This is a market statistics brief on Fixable Viability Dyes used in high-parameter flow cytometry, with no connection to UX, product, or technology work.",
+      "keyFindings": [
+        "Projects market expansion to 2035 tied to flow cytometry adoption",
+        "Published by IndexBox",
+        "No design or technology relevance"
+      ],
+      "implications": "Not applicable to this digest's subject matter. Likely a feed ingestion error.",
+      "tags": [
+        "Out of Scope"
+      ],
+      "featured": false,
+      "type": "research",
+      "category": "Industry news",
+      "publishedWindow": "today",
+      "image": null,
+      "source": "IndexBox",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaUhLYUpLNTBGd0JCQVNBQkRSSHYxNWN2ZThyLUJYQjRhSG50SlRTckxhWmc3RXFyWVhBc0VITjFuWjgweU1iWERjTEd4bXdwVkMySDhOUFFQVUpwVzFMYkttcGlFbU9JN245alduUlN6ODRzeDFubXFFRGRmWExVRHlWTi01MUw1Rll3c2dHR1NhZ05POFdQZTFLXzhlQzQzTF9YR2o3eWtBQWJ6MEVrVXd4UHRvdFBjRkNNSGRER3hnRnhSZTlQWHhvYko?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 22:41:07 GMT"
+    },
+    {
+      "headline": "AI Santa toy records and stores children's conversations",
+      "background": "AI-powered consumer toys marketed to children have faced recurring scrutiny over data collection practices, but specific documentation of what data is captured and retained has often been vague or buried in terms of service.",
+      "keyFindings": [
+        "PIRG (US Public Interest Research Group) found that the AI Santa toy transcribes and logs the content of children's verbal interactions",
+        "The data written down includes personal information children share naturally during conversational play",
+        "The findings were surfaced through direct testing and examination of the toy's data practices, not just policy review"
+      ],
+      "implications": "For product and UX teams building voice or conversational AI features — especially in consumer contexts — this is a concrete example of why data minimization and transparent disclosure aren't just compliance checkboxes; regulators and advocacy groups are now doing hands-on audits of what AI products actually record.",
+      "tags": [
+        "AI Privacy",
+        "Voice UI",
+        "Child Safety"
+      ],
+      "featured": false,
+      "type": "research",
+      "category": "Industry news",
+      "publishedWindow": "today",
+      "image": null,
+      "source": "Pasquale Pillitteri",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZjJGRjhwemliY1FaQ0NwZEZ2Skd1blJZd3FwSDNyM25rampOMk5QQTM5VGo0SkNzY0xGNGNiYlJXVDZzRExjdXZlUnVMZTZ1NG9NTjR0cEFMcG9Hc003Y3d1VlM2WXF4Qjl0ZVpiV1Y5dGx2Z3p1ODBoZUxXZXZlWDFaYjFyLUQzbFZ6SG5LRjItLWFr?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 19:48:54 GMT"
+    },
+    {
+      "headline": "OpenAI releases GPT-4.1 with audio and video at unchanged API pricing",
+      "background": "Multimodal AI model releases have typically come with pricing increases or tiered access restrictions, making cost a significant factor in whether product teams can integrate new capabilities at scale.",
+      "keyFindings": [
+        "The new model (reported as GPT-4.1, described here as 'GPT-6.3 Astra' — likely a naming discrepancy in the source) adds native audio and video input processing",
+        "API pricing remains unchanged from the prior version, lowering the barrier to multimodal integration",
+        "Audio and video support in the API opens real-time and media-analysis use cases without requiring a separate model endpoint"
+      ],
+      "implications": "Product and engineering teams currently using the OpenAI API should evaluate whether audio or video input capabilities unlock workflows they've been deferring due to cost or complexity — unchanged pricing removes one of the two usual blockers.",
+      "tags": [
+        "AI Tools",
+        "Multimodal AI",
         "API"
       ],
       "featured": false,
-      "type": "opinion",
-      "category": "Product design",
-      "publishedWindow": "today",
-      "image": "https://cdn-images-1.medium.com/max/1800/1*1c6o255opR58n6t_M25_FA.jpeg",
-      "source": "Product Design on Medium",
-      "link": "https://aakarshbiju.medium.com/i-built-my-own-whoop-on-top-of-my-garmin-data-940e46f61fbe?source=rss------product_design-5",
-      "pubDate": "Fri, 11 Dec 2026 04:49:54 GMT"
-    },
-    {
-      "headline": "Seed Catalog App: 32-Screen Figma Prototype, Concept to High-Fi",
-      "background": "Portfolio case studies showing end-to-end design process — from early wireframes to polished prototypes — remain a core format for demonstrating UX craft. This is a personal concept project documenting a seed catalog shopping experience.",
-      "keyFindings": [
-        "The project spans 32 screens covering the full e-commerce flow from browse to doorstep delivery",
-        "Deliverables include both working wireframes and a high-fidelity Figma prototype, showing the full fidelity progression",
-        "The domain — seed/garden catalog shopping — is a relatively underserved niche in e-commerce UX case studies"
-      ],
-      "implications": "Useful as a reference for designers tackling catalog-heavy e-commerce flows or building out portfolio case studies. The browse-to-delivery arc is a common interview design challenge; this provides a concrete worked example.",
-      "tags": [
-        "E-commerce",
-        "Figma",
-        "Portfolio"
-      ],
-      "featured": false,
-      "type": "opinion",
-      "category": "Product design",
-      "publishedWindow": "today",
-      "image": "https://cdn-images-1.medium.com/max/2600/1*8yxz0Qh_0w5Um9LueftD5Q.png",
-      "source": "Product Design on Medium",
-      "link": "https://medium.com/@mohdbasit/seed-catalog-from-first-browse-to-doorstep-ed04953d4d97?source=rss------product_design-5",
-      "pubDate": "Fri, 11 Dec 2026 04:31:03 GMT"
-    },
-    {
-      "headline": "AI Automation Doesn't Have to Replicate Capitalism's Worst Patterns",
-      "background": "As AI agents and bots increasingly handle economic tasks — customer service, content creation, logistics — critics are raising questions about who captures the value and who bears the costs. This piece addresses the structural policy choices behind AI's economic model.",
-      "keyFindings": [
-        "The piece argues that 'bot capitalism' — where AI-generated productivity accrues to capital owners rather than workers or users — is a policy choice, not a technological inevitability",
-        "It identifies specific intervention points: data ownership frameworks, bot labor standards, and profit-sharing models as alternatives to current default trajectories",
-        "The author draws on existing cooperative and open-source models as proof that different structures are viable"
-      ],
-      "implications": "Relevant for product and policy teams thinking about how their AI features distribute value — particularly in platforms where AI is replacing or augmenting human labor. The choices made now in product design and terms of service will shape these outcomes.",
-      "tags": [
-        "AI policy",
-        "Tech ethics",
-        "Automation"
-      ],
-      "featured": false,
-      "type": "research",
-      "category": "Industry news",
-      "publishedWindow": "today",
-      "image": null,
-      "source": "Tech Policy Press",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBGUXhhdjN3cjVNaEcxaG5WQzM4aEdOd290MEFIRU45R1lWTFd3X3NyeGJQZ2dWYlBGa2FMNkRmVXNpWFlXdEdkMkdHVmVHa1NFR2o0QjZWZ2oxeUNYLVRKbFVKaFRDeUFiSHMweW9KMjkzMEk3a1RGMw?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 21:26:34 GMT"
-    },
-    {
-      "headline": "Claude Duet Exits Waitlist, Now Available in 153 Countries",
-      "background": "Anthropic's collaborative AI product Claude Duet had been operating under waitlist access, limiting its reach. The global rollout represents a significant expansion of availability for a product competing in the AI assistant and pair-programming space.",
-      "keyFindings": [
-        "Claude Duet is now open to users across 153 countries without waitlist registration",
-        "The simultaneous global rollout — rather than phased regional expansion — is notable for a product at this stage",
-        "No pricing or feature changes were announced alongside the access expansion"
-      ],
-      "implications": "Teams evaluating AI coding or collaboration tools now have broader access to benchmark Claude Duet against alternatives like GitHub Copilot or Cursor. Worth adding to evaluation queues if you've been waitlisted.",
-      "tags": [
-        "AI tools",
-        "Anthropic",
-        "Product launch"
-      ],
-      "featured": false,
       "type": "research",
       "category": "Industry news",
       "publishedWindow": "today",
       "image": null,
       "source": "Pasquale Pillitteri",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcjE2ZGE4aUd4LTBET3RKazBuRmZia2hQMkp0UFlub0RSWENIbG1zYWlaNUh1aGFOemJQYndQN0p0bHpRQTZDNDdUcjhZbTlVME9LQzRjN1N4eU5KWUNCVVFqX0JxeFZRR24tY05rUTRMc1EzT3hZVjJUYzF3RlhQVElJWHY4T083QWJTOU9aWERJREdLUkU4OA?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 20:59:46 GMT"
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOFJiQUpDRVFKeEdPb3g5ay03RU9VTUFaRFJxTDRJdFNQRHlxSHViZEFmcDV3RDdua0RzZi1kQUYxREYwcW5YY1pLVHppTzdyenFYSjZOQW5LbFVtTlM5VW9JN1pDdlc4aVYwUTFHVktuZ3Nic2JvcG81cTZMX3NSUEF4RFBHektpRkxWcA?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 19:38:07 GMT"
     },
     {
-      "headline": "Google Play's UX Director on Product and Strategy",
-      "background": "Leadership profiles of senior UX practitioners at major platforms offer insight into how design is structured and valued at scale. Marcin Treder holds a combined UX, Product, and Strategy remit at Google Play.",
+      "headline": "Online university student builds in-person community — minimal detail",
+      "background": "Remote and online education programs have faced criticism for weak social cohesion, and some institutions have experimented with hybrid community models to address isolation among distance learners.",
       "keyFindings": [
-        "Treder's title combines UX, Product, and Strategy — a relatively rare unified scope that signals how Google Play is structuring design leadership",
-        "The interview format suggests coverage of career path, team structure, or design philosophy, though specific findings are limited in the snippet"
+        "A Boise State online student found pathways to in-person campus community despite being enrolled remotely",
+        "The article appears to be an institutional news piece rather than research or design analysis",
+        "No specific program design or UX implications are described in the available snippet"
       ],
-      "implications": "Limited actionable detail available from the snippet alone. Worth reading if you're interested in how senior UX leadership is scoped at large consumer platforms.",
+      "implications": "Insufficient detail in the available snippet to draw actionable conclusions for UX or product practitioners. May be relevant to teams designing community features for edtech platforms if the full article documents specific program structures.",
       "tags": [
-        "Design leadership",
-        "Career"
+        "Edtech",
+        "Community Design"
       ],
       "featured": false,
       "type": "research",
       "category": "Industry news",
       "publishedWindow": "today",
       "image": null,
-      "source": "yespress.io",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5TTVNtT3kwRmMtWHVWZ1JLNlBfOUNUMjJISGtSLU1VQ3JQN3NlVDhXZW8tVjVrMmVBemFhdWU1TWVxWHVGZy1OZA?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 17:50:06 GMT"
+      "source": "EIN News",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSUVILW03eEdtblVIV0lqazUzVUhMcnVMa0tndHVtNThLbGRIWWk3aU5YTTVCY2hSbFFsSEdELVMzeFFYeXFHeUxzeW1obGo4WU5iU3Rha0NsNl9Qa1NZSGNyNUprbWU4M0NyUG8xMjVoNUk3dGk4NTlBR2lWWVBVeE5sV05TOVRrSmNXZTV3RjlHVzdEVW5OcVctaXhsUQ?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 19:29:00 GMT"
     },
     {
-      "headline": "Nvidia CEO Huang Takes $1 Salary as Company Admits SEC Filing Errors",
-      "background": "Nvidia has faced growing scrutiny over its governance practices as it has become one of the most valuable companies in the world. The dual disclosure — a symbolic CEO compensation cut and corrections to regulatory filings — arrives under that pressure.",
+      "headline": "Six specific AI proficiencies that separate capable UX practitioners",
+      "background": "As AI tools proliferate in UX workflows, there's a gap between practitioners who use AI frequently and those who use it effectively — routine use doesn't build skill without deliberate development of underlying competencies.",
       "keyFindings": [
-        "Jensen Huang's base salary has been cut to $1, following a pattern used by other high-profile tech CEOs as a public governance gesture",
-        "Nvidia has acknowledged errors in prior SEC filings, though the nature and materiality of those errors is not detailed in the snippet",
-        "The combination of events raises questions about governance rigor at a company central to global AI infrastructure"
+        "The piece identifies 6 discrete proficiencies rather than general 'AI literacy,' including areas like prompt engineering for research synthesis and using AI to pressure-test design decisions",
+        "Frequent use of AI tools is explicitly framed as insufficient — the argument is that unreflective use can reinforce existing blind spots rather than expand capability",
+        "The proficiencies are structured to apply across the core UX workflow: research, synthesis, ideation, and evaluation"
       ],
-      "implications": "Primarily a business governance story. For product and tech teams dependent on Nvidia's roadmap or investor-backed AI infrastructure, it's worth monitoring whether the SEC filing issues have operational implications.",
+      "implications": "UX practitioners and team leads should use this framework diagnostically — map current AI tool use against the six proficiencies to identify which are genuinely developed versus assumed. Useful for structuring team AI onboarding or capability assessments.",
       "tags": [
-        "Corporate governance",
-        "Nvidia",
-        "AI infrastructure"
+        "AI Tools",
+        "UX Skills",
+        "Professional Development"
       ],
       "featured": false,
       "type": "research",
-      "category": "Industry news",
+      "category": "Research",
       "publishedWindow": "today",
       "image": null,
-      "source": "Pasquale Pillitteri",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUE1XaWc4dzItQTJValliSVJLbjR3X1Bwdkd3ejBXeXNMMTMtOHh2eEdSelRtbTBZTVEzQV8zVnB5Sk5KYmdEX1NpVDNxLUdSOHhmSGxYOHFORWFIQkJsM0Nnc0dOa1VZOUMtMDU3b1N2aWlXNVhReGZ6WFhlXzZ4aHYtRXJJVlF0LWJrWUJqZUxJbXJRdm1kbXNwa2ZrWDFjMVZwYQ?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 15:18:21 GMT"
-    },
-    {
-      "headline": "TIME Names Anthropic CEO Dario Amodei Person of the Year 2026",
-      "background": "TIME's annual Person of the Year designation reflects perceived cultural and economic influence. Amodei's selection signals mainstream recognition of Anthropic's growing role in the AI landscape relative to competitors like OpenAI and Google DeepMind.",
-      "keyFindings": [
-        "Dario Amodei is named TIME Person of the Year for 2026, the first Anthropic executive to receive the designation",
-        "The selection implicitly positions Anthropic — and its safety-focused AI development approach — as the dominant narrative in public AI discourse for the year",
-        "Amodei has been publicly vocal about AI risk and the need for regulatory frameworks, themes likely central to the TIME profile"
-      ],
-      "implications": "Primarily a signal about where mainstream credibility in AI is consolidating. For teams making vendor or platform decisions, Anthropic's increased visibility may affect enterprise sales cycles and regulatory positioning.",
-      "tags": [
-        "AI industry",
-        "Anthropic",
-        "Leadership"
-      ],
-      "featured": false,
-      "type": "research",
-      "category": "Industry news",
-      "publishedWindow": "today",
-      "image": null,
-      "source": "Pasquale Pillitteri",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNS3p6RnFaS2traE5nbXFJU0c1UGJrMEpfMktjelB0U0UwM0dUa2xnRFFlY0NmZVJFMi1jWnVLVzYxZF9UQThQTmFiN2NDeGgybkJ6OGpRWkdodHNHNS1aOXptOEN0aWxuNW1WVVAzR1BKcE9iNU5aeWNnemNja1YwdGhSR1kta1VnY3JmUlZnSXVJN003Qnc?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 14:48:12 GMT"
-    },
-    {
-      "headline": "AI Makes Adequate Design Free. That Raises the Floor for Everyone.",
-      "background": "Generative AI tools can now produce functional UI layouts, copy, and basic design systems quickly and cheaply. Fast Company examines what this means for design as a profession and product discipline.",
-      "keyFindings": [
-        "The piece argues that AI has effectively commoditized 'good enough' design — competent layouts, readable copy, serviceable visual hierarchy — removing it as a differentiator",
-        "This raises the competitive floor: products that previously stood out for basic design quality no longer do",
-        "The implication is that genuinely great design — systems thinking, nuanced user research, ethical judgment, originality — becomes relatively more valuable, not less"
-      ],
-      "implications": "For hiring managers and IC designers: the work that justifies design investment is shifting toward higher-order skills that AI can't replicate cheaply. For product teams using AI for design tasks, 'it looks fine' is no longer a bar worth celebrating.",
-      "tags": [
-        "Design value",
-        "AI tools",
-        "Design profession"
-      ],
-      "featured": true,
-      "type": "research",
-      "category": "Industry news",
-      "publishedWindow": "today",
-      "image": null,
-      "source": "Fast Company",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUlU1TTZwWUZxYl8wMVBDcllTMy1XR0w3eVVuclNaamRvRXczVWNza2ZpMzROVUtQYllkRnYxQ2dKV3liZ3VLbzRIZ055N1hwcnduemtZUGRlQXg1M2RyU0M1TkE0WFVUWXNYdmx6aTBkNDhKcG5vR2tTQ093SmNmWUMxdWh5RE55UV82aUlLeXBENHloVjJ1WmlCVVNjMUc2elNmZkhHcw?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 12:12:41 GMT"
+      "source": "NN/g latest articles and announcements",
+      "link": "https://www.nngroup.com/articles/ai-ux-getting-started/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+      "pubDate": "Fri, 11 Dec 2026 18:00:00 +0000"
     }
   ]
 }
