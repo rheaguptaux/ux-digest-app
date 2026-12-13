@@ -1,19 +1,42 @@
 {
-  "generatedAt": "2026-12-12T05:16:04.247Z",
+  "generatedAt": "2026-12-13T03:59:33.396Z",
   "items": [
     {
-      "headline": "How reading time estimates are actually calculated",
-      "background": "'X min read' labels are ubiquitous on Medium, newsletters, and blogs, but the formula behind them is rarely explained, leading to inconsistent or misleading estimates that affect whether readers click through or bounce.",
+      "headline": "Case study: rebuilding trust for a Philippine contractor's site",
+      "background": "Service businesses in emerging markets often struggle to convert web visitors due to perceived credibility gaps. This case study documents a UI/UX overhaul for a commercial general contracting firm in the Philippines.",
       "keyFindings": [
-        "Medium bases its estimate on an average adult reading speed of roughly 200–250 words per minute",
-        "Code blocks, images, and embedded media each add fixed time increments on top of raw word count",
-        "You can calculate your own post's reading time manually by dividing total word count by your assumed WPM baseline"
+        "Transparent project status displays — showing real-time progress — were central to the trust-building strategy",
+        "UI architecture was restructured around reducing uncertainty at key decision points in the buyer journey",
+        "The redesign was framed explicitly around conversion, not just aesthetics"
       ],
-      "implications": "If you're designing content experiences with reading time labels, understand that the number is a convention, not a measurement — calibrate it to your specific audience's literacy level and content density, especially for technical or instructional material.",
+      "implications": "Useful reference for designers working with service businesses where the product is invisible until delivery — the approach of surfacing process transparency as a trust signal is transferable beyond construction. Treat it as a directional case study, not a controlled study.",
       "tags": [
-        "Content Design",
-        "Reading Patterns",
-        "Microcopy"
+        "Trust design",
+        "Conversion",
+        "Service UX"
+      ],
+      "featured": false,
+      "type": "opinion",
+      "category": "Product design",
+      "publishedWindow": "today",
+      "image": "https://cdn-images-1.medium.com/max/1211/1*RwRKCzNh1nPSr1_K8DPRiQ.png",
+      "source": "Product Design on Medium",
+      "link": "https://medium.com/@darkpiodos/designing-trust-building-a-high-converting-web-presence-for-construct-ph-cc4bff282b3d?source=rss------product_design-5",
+      "pubDate": "Sun, 13 Dec 2026 03:31:02 GMT"
+    },
+    {
+      "headline": "Use profile handles, not display names, to verify accounts",
+      "background": "Display names on social and business profiles are easily faked or duplicated, making them unreliable for identity verification. This piece addresses a low-effort habit shift for anyone who needs to confirm whether a public profile is genuine.",
+      "keyFindings": [
+        "Handles (usernames) are unique and platform-enforced; display names are not",
+        "Checking the handle plus recent post activity is a faster and more reliable verification method than name alone",
+        "The habit applies to any platform with public profiles — social media, Google Business, directories"
+      ],
+      "implications": "Relevant for researchers conducting user or stakeholder outreach, and for anyone designing identity or verification flows — highlights a gap users already exploit that systems should close. Low effort to adopt personally, immediately.",
+      "tags": [
+        "Digital literacy",
+        "Verification",
+        "Research methods"
       ],
       "featured": false,
       "type": "opinion",
@@ -21,210 +44,192 @@
       "publishedWindow": "today",
       "image": null,
       "source": "UX on Medium",
-      "link": "https://medium.com/@techbelievers/what-5-min-read-actually-means-and-how-to-calculate-it-for-your-own-posts-80f05150bbaf?source=rss------ux-5",
-      "pubDate": "Sat, 12 Dec 2026 04:44:43 GMT"
+      "link": "https://medium.com/@baoyashishui/check-the-handle-not-the-name-a-small-habit-for-looking-up-public-profiles-4a6cc0ff19d7?source=rss------ux-5",
+      "pubDate": "Sun, 13 Dec 2026 03:25:04 GMT"
     },
     {
-      "headline": "A tool designed to make accessibility audits team-actionable",
-      "background": "Accessibility audits frequently produce reports that sit unused — findings are technical, ownership is unclear, and there's no built-in workflow to move from issue identification to resolution across design and engineering teams.",
+      "headline": "Pratt Institute's student portal needed a usability overhaul",
+      "background": "University student portals are notoriously fragmented — built over years by different teams with little coherent information architecture. This is a student-led redesign project targeting the OnePratt platform.",
       "keyFindings": [
-        "The tool (ACT) structures audit output around assignable issues rather than flat compliance checklists",
-        "It surfaces contextual guidance per issue so team members without accessibility expertise can understand and act on findings",
-        "The design centers on collaboration between auditors, designers, and developers rather than treating audits as a solo consultant deliverable"
+        "The project begins with a structured problem definition phase, suggesting research-grounded methodology",
+        "The focus is on student-facing usability rather than backend integration or admin needs",
+        "It is framed as a multi-part case study, meaning findings are partial at this stage"
       ],
-      "implications": "Teams running audits should evaluate whether their current tooling (spreadsheets, PDFs, Jira tickets) creates the cross-functional clarity ACT is designed around — if handoff is where accessibility work stalls, the workflow structure matters as much as the audit itself.",
+      "implications": "Worth watching as a higher-ed IA case study, but only Part 1 is available — conclusions and validated solutions are not yet published. Useful as a process reference for discovery and problem framing in institutional UX projects.",
       "tags": [
-        "Accessibility",
-        "Design Systems",
-        "Collaboration Tools"
-      ],
-      "featured": true,
-      "type": "opinion",
-      "category": "Product design",
-      "publishedWindow": "today",
-      "image": "https://cdn-images-1.medium.com/max/2600/1*zzbnI6scsS3DEPjjcrIOkA.png",
-      "source": "Product Design on Medium",
-      "link": "https://medium.com/@avl227/act-making-accessibility-audits-more-actionable-c98ed1ca5bcc?source=rss------product_design-5",
-      "pubDate": "Sat, 12 Dec 2026 04:37:34 GMT"
-    },
-    {
-      "headline": "Freight booking redesigned from emails and spreadsheets to one platform",
-      "background": "Many logistics and freight operations still rely on fragmented tooling — quote requests over email, shipment tracking via WhatsApp threads, and status management across multiple spreadsheets — creating high error risk and slow turnaround.",
-      "keyFindings": [
-        "The Quimera redesign consolidated quote generation, booking, and tracking into a single web interface plus one admin panel",
-        "The target outcome was reducing freight booking time to under 30 seconds, down from a multi-step async process",
-        "The case study documents the replacement of five separate spreadsheets, indicating significant data fragmentation before the redesign"
-      ],
-      "implications": "This is a useful reference for product teams working on B2B operations software or internal tooling — the value proposition is consolidation and speed, not new features, which is a pattern worth studying when scoping legacy workflow replacements.",
-      "tags": [
-        "B2B Product Design",
-        "Operations",
-        "Case Study"
+        "Information architecture",
+        "Education UX",
+        "Case study"
       ],
       "featured": false,
       "type": "opinion",
-      "category": "Product design",
-      "publishedWindow": "today",
-      "image": "https://cdn-images-1.medium.com/max/1400/1*orBpWuuh3ArPOmTDREVAeA.png",
-      "source": "Product Design on Medium",
-      "link": "https://medium.com/@mohdbasit/quimera-freight-booking-in-thirty-seconds-6d9a627642ed?source=rss------product_design-5",
-      "pubDate": "Sat, 12 Dec 2026 04:31:02 GMT"
-    },
-    {
-      "headline": "Duolingo streaks are really about anxiety loops, not learning",
-      "background": "Duolingo's streak mechanic is one of the most studied examples of habit-forming design, but most analysis focuses on engagement metrics rather than the subjective experience and behavioral dynamics users actually live with over months of use.",
-      "keyFindings": [
-        "The author describes the streak becoming a loss-aversion mechanism — completing lessons primarily to avoid breaking the streak rather than to learn",
-        "The 11:55 p.m. panic pattern suggests the streak timer functions more as a deadline stressor than a motivator",
-        "Over 200 days, the nominal goal (learning Korean) became secondary to the gamified retention mechanic itself"
-      ],
-      "implications": "Designers building streak or habit mechanics should audit whether the dominant user emotion is anticipation or anxiety — loss-aversion-driven engagement often inflates retention metrics while degrading actual product value and user wellbeing.",
-      "tags": [
-        "Gamification",
-        "Behavioral Design",
-        "Retention Mechanics"
-      ],
-      "featured": true,
-      "type": "opinion",
-      "category": "UX",
-      "publishedWindow": "today",
-      "image": "https://cdn-images-1.medium.com/max/888/0*HP5GE0a2kX7TtV2Z.jpeg",
-      "source": "UX on Medium",
-      "link": "https://medium.com/@yinuow_16557/my-200-day-duolingo-streak-was-never-really-about-korean-223935b2be08?source=rss------ux-5",
-      "pubDate": "Sat, 12 Dec 2026 04:28:28 GMT"
-    },
-    {
-      "headline": "Niche lab kit market forecast — not relevant to this digest",
-      "background": "This is a market research bulletin covering MST Capillary Kits used in biologics manufacturing, with no connection to UX, product design, or technology practice.",
-      "keyFindings": [
-        "Covers projected market growth to 2035 driven by biologics demand",
-        "Published by IndexBox as a statistics and news brief",
-        "No design, product, or technology application"
-      ],
-      "implications": "Not applicable to UX, product, or tech practitioners. Likely a feed ingestion error.",
-      "tags": [
-        "Out of Scope"
-      ],
-      "featured": false,
-      "type": "research",
-      "category": "Industry news",
-      "publishedWindow": "today",
-      "image": null,
-      "source": "IndexBox",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcnMyRXp0NTRDMnFMT3F2dnU5dHpvMHU2Y3BVWk03aGp6QWhPSlFOVWY3RHVCMjIyem1NdG1CVmpMb0xUeWRSTXV1LWNsUVhab1l0dmswN1E0dmtBWXFrd1dGV3NjQmpIMUY0SXltVno4blFESXBPd1NtbXZLWnktd24zMy1RMlRzdEVmaEVZLUtRTjJEelRKYlhDSHU4Q0RDVFlPcHoxaDI5bXBTOF9KYg?oc=5",
-      "pubDate": "Fri, 11 Dec 2026 22:51:06 GMT"
-    },
-    {
-      "headline": "Flow cytometry dye market forecast — not relevant to this digest",
-      "background": "This is a market statistics brief on Fixable Viability Dyes used in high-parameter flow cytometry, with no connection to UX, product, or technology work.",
-      "keyFindings": [
-        "Projects market expansion to 2035 tied to flow cytometry adoption",
-        "Published by IndexBox",
-        "No design or technology relevance"
-      ],
-      "implications": "Not applicable to this digest's subject matter. Likely a feed ingestion error.",
-      "tags": [
-        "Out of Scope"
-      ],
-      "featured": false,
-      "type": "research",
-      "category": "Industry news",
-      "publishedWindow": "today",
-      "image": null,
-      "source": "IndexBox",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaUhLYUpLNTBGd0JCQVNBQkRSSHYxNWN2ZThyLUJYQjRhSG50SlRTckxhWmc3RXFyWVhBc0VITjFuWjgweU1iWERjTEd4bXdwVkMySDhOUFFQVUpwVzFMYkttcGlFbU9JN245alduUlN6ODRzeDFubXFFRGRmWExVRHlWTi01MUw1Rll3c2dHR1NhZ05POFdQZTFLXzhlQzQzTF9YR2o3eWtBQWJ6MEVrVXd4UHRvdFBjRkNNSGRER3hnRnhSZTlQWHhvYko?oc=5",
-      "pubDate": "Fri, 11 Dec 2026 22:41:07 GMT"
-    },
-    {
-      "headline": "AI Santa toy records and stores children's conversations",
-      "background": "AI-powered consumer toys marketed to children have faced recurring scrutiny over data collection practices, but specific documentation of what data is captured and retained has often been vague or buried in terms of service.",
-      "keyFindings": [
-        "PIRG (US Public Interest Research Group) found that the AI Santa toy transcribes and logs the content of children's verbal interactions",
-        "The data written down includes personal information children share naturally during conversational play",
-        "The findings were surfaced through direct testing and examination of the toy's data practices, not just policy review"
-      ],
-      "implications": "For product and UX teams building voice or conversational AI features — especially in consumer contexts — this is a concrete example of why data minimization and transparent disclosure aren't just compliance checkboxes; regulators and advocacy groups are now doing hands-on audits of what AI products actually record.",
-      "tags": [
-        "AI Privacy",
-        "Voice UI",
-        "Child Safety"
-      ],
-      "featured": false,
-      "type": "research",
-      "category": "Industry news",
-      "publishedWindow": "today",
-      "image": null,
-      "source": "Pasquale Pillitteri",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZjJGRjhwemliY1FaQ0NwZEZ2Skd1blJZd3FwSDNyM25rampOMk5QQTM5VGo0SkNzY0xGNGNiYlJXVDZzRExjdXZlUnVMZTZ1NG9NTjR0cEFMcG9Hc003Y3d1VlM2WXF4Qjl0ZVpiV1Y5dGx2Z3p1ODBoZUxXZXZlWDFaYjFyLUQzbFZ6SG5LRjItLWFr?oc=5",
-      "pubDate": "Fri, 11 Dec 2026 19:48:54 GMT"
-    },
-    {
-      "headline": "OpenAI releases GPT-4.1 with audio and video at unchanged API pricing",
-      "background": "Multimodal AI model releases have typically come with pricing increases or tiered access restrictions, making cost a significant factor in whether product teams can integrate new capabilities at scale.",
-      "keyFindings": [
-        "The new model (reported as GPT-4.1, described here as 'GPT-6.3 Astra' — likely a naming discrepancy in the source) adds native audio and video input processing",
-        "API pricing remains unchanged from the prior version, lowering the barrier to multimodal integration",
-        "Audio and video support in the API opens real-time and media-analysis use cases without requiring a separate model endpoint"
-      ],
-      "implications": "Product and engineering teams currently using the OpenAI API should evaluate whether audio or video input capabilities unlock workflows they've been deferring due to cost or complexity — unchanged pricing removes one of the two usual blockers.",
-      "tags": [
-        "AI Tools",
-        "Multimodal AI",
-        "API"
-      ],
-      "featured": false,
-      "type": "research",
-      "category": "Industry news",
-      "publishedWindow": "today",
-      "image": null,
-      "source": "Pasquale Pillitteri",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOFJiQUpDRVFKeEdPb3g5ay03RU9VTUFaRFJxTDRJdFNQRHlxSHViZEFmcDV3RDdua0RzZi1kQUYxREYwcW5YY1pLVHppTzdyenFYSjZOQW5LbFVtTlM5VW9JN1pDdlc4aVYwUTFHVktuZ3Nic2JvcG81cTZMX3NSUEF4RFBHektpRkxWcA?oc=5",
-      "pubDate": "Fri, 11 Dec 2026 19:38:07 GMT"
-    },
-    {
-      "headline": "Online university student builds in-person community — minimal detail",
-      "background": "Remote and online education programs have faced criticism for weak social cohesion, and some institutions have experimented with hybrid community models to address isolation among distance learners.",
-      "keyFindings": [
-        "A Boise State online student found pathways to in-person campus community despite being enrolled remotely",
-        "The article appears to be an institutional news piece rather than research or design analysis",
-        "No specific program design or UX implications are described in the available snippet"
-      ],
-      "implications": "Insufficient detail in the available snippet to draw actionable conclusions for UX or product practitioners. May be relevant to teams designing community features for edtech platforms if the full article documents specific program structures.",
-      "tags": [
-        "Edtech",
-        "Community Design"
-      ],
-      "featured": false,
-      "type": "research",
-      "category": "Industry news",
-      "publishedWindow": "today",
-      "image": null,
-      "source": "EIN News",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSUVILW03eEdtblVIV0lqazUzVUhMcnVMa0tndHVtNThLbGRIWWk3aU5YTTVCY2hSbFFsSEdELVMzeFFYeXFHeUxzeW1obGo4WU5iU3Rha0NsNl9Qa1NZSGNyNUprbWU4M0NyUG8xMjVoNUk3dGk4NTlBR2lWWVBVeE5sV05TOVRrSmNXZTV3RjlHVzdEVW5OcVctaXhsUQ?oc=5",
-      "pubDate": "Fri, 11 Dec 2026 19:29:00 GMT"
-    },
-    {
-      "headline": "Six specific AI proficiencies that separate capable UX practitioners",
-      "background": "As AI tools proliferate in UX workflows, there's a gap between practitioners who use AI frequently and those who use it effectively — routine use doesn't build skill without deliberate development of underlying competencies.",
-      "keyFindings": [
-        "The piece identifies 6 discrete proficiencies rather than general 'AI literacy,' including areas like prompt engineering for research synthesis and using AI to pressure-test design decisions",
-        "Frequent use of AI tools is explicitly framed as insufficient — the argument is that unreflective use can reinforce existing blind spots rather than expand capability",
-        "The proficiencies are structured to apply across the core UX workflow: research, synthesis, ideation, and evaluation"
-      ],
-      "implications": "UX practitioners and team leads should use this framework diagnostically — map current AI tool use against the six proficiencies to identify which are genuinely developed versus assumed. Useful for structuring team AI onboarding or capability assessments.",
-      "tags": [
-        "AI Tools",
-        "UX Skills",
-        "Professional Development"
-      ],
-      "featured": false,
-      "type": "research",
       "category": "Research",
       "publishedWindow": "today",
+      "image": "https://cdn-images-1.medium.com/max/1730/1*5PsAr-ZD8aOLojQTAzWIrg.png",
+      "source": "UX Research on Medium",
+      "link": "https://medium.com/@dsamuels_89848/reimagining-onepratt-creating-a-more-usable-student-experience-7e182a0ce604?source=rss------ux_research-5",
+      "pubDate": "Sun, 13 Dec 2026 02:18:16 GMT"
+    },
+    {
+      "headline": "Peloton's pandemic spike shows how crisis demand misleads product builders",
+      "background": "Peloton's explosive growth during COVID lockdowns was followed by a sharp collapse, raising a persistent question for product teams: how do you distinguish a durable problem from one temporarily inflated by external circumstances?",
+      "keyFindings": [
+        "Peloton's pandemic demand was driven by situational constraint — people couldn't go to gyms — not a fundamental shift in fitness behavior",
+        "The piece argues crisis conditions can mask weak product-market fit by flooding a product with users who wouldn't otherwise convert",
+        "The core diagnostic question posed: would this user have this problem in normal conditions?"
+      ],
+      "implications": "Critical framing for product teams evaluating growth signals during abnormal periods — applies equally to any product that surged during remote work, supply chain disruption, or other macro events. Before scaling on crisis-era data, test whether the underlying pain persists in stable conditions.",
+      "tags": [
+        "Product-market fit",
+        "Growth strategy",
+        "Product strategy"
+      ],
+      "featured": true,
+      "type": "opinion",
+      "category": "Research",
+      "publishedWindow": "today",
+      "image": "https://cdn-images-1.medium.com/max/1280/1*vpBl9fRlrpQ_fPA7RsF7gA.jpeg",
+      "source": "UX Research on Medium",
+      "link": "https://medium.com/@ravinnpawar/a-crisis-can-rent-you-a-problem-it-rarely-sells-you-one-dd6839df4e1f?source=rss------ux_research-5",
+      "pubDate": "Sun, 13 Dec 2026 02:00:50 GMT"
+    },
+    {
+      "headline": "OpenAI claims two major math proofs — both unverified",
+      "background": "AI systems producing formal mathematical proofs is an active research frontier, with verification being the central credibility challenge. OpenAI has reportedly claimed proofs for the extended Riemann hypothesis and the abc conjecture, two of the most significant open problems in mathematics.",
+      "keyFindings": [
+        "The claimed proofs cover the extended Riemann hypothesis and the abc conjecture — both long-standing unsolved problems",
+        "Neither proof has been independently verified by the mathematical community as of publication",
+        "No peer-reviewed paper or formal verification process has been completed"
+      ],
+      "implications": "Treat these claims with significant caution — unverified AI-generated proofs have precedent for containing subtle errors. For AI/product teams, this underscores the gap between AI output and validated output, a distinction that matters enormously when designing AI-assisted workflows.",
+      "tags": [
+        "AI capabilities",
+        "AI reliability",
+        "Research"
+      ],
+      "featured": false,
+      "type": "research",
+      "category": "Industry news",
+      "publishedWindow": "today",
       "image": null,
-      "source": "NN/g latest articles and announcements",
-      "link": "https://www.nngroup.com/articles/ai-ux-getting-started/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-      "pubDate": "Fri, 11 Dec 2026 18:00:00 +0000"
+      "source": "Pasquale Pillitteri",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPODVJSTB2U3NadnkxMGFRTVQ3UGw5MDQ1UDNPVXBlRkp3ZjVFa0lfOUlCVjFhQURpUVlTdnB3aDhvalBPRnQwd3VMRDV1YTNBVG85NkFmLVBGM01qN2xVSVVfcXRiNmQtQ1hpbjcwUGxTWTZhc0JXWmFmY3FmMUU5MGNrWTFoLXVNdXNidTE3by1mMVpab1puNnJId3pseTAzd2pxVA?oc=5",
+      "pubDate": "Sat, 12 Dec 2026 23:36:35 GMT"
+    },
+    {
+      "headline": "Cloudflare ships Clef 2, an open AI decision model on Workers AI",
+      "background": "Cloudflare has been building out its AI inference layer on Workers AI, and Clef is its decision-focused model offering. Version 2 runs on Qwen4 and is positioned as an open model for structured decision tasks.",
+      "keyFindings": [
+        "Clef 2 is built on Qwen4 and runs natively on Cloudflare Workers AI infrastructure",
+        "It is released as an open decision model, meaning it targets classification and routing tasks rather than generative output",
+        "Running at the edge via Workers AI means low-latency inference without a separate model hosting setup"
+      ],
+      "implications": "Relevant for product and engineering teams building decision logic — content moderation, routing, triage — into edge applications. The open model positioning means it can be evaluated and potentially self-hosted, reducing vendor lock-in risk compared to closed API alternatives.",
+      "tags": [
+        "Edge AI",
+        "Inference infrastructure",
+        "Open models"
+      ],
+      "featured": false,
+      "type": "research",
+      "category": "Industry news",
+      "publishedWindow": "today",
+      "image": null,
+      "source": "Pasquale Pillitteri",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORTNLRjU4ZmFjTm9wQVQycDl0X2p5RkNoNXRacFZESUdPV09lSFIyYnFUUVVXS3Z2RFFaZTUxTkRuRFFwWENGMFFOYmtGTGstX2Q0ZUQ5T0NoTzlyY3gyTGJiUU9Uc09BQVJSRklJUEg0OVRJT21BUDFTOXdkc2NzQ2pCZEl2aFMxckpHS2NmMXFaSHNudWl4SkVKczc?oc=5",
+      "pubDate": "Sat, 12 Dec 2026 23:30:41 GMT"
+    },
+    {
+      "headline": "Claude Code 2.1.346 tightens sandbox security on macOS and Linux",
+      "background": "Claude Code is Anthropic's agentic coding tool that executes code locally. Sandboxing — isolating what the tool can access or modify — has been an ongoing concern as agentic tools gain broader file system and network access.",
+      "keyFindings": [
+        "Version 2.1.346 ships sandbox changes specifically for macOS and Linux environments",
+        "The update targets execution isolation, not new coding capabilities",
+        "No detail is available in the snippet about what specific sandbox constraints changed or were added"
+      ],
+      "implications": "If your team uses Claude Code in development workflows, review the sandbox changelog before updating — changes to execution constraints can affect scripts or automations that rely on current permissions. Security-conscious teams should treat this as a prompt to audit what access Claude Code holds in their environments.",
+      "tags": [
+        "AI coding tools",
+        "Security",
+        "Developer tooling"
+      ],
+      "featured": false,
+      "type": "research",
+      "category": "Industry news",
+      "publishedWindow": "today",
+      "image": null,
+      "source": "Pasquale Pillitteri",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNakRGc2VYc1pqX2NKV0daQUZKc1hsTHdLSVlSbU9yTWlRRHY3NE0ybGNfajkybG5wdllJUGc0aWtEdTh0b3p3SnA1ZTBnUEd3azM2dUNTRXhWdlNhdWt0TjdSLUIyQ1kzdVZnOGF2d2dfWWNkbzEyMm9sZXA3Q0VTTTJaTDJYOGtrbGJ6ZmlVQzRMYWdqYUE?oc=5",
+      "pubDate": "Sat, 12 Dec 2026 23:30:22 GMT"
+    },
+    {
+      "headline": "Citrix patches six critical NetScaler vulnerabilities",
+      "background": "NetScaler (formerly Citrix ADC/Gateway) is widely deployed as an enterprise network gateway, making it a high-value target. Critical-severity patches require urgent attention due to the potential for remote exploitation.",
+      "keyFindings": [
+        "Six separate vulnerabilities were patched, all rated critical severity",
+        "NetScaler is the affected product — used extensively for enterprise remote access and load balancing",
+        "No detail on exploit status is available in the snippet, but critical Citrix flaws have historically been actively exploited quickly"
+      ],
+      "implications": "If your organization runs NetScaler, treat this as urgent — Citrix critical patches have a track record of being weaponized within days of disclosure. Coordinate with infrastructure or security teams immediately; this is not a routine patch cycle item.",
+      "tags": [
+        "Security",
+        "Enterprise infrastructure",
+        "Vulnerability management"
+      ],
+      "featured": false,
+      "type": "research",
+      "category": "Industry news",
+      "publishedWindow": "today",
+      "image": null,
+      "source": "Pasquale Pillitteri",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUUwxb096cUNOcG1zcTlKOFkzc3VtTFhYUUs2a25RdHVINzluZEFhU1lpWUFDMk9RWTk1dFBmMlplVnhVd05NOFc1Y1BCZ2g3SVNqU2lQZ3ZIbHhhTDhoU1FiRFY2OTRObWRRWFNVa25jNzVxS2tWeVBzbno4NEF5ejIxc2N6TDVybnpEWWMybVI?oc=5",
+      "pubDate": "Sat, 12 Dec 2026 23:30:21 GMT"
+    },
+    {
+      "headline": "MedGemma 2 tested on 20 real ECGs — results are mixed",
+      "background": "Google's MedGemma 2 is a multimodal medical AI model positioned for clinical interpretation tasks. ECG reading is a high-stakes diagnostic skill, making it a meaningful benchmark for assessing whether the model is clinically usable.",
+      "keyFindings": [
+        "The test used 20 real ECG tracings, a small but concrete sample for initial capability assessment",
+        "The framing of the headline as a question suggests the model's performance was inconsistent or fell short of clinical reliability",
+        "MedGemma 2 is a multimodal model, meaning it processes the ECG as an image rather than structured signal data"
+      ],
+      "implications": "For health tech product teams considering MedGemma 2 for diagnostic support features, this test suggests ECG interpretation is not reliably accurate at current capability levels — do not deploy in clinical contexts without rigorous validation on much larger, labeled datasets. Regulatory and liability exposure is significant.",
+      "tags": [
+        "Medical AI",
+        "AI reliability",
+        "Health tech"
+      ],
+      "featured": false,
+      "type": "research",
+      "category": "Industry news",
+      "publishedWindow": "today",
+      "image": null,
+      "source": "Pasquale Pillitteri",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVW9kZEp6RE9RcW9WQkxCRHM1QnFBUjR0dWpGYy02UXBaOG9xaEVNQkdsRHY0Mk5HRHBzUlVoQVE0cHBYU003U3I0WkNiTjNTOENaRnE3Q3huTVVZeXdTNDVXR2U0NDMwN0hVX2VSQVNhdFBnX0VfRi1OSVhuUXFFRjZPY3NqSTdJd1ZB?oc=5",
+      "pubDate": "Sat, 12 Dec 2026 19:11:19 GMT"
+    },
+    {
+      "headline": "Bitcoin's Taproot upgrade remains too complex for good UX",
+      "background": "Taproot was activated on Bitcoin in 2021 to improve privacy and smart contract flexibility, but adoption has been slow. Bitcoin developer Jimmy Song argues the design of Taproot itself creates fundamental UX problems that are not solvable at the product layer.",
+      "keyFindings": [
+        "Jimmy Song argues Taproot's underlying technical design makes UX implementation structurally difficult, not just challenging",
+        "The issue is not wallet UI polish but the complexity of Taproot's scripting and address model for end users",
+        "Despite being activated over three years ago, Taproot adoption across wallets and services remains limited"
+      ],
+      "implications": "Relevant for any product team building on Bitcoin or Layer 2 infrastructure — if Taproot UX cannot be abstracted away cleanly, feature roadmaps that depend on it may face user adoption ceilings regardless of interface quality. Worth factoring into technical scoping decisions.",
+      "tags": [
+        "Crypto UX",
+        "Bitcoin",
+        "Protocol design"
+      ],
+      "featured": false,
+      "type": "research",
+      "category": "Industry news",
+      "publishedWindow": "today",
+      "image": null,
+      "source": "Traders Union",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdzlPMXl6UXlkUDQ5YS1TbHc4bUQ4eklLSEZzNkZmTUhJRndUc0JsUzhiOGdONm5sbnE3M3hOcXdVcnZzVy1NUmNlQ1Y2Q2ZGQl9SeUhiUllpT29NcXM0M0JBdzFYckFqVGFSTGhHenpRSjkwM1J4OG9Rc2hDdzFtNUEtNzJ5cHg5UVVkXy12aERzUQ?oc=5",
+      "pubDate": "Sat, 12 Dec 2026 15:25:43 GMT"
     }
   ]
 }
