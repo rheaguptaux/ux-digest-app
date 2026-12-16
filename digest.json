@@ -1,134 +1,111 @@
 {
-  "generatedAt": "2026-12-15T09:35:57.348Z",
+  "generatedAt": "2026-12-16T05:38:33.385Z",
   "items": [
     {
-      "headline": "Dashboards fail when they show everything at once",
-      "background": "Dashboard abandonment is a persistent product problem — teams invest heavily in analytics interfaces that users open once and ignore. The debate is usually about data completeness, but this piece argues the real issue is query design.",
+      "headline": "CSS light-dark() enables themes without JavaScript",
+      "background": "Developers have long relied on JavaScript or CSS custom property hacks to implement light/dark mode switching, adding runtime overhead and complexity. The CSS light-dark() function offers a native alternative that works purely at the stylesheet level.",
       "keyFindings": [
-        "Dashboards built around a single answerable question get repeated use; ones that display all available metrics don't",
-        "The 'show everything' approach is typically driven by stakeholder requests, not user behavior",
-        "Speed to answer is the primary functional metric for dashboard success"
+        "The CSS light-dark() function lets you specify two color values and automatically applies the correct one based on the user's system preference via prefers-color-scheme",
+        "No JavaScript event listeners or class toggling on the root element are required, reducing DOM manipulation overhead",
+        "Browser support has reached a point where this approach is viable for production use in modern browsers"
       ],
-      "implications": "Before adding another widget or data point, define the one question your dashboard must answer in under 10 seconds. If you can't name it, the design is already compromised.",
+      "implications": "If you're still using JS-based theme switchers for simple light/dark color swaps, light-dark() can simplify your codebase significantly. Check current browser support tables before adopting — projects with legacy browser requirements may still need a fallback strategy.",
       "tags": [
-        "Data visualization",
-        "Dashboard design",
-        "Product analytics"
+        "CSS",
+        "Dark Mode",
+        "Frontend"
       ],
       "featured": true,
       "type": "opinion",
       "category": "Product design",
       "publishedWindow": "today",
-      "image": null,
+      "image": "https://cdn-images-1.medium.com/max/1000/1*E6LU2xwjjcScdlEqt7F86g.jpeg",
       "source": "Product Design on Medium",
-      "link": "https://medium.com/@nebsdev1/why-most-dashboards-get-opened-once-and-never-again-74a9807e04cc?source=rss------product_design-5",
-      "pubDate": "Tue, 15 Dec 2026 09:23:29 GMT"
+      "link": "https://medium.com/@navolten/when-do-private-label-stainless-steel-water-bottles-need-a-custom-mold-cef3fbf39219?source=rss------product_design-5",
+      "pubDate": "Wed, 16 Dec 2026 05:13:23 GMT"
     },
     {
-      "headline": "Accessible components don't make an accessible product",
-      "background": "Many teams treat accessibility as a component-level checklist — if the design system passes audits, the product is assumed compliant. A spike in US accessibility litigation is exposing how flawed that assumption is.",
+      "headline": "Automotive UI/UX: Real Wins and Failures from 2026",
+      "background": "In-vehicle interfaces have become a major battleground for UX quality, with automakers increasingly replacing physical controls with touchscreens and software-defined features, often to mixed results from drivers and critics.",
       "keyFindings": [
-        "405 accessibility lawsuits were filed in the US in November alone",
-        "Many sued companies had already paid for accessibility remediation at the component level",
-        "Systemic product flows — not individual components — are what courts and users actually encounter"
+        "Core77's roundup identifies specific production vehicle interfaces rated as successes or failures based on real-world usability criteria",
+        "Physical control placement, screen glare, and task-completion speed during driving are recurring factors in what separates good from bad automotive UI",
+        "Some manufacturers are reversing touchscreen-only decisions in response to driver feedback and safety concerns"
       ],
-      "implications": "Component-level accessibility compliance is a necessary but insufficient condition. End-to-end user journey audits are what actually reduce legal and functional risk — prioritize those over badge-collecting on your design system.",
+      "implications": "Automotive UI patterns are increasingly relevant to any designer working on embedded or safety-critical interfaces. The documented failures here — particularly around distraction and discoverability — are instructive for anyone designing interfaces used while attention is divided.",
       "tags": [
-        "Accessibility",
-        "Legal compliance",
-        "Design systems"
+        "Automotive UI",
+        "Safety",
+        "Hardware interfaces"
       ],
       "featured": true,
       "type": "opinion",
       "category": "Product design",
       "publishedWindow": "today",
-      "image": "https://cdn-images-1.medium.com/max/2000/0*XQyzvG90KLL_qj-y.png",
+      "image": "https://cdn-images-1.medium.com/max/2600/0*WSo4SbOlPmYCgG5W",
       "source": "Product Design on Medium",
-      "link": "https://medium.com/@uidesign0005/your-components-are-accessible-your-product-isnt-e91ac9c1238d?source=rss------product_design-5",
-      "pubDate": "Tue, 15 Dec 2026 09:00:46 GMT"
+      "link": "https://medium.com/@injection_mould_manufacturer/plastic-bucket-mould-design-tips-for-strong-long-lasting-buckets-0f6809b67c34?source=rss------product_design-5",
+      "pubDate": "Wed, 16 Dec 2026 05:01:02 GMT"
     },
     {
-      "headline": "AI won't replace PMs — but changes what they're for",
-      "background": "A wave of provocative claims about AI making product managers, designers, and developers redundant has circulated widely. This piece responds directly to that discourse from a practitioner perspective.",
+      "headline": "How UX teams can integrate AI without losing human focus",
+      "background": "As AI tools proliferate across the design workflow, UX teams face pressure to adopt them quickly, raising legitimate questions about whether AI-generated outputs are eroding user-centered thinking in favor of speed.",
       "keyFindings": [
-        "Headlines predicting PM obsolescence within a year are not supported by how AI tools are currently deployed in product orgs",
-        "'Everybody is a builder' narratives conflate tool access with product judgment",
-        "The piece argues the core PM skill set shifts toward synthesis and decision-making, not task execution"
+        "The piece distinguishes between using AI for generative tasks versus using it to augment research and synthesis, arguing the latter is lower risk to design quality",
+        "Teams are warned against treating AI-generated personas or journey maps as substitutes for actual user research",
+        "Maintaining a human review checkpoint before any AI output influences a design decision is presented as a core safeguard"
       ],
-      "implications": "Useful framing for PMs evaluating where to invest skill development — the argument suggests doubling down on judgment and stakeholder alignment rather than trying to out-execute AI on delivery tasks.",
+      "implications": "Useful framing for teams writing internal AI usage guidelines. The core caution — that AI tools are most dangerous when they replace research rather than automate production tasks — should inform where your team draws the line on AI involvement.",
       "tags": [
         "AI tools",
-        "Product management",
-        "Future of work"
+        "Research",
+        "Design process"
       ],
       "featured": false,
       "type": "opinion",
       "category": "Product design",
       "publishedWindow": "today",
-      "image": "https://cdn-images-1.medium.com/max/1920/1*0fOwJRGKag_UexXL0XOiwQ.png",
-      "source": "Product Design on Medium",
-      "link": "https://beryllamont.medium.com/is-ai-coming-for-my-job-43f73310e336?source=rss------product_design-5",
-      "pubDate": "Tue, 15 Dec 2026 08:57:39 GMT"
-    },
-    {
-      "headline": "ECB selects euro banknote redesign, rollout starts 2030s",
-      "background": "The European Central Bank has been running a multi-year public design process to refresh euro banknotes, involving citizen input and multiple design rounds. A final direction has now been chosen.",
-      "keyFindings": [
-        "Design option H has been selected from the candidate set",
-        "New physical notes will not enter circulation until the 2030s",
-        "No additional detail from the snippet on what Design H depicts"
-      ],
-      "implications": "Limited direct relevance to digital product work, but of interest to designers working on currency-adjacent products or European financial UX where physical and digital touchpoints intersect.",
-      "tags": [
-        "Visual design",
-        "Government design",
-        "Currency"
-      ],
-      "featured": false,
-      "type": "research",
-      "category": "Industry news",
-      "publishedWindow": "today",
       "image": null,
-      "source": "Pasquale Pillitteri",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxON1lIM1RPTWpNX3NRV2hvX3E3WGhMY0dfcHRtUGVJNmpHd092cFZXbTRULVlUbWI4OElhVGJIc0xCWUM0RlhXNTVhNVhWMVV5YnFiYlpHSDlUcktWemxLWVBNa21QZEg4N0ozTks0OXdKV0QxdzBEZ0l1YnVSX1B4Qg?oc=5",
-      "pubDate": "Tue, 15 Dec 2026 08:54:55 GMT"
+      "source": "Product Design on Medium",
+      "link": "https://medium.com/@zinupix_57575/%EB%82%A8%EB%8B%A4%EB%A5%B8-%EA%B0%81%EB%8F%84%EB%A1%9C-%ED%81%AC%EB%A6%AC%EC%97%90%EC%9D%B4%ED%8B%B0%EB%B9%84%ED%8B%B0%EB%A5%BC-%EB%B0%94%EB%9D%BC%EB%B4%85%EB%8B%88%EB%8B%A4-looking-at-creativity-from-a-different-angle-d4090a827d17?source=rss------product_design-5",
+      "pubDate": "Wed, 16 Dec 2026 04:57:56 GMT"
     },
     {
-      "headline": "AI accessibility audit accuracy depends on method, not model",
-      "background": "Teams adopting AI for accessibility auditing have little guidance on which approaches actually work. Two independent research efforts this autumn tested frontier models on the same auditing task and got wildly different results.",
+      "headline": "RTINGS catches LG TV firmware gaming its own test",
+      "background": "RTINGS.com is a prominent consumer electronics testing organization whose standardized test patterns are widely cited in manufacturer marketing. The discovery that a device appears to detect and respond differently to known test conditions raises questions about the validity of published performance data.",
       "keyFindings": [
-        "One research team achieved 56% precision; another achieved 93% — using comparable frontier models",
-        "The performance gap was driven by methodology and prompt/task design, not the underlying AI model",
-        "Model choice is therefore a secondary variable in AI accessibility audit accuracy"
+        "LG firmware was found to identify RTINGS' specific judder test pattern and alter TV behavior during that test",
+        "This means published judder scores for affected LG models may not reflect real-world performance",
+        "The finding echoes the Volkswagen emissions scandal in structure — hardware behaving differently when it detects evaluation conditions"
       ],
-      "implications": "If you're procuring or building an AI accessibility audit tool, interrogate the methodology — task framing, prompt design, and evaluation criteria — before comparing models. Vendor model claims are largely irrelevant to output quality.",
+      "implications": "For product teams and buyers relying on third-party benchmark data to make hardware decisions, this is a reminder that published scores can be gamed. Treat single-source benchmark data with more skepticism, especially for display hardware where perceptual quality is hard to measure objectively.",
       "tags": [
-        "Accessibility",
-        "AI tools",
-        "Research methods"
+        "Hardware testing",
+        "Display",
+        "Benchmarks"
       ],
       "featured": false,
       "type": "opinion",
       "category": "Product design",
       "publishedWindow": "today",
-      "image": "https://cdn-images-1.medium.com/max/2000/0*qg-BrpVRYx5YIOXA.png",
+      "image": "https://cdn-images-1.medium.com/max/1254/1*Xs57HLHsjHQNFStseimZ6g.jpeg",
       "source": "Product Design on Medium",
-      "link": "https://medium.com/@uidesign0005/your-ai-accessibility-audits-accuracy-has-nothing-to-do-with-its-model-bf940ff0550b?source=rss------product_design-5",
-      "pubDate": "Tue, 15 Dec 2026 08:49:53 GMT"
+      "link": "https://medium.com/@joychuang.socks/three-photos-to-request-before-approving-custom-pilates-socks-300677941e2e?source=rss------product_design-5",
+      "pubDate": "Wed, 16 Dec 2026 04:46:06 GMT"
     },
     {
-      "headline": "Microsoft 365 flaw let attackers spoof 100+ brand emails",
-      "background": "Phishing via branded email impersonation is a persistent attack vector. A newly disclosed Microsoft 365 vulnerability made it significantly easier to execute at scale.",
+      "headline": "Stainless steel bottle private labeling: when custom molds matter",
+      "background": "Brands sourcing private-label water bottles from manufacturers often face an early decision point around whether standard tooling is sufficient or whether custom molds are worth the upfront cost — a question with significant minimum-order and lead-time implications.",
       "keyFindings": [
-        "The flaw, named SoftSeal, allowed attackers to forge sender identity for more than 100 distinct brands",
-        "The vulnerability existed within Microsoft 365 infrastructure, meaning targets had no reliable way to identify spoofed messages",
-        "No detail in the snippet on patch status or disclosure timeline"
+        "At 300-unit order quantities, custom mold costs are rarely recoverable through margin, making standard mold options more practical",
+        "Lid compatibility is a common failure point — standard lids may not seal correctly on bodies not designed around them",
+        "Color matching on stainless steel requires specific finishing processes that standard molds may not support"
       ],
-      "implications": "Relevant for product and security teams managing user trust around email communication — particularly onboarding flows, password resets, and transactional email where phishing risk is highest. Worth verifying your email authentication stack (DMARC, DKIM, SPF) is correctly configured.",
+      "implications": "Relevant mainly to product teams or founders managing physical product development. The 300-unit threshold cited is a useful data point for early-stage product decisions around tooling investment.",
       "tags": [
-        "Security",
-        "Email",
-        "Phishing"
+        "Product sourcing",
+        "Manufacturing",
+        "Physical product"
       ],
       "featured": false,
       "type": "research",
@@ -136,22 +113,44 @@
       "publishedWindow": "today",
       "image": null,
       "source": "Pasquale Pillitteri",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOd1JHYnNGbVduS2tWYVgtOXJnM25nYUZ0d3AtTXR0NERTdTVlOU5qVnhpWllYTGhrLVlyMm84VC0zV1ZCamx5WUczbExPM0dDdDZMYVRVUkgwaGxUdkM5bDhUZkx3eFpZMUYwTzZyc3BrZllLMEZIZUdjV2IwVk1EcndwSXNxZmRkV0JQY2laUXptZw?oc=5",
-      "pubDate": "Tue, 15 Dec 2026 08:45:04 GMT"
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbW1LNDR1WWJwUm9CdTNYWE9kUzA2TkRFUlVRbkpuU3pDZU9DdU1xN2lMSkYwcW1hWDk2N25vZzlTcnhwVGdrQ1U5SXZZclhzYmJieVZ2VWhhZVJ4TlRmUXJVbkRPdnM5Q2Z1cERqZUZmbEJyVURUWFFtTkk3aWtJcG5ZOTk?oc=5",
+      "pubDate": "Tue, 15 Dec 2026 16:31:54 GMT"
     },
     {
-      "headline": "Claude now builds phone widgets from a single prompt",
-      "background": "Anthropic has been expanding Claude beyond chat interfaces. The launch of native home screen widgets for iPhone and Android represents a shift toward ambient, persistent AI access rather than session-based interaction.",
+      "headline": "Plastic bucket mold design: avoiding cracks, warping, and handle failure",
+      "background": "Injection-molded plastic containers look structurally simple but have well-documented failure modes tied directly to mold design decisions around wall thickness, gate placement, and handle attachment geometry.",
       "keyFindings": [
-        "Claude can generate functional iPhone and Android widgets from a single natural language prompt",
-        "Widgets are built without requiring users to write code",
-        "This is a step toward persistent AI surfaces rather than on-demand chat sessions"
+        "Uniform wall thickness is cited as the primary factor in preventing warping and stress cracking during cooling",
+        "Handle attachment points require reinforced geometry in the mold to prevent fatigue failure under load",
+        "Gate placement affects material flow lines, which can create visible weak points if positioned incorrectly"
       ],
-      "implications": "Worth tracking for product teams designing AI-integrated mobile experiences — the single-prompt widget model sets a new baseline expectation for how quickly AI features should be configurable by end users.",
+      "implications": "Primarily relevant to teams involved in physical product design or working with manufacturing partners on consumer goods. The design principles here — especially around stress distribution — have analogues in any structural component design.",
       "tags": [
-        "AI tools",
-        "Mobile",
-        "Conversational UI"
+        "Manufacturing",
+        "Industrial design",
+        "Injection molding"
+      ],
+      "featured": false,
+      "type": "research",
+      "category": "Industry news",
+      "publishedWindow": "today",
+      "image": null,
+      "source": "Sync NI",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcThucU1yVFdEZ3A2SDlORnl5eFFCdFVWdlhSWFBKb1JJRnRHcGY3OW50TWdIR0l0c2F1RUJoZ2toektqWUpmcy1CVXVGMUV4NzF2cVBaODRrLXhkWDJVNFpKdVczaTJRLTc0LWIwNzRadHZJWW8xNjRIU0xrRTJTbDNrZ1d0RDY0V0taM1RkUQ?oc=5",
+      "pubDate": "Tue, 15 Dec 2026 16:27:53 GMT"
+    },
+    {
+      "headline": "Korean-language piece on reframing creativity — limited detail available",
+      "background": "This article appears to offer a perspective on creative thinking, written in Korean, with minimal English-language summary available from the snippet provided.",
+      "keyFindings": [
+        "Content is primarily in Korean, limiting accessibility for non-Korean-speaking readers",
+        "The framing suggests a perspective or opinion piece rather than research-backed findings",
+        "No specific methodology, data, or concrete claims are extractable from the available snippet"
+      ],
+      "implications": "Insufficient information to draw actionable conclusions for UX or product practitioners. May be worth reviewing directly if you read Korean and are interested in creative practice frameworks.",
+      "tags": [
+        "Creativity",
+        "Opinion"
       ],
       "featured": false,
       "type": "research",
@@ -159,77 +158,76 @@
       "publishedWindow": "today",
       "image": null,
       "source": "Pasquale Pillitteri",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOckRPMnU4MlBwTmYzckpST25MWU9YcGdOTVZqSzlCVEkxTzlpTEFJYVg1U1RYdG9VdmtMRzdFUzY3WnJIOHk0LWdRWTBxellSMzlkWW5aRVlWZnhFTmlEQ1RZb1Nua0JlN0N5LXBNWkJSN29FQUxTdzFsM2tweUZ0SUxaVGVtSlVmYzJSWXV3?oc=5",
-      "pubDate": "Tue, 15 Dec 2026 08:39:07 GMT"
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOM3dLQ2F1SUlhT0dpZ3lxVWxTZjhfSUR2ZFRDMlBCV2tQQ0NidnVZRTdiY3pzT0xaVWJpal96R014eC1NaW9sWGNJNEcxWHBLNGQ4Y3k1Wi1UbEFCMHBwM2lJSzNmdWhhTVpoUjJLd3V6OEs0TEF0eU1UeTVya3Fwb0gwU0k5WHBKbk5sTWsxMExQc3lsYmwzMQ?oc=5",
+      "pubDate": "Tue, 15 Dec 2026 16:22:26 GMT"
     },
     {
-      "headline": "Meta secretly trained AI on 20 million books without permission",
-      "background": "Legal and ethical scrutiny of training data sourcing has intensified across the AI industry. Unsealed court filings reveal the scale of Meta's internal book acquisition effort, referred to internally as Project Vellum.",
+      "headline": "Three photos that reveal quality issues before you approve Pilates socks",
+      "background": "Brands sourcing custom apparel and accessories from overseas manufacturers frequently approve samples based on close-up hero shots that obscure fit, proportion, and finish issues that only appear in context.",
       "keyFindings": [
-        "Meta's Project Vellum involved acquiring approximately 20 million books for AI training data",
-        "The program was not publicly disclosed; details emerged through unsealed legal filings",
-        "The scale places it among the largest known instances of copyrighted text use in AI training"
+        "Requesting a photo of the sock worn under leggings reveals whether decorative ruffles or design elements remain visible in actual use",
+        "A close-up of embroidery or print detailing at actual size — not zoomed in — shows real production quality",
+        "A flat lay with a size reference object helps catch proportion errors before bulk production"
       ],
-      "implications": "Directly relevant to any team making build-vs-buy decisions on AI model selection — the legal exposure of foundation models trained on disputed data is a material risk factor, particularly for enterprise and regulated-industry products.",
+      "implications": "Practical checklist for anyone managing apparel or accessories sourcing. The underlying principle — that supplier photos are optimized to look good, not to reveal defects — applies broadly to any physical product QA process.",
       "tags": [
-        "AI ethics",
-        "Copyright",
-        "Foundation models"
+        "Product sourcing",
+        "QA",
+        "Physical product"
       ],
       "featured": false,
       "type": "research",
       "category": "Industry news",
       "publishedWindow": "today",
       "image": null,
-      "source": "Pasquale Pillitteri",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPT1Y4N0JmSHN6NUNvUWxqVWNCV1BfS3UtR2dHVUtlaWRicWZval90dHgzYjU5MVB4cWE5RDgyb21lMlMxRzJyNlV6NEdXTHJsbUN0bnNLbk52b0hmakUtRW5ZWXhwN1FObFI5RUJsVk5QRF9yeUx5eXcyQ0JpN0dJUFBLclRZS2x6TWRmTzNsbw?oc=5",
-      "pubDate": "Tue, 15 Dec 2026 08:31:00 GMT"
+      "source": "Core77",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNb0JxbUlBNkotYnhSbnVUd29RTGhsVGozNzhuRzc4MV9ZX3oxU2l4Slp2ZW1rRF83Wjc0c210VlIybkpSTFFUMU5SOGt3Q1ktaDlhbmt3UlpYeW5jaHA0a05rTVR6MFFockVwbGxtdEtRRXAtSWx6R3ZJVkdvWElJQmN2eEFjUjRTWkJ4RFpncw?oc=5",
+      "pubDate": "Tue, 15 Dec 2026 15:08:03 GMT"
     },
     {
-      "headline": "Tesco rolls out self-checkout changes across all UK stores",
-      "background": "Self-service checkout has been a persistent friction point in UK supermarkets, generating complaints about reliability, age-verification interruptions, and basket-size mismatches. Tesco is implementing a system-wide change.",
+      "headline": "100,000 Google-funded tech scholarships via Nigeria's 3MTT program",
+      "background": "Nigeria's 3 Million Technical Talent (3MTT) program, a government initiative to build a large-scale digital skills workforce, has partnered with Google to fund scholarships, with a reported 100,000 seats available but no confirmed application deadline yet.",
       "keyFindings": [
-        "The change applies across all UK Tesco supermarket locations simultaneously",
-        "No specific detail on the nature of the change is available from the snippet",
-        "Tesco is the UK's largest supermarket chain by market share"
+        "The scholarships are described as fully funded, covering program costs for recipients",
+        "Applications opened in January but as of publication no closing deadline had been set",
+        "The program targets Nigerian residents as part of a national digital skills development strategy"
       ],
-      "implications": "Minimal actionable detail available without the full article. Relevant to designers working on retail kiosk or self-service UX — worth reading in full if that is your domain.",
+      "implications": "Relevant to educators, NGOs, or tech companies operating in West Africa who may want to align programs or hiring pipelines with this talent pool. The lack of a deadline is a notable gap — interested candidates should monitor official channels closely.",
       "tags": [
-        "Retail UX",
-        "Self-service",
-        "Kiosk design"
+        "Tech education",
+        "Africa",
+        "Workforce development"
       ],
       "featured": false,
       "type": "research",
       "category": "Industry news",
       "publishedWindow": "today",
       "image": null,
-      "source": "The Bolton News",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPc0paLUxIYjlha09fbmhwOVdoZFFJa2I1RzJ2b3N3TlI1MEpQZFBfQUk4SzBFeDY5VFRWX2RTTlBjVGl2ZjBFNEQ0UkhocWhJZWxwQmhmQWlvMzNGeFZTOUgybGtXNkQ1SGh5N2VqSXBLMW50UTlKS3FhRnFwVk1aRjBOYkY0U3RISVFaRDZzYnp4TF9Pdkx3SERMcFhIM0dGYkxTLWEtTFpudHAyR1RuNUxkWk1pQQ?oc=5",
-      "pubDate": "Tue, 15 Dec 2026 08:18:42 GMT"
+      "source": "TheRadar",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORU5tU2JBN2p5a1BhSk1ZQ1QwU1hsUjZjM2V5Nk82UkozeVlGTjh2ZnVJRDR4eGJLMWs5NGd1ZTU3a2hxck5iN1BzMFBtX1NPZ2NkZVZQTTM5S0l3cE9RVkNJd3p6TjJSRkxTWTRZTmc0ZlpMRk5OYXE0QU13R0lxRHZqTC1VcUJIYmVJVkhPbUFGd3lNT1pXa3M3OXRNWHZZdEJ5c0gtd0k1dVNJR25fR3VPOGNjQQ?oc=5",
+      "pubDate": "Tue, 15 Dec 2026 12:40:58 GMT"
     },
     {
-      "headline": "University of Houston integrates AI into creative degree programs",
-      "background": "Higher education institutions are under pressure to incorporate AI into curricula, but approaches vary widely between technical bolt-ons and deeper pedagogical integration. This covers one university's model.",
+      "headline": "Advice for design award entrants from a competition judge",
+      "background": "Design award competitions attract large volumes of submissions and judges frequently cite the same preventable mistakes as reasons strong work gets overlooked in early rounds.",
       "keyFindings": [
-        "The University of Houston is embedding AI tools into creative discipline coursework rather than treating AI as a standalone subject",
-        "The program sits within a creativity-focused academic context, not a computer science one",
-        "No outcome data or specific course structures are detailed in the snippet"
+        "The snippet does not provide enough detail to extract specific advice attributed to Yongkang Yu",
+        "The piece is framed as practical guidance before a submission deadline rather than a retrospective analysis",
+        "No specific award, criteria weighting, or disqualifying factors are identifiable from the available excerpt"
       ],
-      "implications": "Of background relevance to UX educators or hiring managers thinking about what AI fluency should look like in design graduates — but too thin on specifics to draw firm conclusions without reading the full piece.",
+      "implications": "Insufficient detail is available from the snippet to offer specific guidance. If submitting to design awards is relevant to your work, seek out the full article directly rather than relying on this summary.",
       "tags": [
-        "Design education",
-        "AI tools",
-        "Creativity"
+        "Design awards",
+        "Career"
       ],
       "featured": false,
       "type": "research",
       "category": "Industry news",
       "publishedWindow": "today",
       "image": null,
-      "source": "EurekAlert!",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA0Y1VnMUJlakxuN0lJd1ZOV1ozY2ZDUHpnbFhDbEZuaFVSZkNDMmpKWTJpbGhla0dTNFVDWkZSb2RybXhnQkxsSVdsa1cwQmlGVnh6a1pENVlLSXdw?oc=5",
-      "pubDate": "Mon, 14 Dec 2026 23:34:07 GMT"
+      "source": "The Jerusalem Post",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1kNmt6RnJvcUtJU2NFZVI0MEo2eEQ1Wjd2Y1hHYi01enhhc1pOazQySlo0SFI2T05sQk9FWkNSVFRWZ0hRY3pFT1RDTndYZ3ROTG1IaTlLaUw2REN0Yjc0QkVHeGxLX0lpZVh6ZXZjeHNEQkNsUU5qMw?oc=5",
+      "pubDate": "Tue, 15 Dec 2026 11:45:39 GMT"
     }
   ]
 }
