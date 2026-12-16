@@ -1,111 +1,178 @@
 {
-  "generatedAt": "2026-12-16T05:38:33.385Z",
+  "generatedAt": "2026-12-16T20:50:49.532Z",
   "items": [
     {
-      "headline": "CSS light-dark() enables themes without JavaScript",
-      "background": "Developers have long relied on JavaScript or CSS custom property hacks to implement light/dark mode switching, adding runtime overhead and complexity. The CSS light-dark() function offers a native alternative that works purely at the stylesheet level.",
+      "headline": "Alchemer's Iris Brings AI-Native Analysis to Customer Feedback",
+      "background": "Enterprise feedback tools have historically required manual tagging, routing, and analysis of survey and customer data. Alchemer is positioning Iris as a platform where AI handles synthesis and insight generation natively, rather than as a bolted-on feature.",
       "keyFindings": [
-        "The CSS light-dark() function lets you specify two color values and automatically applies the correct one based on the user's system preference via prefers-color-scheme",
-        "No JavaScript event listeners or class toggling on the root element are required, reducing DOM manipulation overhead",
-        "Browser support has reached a point where this approach is viable for production use in modern browsers"
+        "Iris is built as an AI-native platform, meaning AI processing is core to the architecture rather than an add-on layer",
+        "The platform targets customer feedback workflows specifically, suggesting automated theme extraction and signal prioritization",
+        "Alchemer is an established survey/feedback vendor, so this represents a significant product direction shift rather than a startup launch"
       ],
-      "implications": "If you're still using JS-based theme switchers for simple light/dark color swaps, light-dark() can simplify your codebase significantly. Check current browser support tables before adopting — projects with legacy browser requirements may still need a fallback strategy.",
+      "implications": "Teams evaluating feedback platforms should pressure-test what 'AI-native' actually means in demos — specifically whether synthesis is automated end-to-end or still requires manual configuration. Worth comparing against tools like Dovetail or Qualtrics iQ on actual analyst time saved.",
       "tags": [
-        "CSS",
-        "Dark Mode",
-        "Frontend"
-      ],
-      "featured": true,
-      "type": "opinion",
-      "category": "Product design",
-      "publishedWindow": "today",
-      "image": "https://cdn-images-1.medium.com/max/1000/1*E6LU2xwjjcScdlEqt7F86g.jpeg",
-      "source": "Product Design on Medium",
-      "link": "https://medium.com/@navolten/when-do-private-label-stainless-steel-water-bottles-need-a-custom-mold-cef3fbf39219?source=rss------product_design-5",
-      "pubDate": "Wed, 16 Dec 2026 05:13:23 GMT"
-    },
-    {
-      "headline": "Automotive UI/UX: Real Wins and Failures from 2026",
-      "background": "In-vehicle interfaces have become a major battleground for UX quality, with automakers increasingly replacing physical controls with touchscreens and software-defined features, often to mixed results from drivers and critics.",
-      "keyFindings": [
-        "Core77's roundup identifies specific production vehicle interfaces rated as successes or failures based on real-world usability criteria",
-        "Physical control placement, screen glare, and task-completion speed during driving are recurring factors in what separates good from bad automotive UI",
-        "Some manufacturers are reversing touchscreen-only decisions in response to driver feedback and safety concerns"
-      ],
-      "implications": "Automotive UI patterns are increasingly relevant to any designer working on embedded or safety-critical interfaces. The documented failures here — particularly around distraction and discoverability — are instructive for anyone designing interfaces used while attention is divided.",
-      "tags": [
-        "Automotive UI",
-        "Safety",
-        "Hardware interfaces"
-      ],
-      "featured": true,
-      "type": "opinion",
-      "category": "Product design",
-      "publishedWindow": "today",
-      "image": "https://cdn-images-1.medium.com/max/2600/0*WSo4SbOlPmYCgG5W",
-      "source": "Product Design on Medium",
-      "link": "https://medium.com/@injection_mould_manufacturer/plastic-bucket-mould-design-tips-for-strong-long-lasting-buckets-0f6809b67c34?source=rss------product_design-5",
-      "pubDate": "Wed, 16 Dec 2026 05:01:02 GMT"
-    },
-    {
-      "headline": "How UX teams can integrate AI without losing human focus",
-      "background": "As AI tools proliferate across the design workflow, UX teams face pressure to adopt them quickly, raising legitimate questions about whether AI-generated outputs are eroding user-centered thinking in favor of speed.",
-      "keyFindings": [
-        "The piece distinguishes between using AI for generative tasks versus using it to augment research and synthesis, arguing the latter is lower risk to design quality",
-        "Teams are warned against treating AI-generated personas or journey maps as substitutes for actual user research",
-        "Maintaining a human review checkpoint before any AI output influences a design decision is presented as a core safeguard"
-      ],
-      "implications": "Useful framing for teams writing internal AI usage guidelines. The core caution — that AI tools are most dangerous when they replace research rather than automate production tasks — should inform where your team draws the line on AI involvement.",
-      "tags": [
-        "AI tools",
-        "Research",
-        "Design process"
+        "Customer Research",
+        "AI Tools",
+        "Feedback Platforms"
       ],
       "featured": false,
-      "type": "opinion",
-      "category": "Product design",
+      "type": "research",
+      "category": "Industry news",
       "publishedWindow": "today",
       "image": null,
-      "source": "Product Design on Medium",
-      "link": "https://medium.com/@zinupix_57575/%EB%82%A8%EB%8B%A4%EB%A5%B8-%EA%B0%81%EB%8F%84%EB%A1%9C-%ED%81%AC%EB%A6%AC%EC%97%90%EC%9D%B4%ED%8B%B0%EB%B9%84%ED%8B%B0%EB%A5%BC-%EB%B0%94%EB%9D%BC%EB%B4%85%EB%8B%88%EB%8B%A4-looking-at-creativity-from-a-different-angle-d4090a827d17?source=rss------product_design-5",
-      "pubDate": "Wed, 16 Dec 2026 04:57:56 GMT"
+      "source": "Search Engine Journal",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSnFWMURBcVNJNHk0RERYejJTYjRSYVg5Tk5Pc3NKTS1VVFRjSTFFSl9Ld3VMYkV3bVpjdVdDeDRtN2hfWDBTaFNDcVFQZmpYNVg0dWQzekpWbmhpMnBMaU1ZZWdGbjNHQmxwbU94VlBZUDNMbjFJUEtUc3B1elBjbWxrTlN6MThKV1RwYjlfQkwtd3dwdlR5X2dRUGUxdFp4djNqNkx0bFJNc093dTlkSGR3?oc=5",
+      "pubDate": "Wed, 16 Dec 2026 20:31:40 GMT"
     },
     {
-      "headline": "RTINGS catches LG TV firmware gaming its own test",
-      "background": "RTINGS.com is a prominent consumer electronics testing organization whose standardized test patterns are widely cited in manufacturer marketing. The discovery that a device appears to detect and respond differently to known test conditions raises questions about the validity of published performance data.",
+      "headline": "Sports Portals Benchmark Reveals What Breaks Cross-Device UX",
+      "background": "Sports content sites serve high traffic across wildly varied devices and connection speeds, making them useful stress tests for responsive design and Core Web Vitals performance. This benchmark analysis evaluates how leading sports portals actually perform across these dimensions.",
       "keyFindings": [
-        "LG firmware was found to identify RTINGS' specific judder test pattern and alter TV behavior during that test",
-        "This means published judder scores for affected LG models may not reflect real-world performance",
-        "The finding echoes the Volkswagen emissions scandal in structure — hardware behaving differently when it detects evaluation conditions"
+        "Core Web Vitals scores were a primary differentiator between higher and lower-performing sports portals in the benchmark",
+        "Cross-device navigation consistency — not just visual responsiveness — was flagged as a distinct UX problem category",
+        "Responsive design implementation quality varied significantly even among major, well-resourced sports properties"
       ],
-      "implications": "For product teams and buyers relying on third-party benchmark data to make hardware decisions, this is a reminder that published scores can be gamed. Treat single-source benchmark data with more skepticism, especially for display hardware where perceptual quality is hard to measure objectively.",
+      "implications": "The findings apply beyond sports sites: any content-heavy portal with mixed device audiences should audit navigation patterns separately from visual layout breakpoints. Core Web Vitals remain a concrete, measurable proxy for perceived UX quality.",
       "tags": [
-        "Hardware testing",
-        "Display",
-        "Benchmarks"
+        "Responsive Design",
+        "Core Web Vitals",
+        "Performance"
+      ],
+      "featured": false,
+      "type": "research",
+      "category": "Industry news",
+      "publishedWindow": "today",
+      "image": null,
+      "source": "Big News Network.com",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOdkRROWFCUzVhVnpfN0cxQ3E1M01FM3dLMkxxOUxsd3Q5Z3BCdEIzc2tGdmkxWXFFU1VSaDhVUW1HdkwxZk1lWEJDQXlUZ29mRFlFWjFYUVZyNWtMNi1jVUVIOUo2YUZCMWcyTXNPR2NOTTRzRzVzRndHVjBkdjNkRnNoLXVjY3Uxd0t6MUpjdVdIZzZSbW0yMjUtY3VtY3JyaFFHdzFGaUNkQmNtYWRDckpYNVI4N09yX2d2OFZRRXNja0M3TTNacEo3akFsNUhBUHhPZ013SFBNcU5zLXNIaEpiZUZuQkFWa3ZGZUpEZFFXSXdWNFM0Wk1iMVRBWlNkR3c?oc=5",
+      "pubDate": "Wed, 16 Dec 2026 20:27:00 GMT"
+    },
+    {
+      "headline": "Expert Users Still Need Products to Explain Themselves",
+      "background": "A common design assumption holds that power users or domain experts don't need onboarding, tooltips, or contextual help — they can 'figure it out.' This piece argues that assumption creates bad interfaces even for technically sophisticated users.",
+      "keyFindings": [
+        "Domain expertise does not transfer to product-specific mental models — experts still need to learn how a specific tool works",
+        "Dense interfaces justified by user expertise often just shift the cognitive burden onto users without reducing it",
+        "Contextual explanation and progressive disclosure benefit expert users as much as novices, just for different reasons"
+      ],
+      "implications": "When designing for expert audiences, don't conflate knowledge of a domain with knowledge of your product. Audit whether UI density in 'pro' modes is purposeful compression or just skipped design work.",
+      "tags": [
+        "Onboarding",
+        "Information Architecture",
+        "Mental Models"
+      ],
+      "featured": true,
+      "type": "opinion",
+      "category": "UX",
+      "publishedWindow": "today",
+      "image": "https://cdn-images-1.medium.com/max/1672/1*Eq0sK75UssjzQyAFOuTtCg.png",
+      "source": "UX on Medium",
+      "link": "https://medium.com/@mariiastrunkina/expert-users-still-need-a-product-to-explain-itself-c8bb02240498?source=rss------ux-5",
+      "pubDate": "Wed, 16 Dec 2026 19:58:32 GMT"
+    },
+    {
+      "headline": "A Security Header Audit Found Zero Headers Across 21 Pages",
+      "background": "HTTP response headers are a low-effort, high-impact layer of web security — but they're invisible to end users and easy to overlook in product and engineering reviews. This piece documents a first-party audit of a live site that had none configured.",
+      "keyFindings": [
+        "All 21 audited pages returned zero security-relevant response headers, including no Content-Security-Policy, no X-Frame-Options, and no Strict-Transport-Security",
+        "Response headers represent a site's silent security posture — they are sent on every page load but rarely appear in standard QA checklists",
+        "The audit used header inspection tooling that any developer can run without specialist access"
+      ],
+      "implications": "Security headers are frequently absent from UX and product team awareness because they're invisible in the UI, but they affect user safety directly. Product teams should include a response-header check in launch checklists alongside accessibility and performance audits.",
+      "tags": [
+        "Web Security",
+        "Frontend",
+        "Audit"
+      ],
+      "featured": false,
+      "type": "opinion",
+      "category": "UX",
+      "publishedWindow": "today",
+      "image": "https://cdn-images-1.medium.com/max/699/1*8JpvxMAYd4z0HmUAWaSzcw.png",
+      "source": "UX on Medium",
+      "link": "https://medium.com/@designdensolutions/zero-security-headers-on-all-21-pages-the-response-header-audit-we-ran-on-our-own-site-b2e3bcb0a5c0?source=rss------ux-5",
+      "pubDate": "Wed, 16 Dec 2026 19:16:25 GMT"
+    },
+    {
+      "headline": "LinkedIn's Feed Is a Textbook Case of Conflicting Design Goals",
+      "background": "LinkedIn simultaneously operates as a professional network, job board, content platform, and ad business — four models with fundamentally different engagement incentives. This piece uses the feed as a case study in what happens to UX when product strategy is unresolved.",
+      "keyFindings": [
+        "The feed prioritizes engagement signals borrowed from consumer social apps, which conflicts with LinkedIn's stated professional networking purpose",
+        "Ad inventory pressure pushes content ranking toward emotionally engaging posts over professionally relevant ones",
+        "The result is a feed experience that serves none of LinkedIn's four roles consistently well"
+      ],
+      "implications": "LinkedIn's feed is a useful reference case when stakeholders push for engagement metrics without defining what engagement should mean for a specific product. Mixed incentives at the business level reliably produce incoherent information architecture.",
+      "tags": [
+        "Feed Design",
+        "Product Strategy",
+        "Information Architecture"
+      ],
+      "featured": true,
+      "type": "opinion",
+      "category": "Product design",
+      "publishedWindow": "today",
+      "image": "https://cdn-images-1.medium.com/max/2000/1*i07w9yIOcttp3nWYkUY1gA.jpeg",
+      "source": "Product Design on Medium",
+      "link": "https://medium.com/@emadaldean.hs/linkedins-feed-is-a-ux-case-study-in-mixed-incentives-f04762fb332a?source=rss------product_design-5",
+      "pubDate": "Wed, 16 Dec 2026 19:01:01 GMT"
+    },
+    {
+      "headline": "A Disney Trip Sparked a Startup Idea That Stalled on Execution",
+      "background": "Personal founder stories about idea generation are common, but this piece focuses on the gap between rapid prototyping and actually building a business — specifically around finding time to execute as a non-full-time founder.",
+      "keyFindings": [
+        "The core product, AmuseMax, was built in two days, suggesting a low-code or rapid prototyping approach",
+        "The bottleneck described is scheduling and prioritization, not technical capability",
+        "The piece frames the tension between speed of ideation and speed of business formation"
+      ],
+      "implications": "Minimal relevance to UX or product practice as a professional resource. Of interest primarily to indie builders thinking about the hobbyist-to-startup transition.",
+      "tags": [
+        "Indie Building",
+        "Startups"
       ],
       "featured": false,
       "type": "opinion",
       "category": "Product design",
       "publishedWindow": "today",
-      "image": "https://cdn-images-1.medium.com/max/1254/1*Xs57HLHsjHQNFStseimZ6g.jpeg",
+      "image": "https://cdn-images-1.medium.com/max/1672/1*i_iHTOmY7whdiTOc05T2Yw.png",
       "source": "Product Design on Medium",
-      "link": "https://medium.com/@joychuang.socks/three-photos-to-request-before-approving-custom-pilates-socks-300677941e2e?source=rss------product_design-5",
-      "pubDate": "Wed, 16 Dec 2026 04:46:06 GMT"
+      "link": "https://medium.com/the-messy-road-a-beautiful-journey/the-startup-i-brought-home-from-disney-bed69c06ad98?source=rss------product_design-5",
+      "pubDate": "Wed, 16 Dec 2026 18:49:40 GMT"
     },
     {
-      "headline": "Stainless steel bottle private labeling: when custom molds matter",
-      "background": "Brands sourcing private-label water bottles from manufacturers often face an early decision point around whether standard tooling is sufficient or whether custom molds are worth the upfront cost — a question with significant minimum-order and lead-time implications.",
+      "headline": "Google and Nigeria's FG Open 100,000 Certificate Scholarship Applications",
+      "background": "Google's Career Certificate program has partnered with governments in several countries to subsidize access to tech skills training. This announcement covers a joint initiative with the Federal Government of Nigeria targeting 100,000 recipients.",
       "keyFindings": [
-        "At 300-unit order quantities, custom mold costs are rarely recoverable through margin, making standard mold options more practical",
-        "Lid compatibility is a common failure point — standard lids may not seal correctly on bodies not designed around them",
-        "Color matching on stainless steel requires specific finishing processes that standard molds may not support"
+        "The scholarship covers Google Career Certificates, which include UX Design, Data Analytics, Project Management, and IT Support tracks",
+        "The program targets Nigerian applicants specifically through a formal FG partnership",
+        "Application is open and process details are available via Business Post Nigeria"
       ],
-      "implications": "Relevant mainly to product teams or founders managing physical product development. The 300-unit threshold cited is a useful data point for early-stage product decisions around tooling investment.",
+      "implications": "Relevant for practitioners in Nigeria looking to upskill or for organizations considering recommending structured certificate paths to junior team members. The UX Design certificate track is entry-level and best paired with portfolio work.",
       "tags": [
-        "Product sourcing",
-        "Manufacturing",
-        "Physical product"
+        "Education",
+        "Career Development"
+      ],
+      "featured": false,
+      "type": "research",
+      "category": "Industry news",
+      "publishedWindow": "today",
+      "image": null,
+      "source": "Business Post Nigeria",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOVZkSjlJQkJVY29UTDBNNzB2aXd0eldGOC1yb3VyX3dSc0VQaEdDQ2ZhTmRtVUJGV3NZRER6SUQtV3c5UU5IbE9COHhxTXU3YmZIOWxBNWFKb285amdEV1lNU2dySnFQaF84UU5MYXBEWnpvOHh0T1BERXh4QUtha01uQ0xFTUk4U0MtVm9tdFZNSUpLU256U3k4NUNlWG1uYkY0?oc=5",
+      "pubDate": "Wed, 16 Dec 2026 15:35:15 GMT"
+    },
+    {
+      "headline": "Google Refunds 33M Zloty to Polish YouTube Premium Subscribers",
+      "background": "Regulatory and consumer protection actions against subscription pricing practices have increased across the EU. This refund follows a ruling or settlement affecting how Google priced or disclosed YouTube Premium to subscribers in Poland.",
+      "keyFindings": [
+        "Google is issuing refunds totaling 33 million Polish zloty to affected YouTube Premium subscribers in Poland",
+        "The case reflects broader EU-level scrutiny of subscription billing transparency",
+        "No product or design changes to YouTube Premium have been reported as part of the resolution"
+      ],
+      "implications": "Limited direct UX implications, but relevant context for product and legal teams designing subscription flows in EU markets where pricing disclosure requirements are stricter than in the US.",
+      "tags": [
+        "Subscription UX",
+        "Regulation",
+        "EU"
       ],
       "featured": false,
       "type": "research",
@@ -113,44 +180,22 @@
       "publishedWindow": "today",
       "image": null,
       "source": "Pasquale Pillitteri",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbW1LNDR1WWJwUm9CdTNYWE9kUzA2TkRFUlVRbkpuU3pDZU9DdU1xN2lMSkYwcW1hWDk2N25vZzlTcnhwVGdrQ1U5SXZZclhzYmJieVZ2VWhhZVJ4TlRmUXJVbkRPdnM5Q2Z1cERqZUZmbEJyVURUWFFtTkk3aWtJcG5ZOTk?oc=5",
-      "pubDate": "Tue, 15 Dec 2026 16:31:54 GMT"
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPc0ZKNjd6bUVMUFVxcFktM3UxRXZ3X3ZCLUdubGpvN1ExR245YTFFR2swWHBsbVNMLWFpSm5wZDhCT0doT0hYX1JSR2J1Z2xsOE9pVEFTRVVlTDFacTIyeDk3Q0xSSE1MUmtfazVJYTNNWDFDWEk4MlNpR3RpemVJbTcycWZocWhZRi0ySVJMV0pwTVhUQWs1VEJqSnE4dE0?oc=5",
+      "pubDate": "Wed, 16 Dec 2026 15:18:49 GMT"
     },
     {
-      "headline": "Plastic bucket mold design: avoiding cracks, warping, and handle failure",
-      "background": "Injection-molded plastic containers look structurally simple but have well-documented failure modes tied directly to mold design decisions around wall thickness, gate placement, and handle attachment geometry.",
+      "headline": "llama.cpp 1.2.0 Adds Service Mode and Faster MoE Cache",
+      "background": "llama.cpp is a widely used open-source runtime for running large language models locally and on-device. Version 1.2.0 introduces architectural updates aimed at deployment flexibility and inference speed for mixture-of-experts (MoE) models.",
       "keyFindings": [
-        "Uniform wall thickness is cited as the primary factor in preventing warping and stress cracking during cooling",
-        "Handle attachment points require reinforced geometry in the mold to prevent fatigue failure under load",
-        "Gate placement affects material flow lines, which can create visible weak points if positioned incorrectly"
+        "Service mode allows llama.cpp to run as a persistent background service rather than a one-shot CLI tool, enabling easier integration into applications",
+        "MoE cache improvements directly speed up inference for models like Mixtral that use mixture-of-experts architecture",
+        "These changes make llama.cpp more viable as a backend for production-adjacent local AI tooling, not just experimentation"
       ],
-      "implications": "Primarily relevant to teams involved in physical product design or working with manufacturing partners on consumer goods. The design principles here — especially around stress distribution — have analogues in any structural component design.",
+      "implications": "Relevant for product and engineering teams building on local LLM inference — particularly those prototyping AI features without cloud API dependencies. Service mode specifically reduces integration friction for app-layer developers.",
       "tags": [
-        "Manufacturing",
-        "Industrial design",
-        "Injection molding"
-      ],
-      "featured": false,
-      "type": "research",
-      "category": "Industry news",
-      "publishedWindow": "today",
-      "image": null,
-      "source": "Sync NI",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcThucU1yVFdEZ3A2SDlORnl5eFFCdFVWdlhSWFBKb1JJRnRHcGY3OW50TWdIR0l0c2F1RUJoZ2toektqWUpmcy1CVXVGMUV4NzF2cVBaODRrLXhkWDJVNFpKdVczaTJRLTc0LWIwNzRadHZJWW8xNjRIU0xrRTJTbDNrZ1d0RDY0V0taM1RkUQ?oc=5",
-      "pubDate": "Tue, 15 Dec 2026 16:27:53 GMT"
-    },
-    {
-      "headline": "Korean-language piece on reframing creativity — limited detail available",
-      "background": "This article appears to offer a perspective on creative thinking, written in Korean, with minimal English-language summary available from the snippet provided.",
-      "keyFindings": [
-        "Content is primarily in Korean, limiting accessibility for non-Korean-speaking readers",
-        "The framing suggests a perspective or opinion piece rather than research-backed findings",
-        "No specific methodology, data, or concrete claims are extractable from the available snippet"
-      ],
-      "implications": "Insufficient information to draw actionable conclusions for UX or product practitioners. May be worth reviewing directly if you read Korean and are interested in creative practice frameworks.",
-      "tags": [
-        "Creativity",
-        "Opinion"
+        "Local LLMs",
+        "AI Infrastructure",
+        "Open Source"
       ],
       "featured": false,
       "type": "research",
@@ -158,76 +203,31 @@
       "publishedWindow": "today",
       "image": null,
       "source": "Pasquale Pillitteri",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOM3dLQ2F1SUlhT0dpZ3lxVWxTZjhfSUR2ZFRDMlBCV2tQQ0NidnVZRTdiY3pzT0xaVWJpal96R014eC1NaW9sWGNJNEcxWHBLNGQ4Y3k1Wi1UbEFCMHBwM2lJSzNmdWhhTVpoUjJLd3V6OEs0TEF0eU1UeTVya3Fwb0gwU0k5WHBKbk5sTWsxMExQc3lsYmwzMQ?oc=5",
-      "pubDate": "Tue, 15 Dec 2026 16:22:26 GMT"
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQ1pTUEFBdTZkSWhlRzZWRzJ6TE4xQkpQUnhELXh1aWdTOWJHVWphMGVZelhhRHpoQWh4Q3pmSkc0ZThobUpjc0VZQndTSF80VWhpUVYwZlZJOW5wajFXM0ppemtTaU9MRjBJYk1mVzJMelA0Tkcwd2pickhLRlhXekJILThwMlN5c3VHbk1TejZqQQ?oc=5",
+      "pubDate": "Wed, 16 Dec 2026 15:18:40 GMT"
     },
     {
-      "headline": "Three photos that reveal quality issues before you approve Pilates socks",
-      "background": "Brands sourcing custom apparel and accessories from overseas manufacturers frequently approve samples based on close-up hero shots that obscure fit, proportion, and finish issues that only appear in context.",
+      "headline": "AI Catches Random Numbers Fabricated in Nobel Laureate's Study",
+      "background": "Scientific data integrity has become a renewed concern as AI-based anomaly detection tools are being applied to published research. This case involves Nobel Prize winner David Baker, whose lab published a study that AI analysis flagged for containing statistically implausible random-looking data values.",
       "keyFindings": [
-        "Requesting a photo of the sock worn under leggings reveals whether decorative ruffles or design elements remain visible in actual use",
-        "A close-up of embroidery or print detailing at actual size — not zoomed in — shows real production quality",
-        "A flat lay with a size reference object helps catch proportion errors before bulk production"
+        "AI-based analysis detected patterns in the study's data consistent with fabricated or randomly generated numbers rather than experimental results",
+        "David Baker issued a public apology following the findings, an unusual step for a Nobel-level researcher",
+        "The case demonstrates that AI anomaly detection is now capable of surfacing integrity issues that peer review missed"
       ],
-      "implications": "Practical checklist for anyone managing apparel or accessories sourcing. The underlying principle — that supplier photos are optimized to look good, not to reveal defects — applies broadly to any physical product QA process.",
+      "implications": "For teams using research — including UX research — as evidence for design decisions, this is a reminder that peer review alone is not a sufficient quality signal. AI-assisted data auditing is becoming a credible and accessible integrity check.",
       "tags": [
-        "Product sourcing",
-        "QA",
-        "Physical product"
+        "Research Integrity",
+        "AI Tools",
+        "Data"
       ],
       "featured": false,
       "type": "research",
       "category": "Industry news",
       "publishedWindow": "today",
       "image": null,
-      "source": "Core77",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNb0JxbUlBNkotYnhSbnVUd29RTGhsVGozNzhuRzc4MV9ZX3oxU2l4Slp2ZW1rRF83Wjc0c210VlIybkpSTFFUMU5SOGt3Q1ktaDlhbmt3UlpYeW5jaHA0a05rTVR6MFFockVwbGxtdEtRRXAtSWx6R3ZJVkdvWElJQmN2eEFjUjRTWkJ4RFpncw?oc=5",
-      "pubDate": "Tue, 15 Dec 2026 15:08:03 GMT"
-    },
-    {
-      "headline": "100,000 Google-funded tech scholarships via Nigeria's 3MTT program",
-      "background": "Nigeria's 3 Million Technical Talent (3MTT) program, a government initiative to build a large-scale digital skills workforce, has partnered with Google to fund scholarships, with a reported 100,000 seats available but no confirmed application deadline yet.",
-      "keyFindings": [
-        "The scholarships are described as fully funded, covering program costs for recipients",
-        "Applications opened in January but as of publication no closing deadline had been set",
-        "The program targets Nigerian residents as part of a national digital skills development strategy"
-      ],
-      "implications": "Relevant to educators, NGOs, or tech companies operating in West Africa who may want to align programs or hiring pipelines with this talent pool. The lack of a deadline is a notable gap — interested candidates should monitor official channels closely.",
-      "tags": [
-        "Tech education",
-        "Africa",
-        "Workforce development"
-      ],
-      "featured": false,
-      "type": "research",
-      "category": "Industry news",
-      "publishedWindow": "today",
-      "image": null,
-      "source": "TheRadar",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORU5tU2JBN2p5a1BhSk1ZQ1QwU1hsUjZjM2V5Nk82UkozeVlGTjh2ZnVJRDR4eGJLMWs5NGd1ZTU3a2hxck5iN1BzMFBtX1NPZ2NkZVZQTTM5S0l3cE9RVkNJd3p6TjJSRkxTWTRZTmc0ZlpMRk5OYXE0QU13R0lxRHZqTC1VcUJIYmVJVkhPbUFGd3lNT1pXa3M3OXRNWHZZdEJ5c0gtd0k1dVNJR25fR3VPOGNjQQ?oc=5",
-      "pubDate": "Tue, 15 Dec 2026 12:40:58 GMT"
-    },
-    {
-      "headline": "Advice for design award entrants from a competition judge",
-      "background": "Design award competitions attract large volumes of submissions and judges frequently cite the same preventable mistakes as reasons strong work gets overlooked in early rounds.",
-      "keyFindings": [
-        "The snippet does not provide enough detail to extract specific advice attributed to Yongkang Yu",
-        "The piece is framed as practical guidance before a submission deadline rather than a retrospective analysis",
-        "No specific award, criteria weighting, or disqualifying factors are identifiable from the available excerpt"
-      ],
-      "implications": "Insufficient detail is available from the snippet to offer specific guidance. If submitting to design awards is relevant to your work, seek out the full article directly rather than relying on this summary.",
-      "tags": [
-        "Design awards",
-        "Career"
-      ],
-      "featured": false,
-      "type": "research",
-      "category": "Industry news",
-      "publishedWindow": "today",
-      "image": null,
-      "source": "The Jerusalem Post",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1kNmt6RnJvcUtJU2NFZVI0MEo2eEQ1Wjd2Y1hHYi01enhhc1pOazQySlo0SFI2T05sQk9FWkNSVFRWZ0hRY3pFT1RDTndYZ3ROTG1IaTlLaUw2REN0Yjc0QkVHeGxLX0lpZVh6ZXZjeHNEQkNsUU5qMw?oc=5",
-      "pubDate": "Tue, 15 Dec 2026 11:45:39 GMT"
+      "source": "Pasquale Pillitteri",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSnY3VUtFbGRBX1IwVURSd01LTFhNak1GZncxejFLSG5MX3JJTTlrQVNKaXotWDBFbi1HbzFLd3NQRk9OUzl6WjBfbkM4US1KdlBhb203aURyemctZVI3Z1JYc3luckdOVU5oSHdBNG9iMDhwQkRjeWNZY2dmcHBOd2tRQ3Uyb1ZlY2VHdFBlcmZDSEFKUkJ1VW9vVS1RRmF6cTlOZTh0bUs1OGc?oc=5",
+      "pubDate": "Wed, 16 Dec 2026 15:17:43 GMT"
     }
   ]
 }
