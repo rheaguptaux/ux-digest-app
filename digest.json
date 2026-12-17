@@ -1,233 +1,235 @@
 {
-  "generatedAt": "2026-12-16T20:50:49.532Z",
+  "generatedAt": "2026-12-17T17:43:15.578Z",
   "items": [
     {
-      "headline": "Alchemer's Iris Brings AI-Native Analysis to Customer Feedback",
-      "background": "Enterprise feedback tools have historically required manual tagging, routing, and analysis of survey and customer data. Alchemer is positioning Iris as a platform where AI handles synthesis and insight generation natively, rather than as a bolted-on feature.",
+      "headline": "Design Sprints: Decide in 5 Days, Not 5 Meetings",
+      "background": "Product teams frequently lose weeks to inconclusive meetings and slow decision cycles. The Design Sprint framework, originally developed at Google Ventures, offers a structured alternative for rapidly validating ideas.",
       "keyFindings": [
-        "Iris is built as an AI-native platform, meaning AI processing is core to the architecture rather than an add-on layer",
-        "The platform targets customer feedback workflows specifically, suggesting automated theme extraction and signal prioritization",
-        "Alchemer is an established survey/feedback vendor, so this represents a significant product direction shift rather than a startup launch"
+        "A Design Sprint compresses ideation, prototyping, and user testing into a single 5-day cycle",
+        "The process is designed to produce a testable prototype by day 4 and real user feedback by day 5",
+        "Sprint structure forces teams to commit to one solution direction rather than debating indefinitely"
       ],
-      "implications": "Teams evaluating feedback platforms should pressure-test what 'AI-native' actually means in demos — specifically whether synthesis is automated end-to-end or still requires manual configuration. Worth comparing against tools like Dovetail or Qualtrics iQ on actual analyst time saved.",
+      "implications": "Useful for teams stuck in prolonged discovery or stakeholder alignment loops. Most effective when the problem scope is clearly bounded before the sprint begins — sprints on vague briefs tend to produce vague prototypes.",
       "tags": [
-        "Customer Research",
-        "AI Tools",
-        "Feedback Platforms"
-      ],
-      "featured": false,
-      "type": "research",
-      "category": "Industry news",
-      "publishedWindow": "today",
-      "image": null,
-      "source": "Search Engine Journal",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSnFWMURBcVNJNHk0RERYejJTYjRSYVg5Tk5Pc3NKTS1VVFRjSTFFSl9Ld3VMYkV3bVpjdVdDeDRtN2hfWDBTaFNDcVFQZmpYNVg0dWQzekpWbmhpMnBMaU1ZZWdGbjNHQmxwbU94VlBZUDNMbjFJUEtUc3B1elBjbWxrTlN6MThKV1RwYjlfQkwtd3dwdlR5X2dRUGUxdFp4djNqNkx0bFJNc093dTlkSGR3?oc=5",
-      "pubDate": "Wed, 16 Dec 2026 20:31:40 GMT"
-    },
-    {
-      "headline": "Sports Portals Benchmark Reveals What Breaks Cross-Device UX",
-      "background": "Sports content sites serve high traffic across wildly varied devices and connection speeds, making them useful stress tests for responsive design and Core Web Vitals performance. This benchmark analysis evaluates how leading sports portals actually perform across these dimensions.",
-      "keyFindings": [
-        "Core Web Vitals scores were a primary differentiator between higher and lower-performing sports portals in the benchmark",
-        "Cross-device navigation consistency — not just visual responsiveness — was flagged as a distinct UX problem category",
-        "Responsive design implementation quality varied significantly even among major, well-resourced sports properties"
-      ],
-      "implications": "The findings apply beyond sports sites: any content-heavy portal with mixed device audiences should audit navigation patterns separately from visual layout breakpoints. Core Web Vitals remain a concrete, measurable proxy for perceived UX quality.",
-      "tags": [
-        "Responsive Design",
-        "Core Web Vitals",
-        "Performance"
-      ],
-      "featured": false,
-      "type": "research",
-      "category": "Industry news",
-      "publishedWindow": "today",
-      "image": null,
-      "source": "Big News Network.com",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOdkRROWFCUzVhVnpfN0cxQ3E1M01FM3dLMkxxOUxsd3Q5Z3BCdEIzc2tGdmkxWXFFU1VSaDhVUW1HdkwxZk1lWEJDQXlUZ29mRFlFWjFYUVZyNWtMNi1jVUVIOUo2YUZCMWcyTXNPR2NOTTRzRzVzRndHVjBkdjNkRnNoLXVjY3Uxd0t6MUpjdVdIZzZSbW0yMjUtY3VtY3JyaFFHdzFGaUNkQmNtYWRDckpYNVI4N09yX2d2OFZRRXNja0M3TTNacEo3akFsNUhBUHhPZ013SFBNcU5zLXNIaEpiZUZuQkFWa3ZGZUpEZFFXSXdWNFM0Wk1iMVRBWlNkR3c?oc=5",
-      "pubDate": "Wed, 16 Dec 2026 20:27:00 GMT"
-    },
-    {
-      "headline": "Expert Users Still Need Products to Explain Themselves",
-      "background": "A common design assumption holds that power users or domain experts don't need onboarding, tooltips, or contextual help — they can 'figure it out.' This piece argues that assumption creates bad interfaces even for technically sophisticated users.",
-      "keyFindings": [
-        "Domain expertise does not transfer to product-specific mental models — experts still need to learn how a specific tool works",
-        "Dense interfaces justified by user expertise often just shift the cognitive burden onto users without reducing it",
-        "Contextual explanation and progressive disclosure benefit expert users as much as novices, just for different reasons"
-      ],
-      "implications": "When designing for expert audiences, don't conflate knowledge of a domain with knowledge of your product. Audit whether UI density in 'pro' modes is purposeful compression or just skipped design work.",
-      "tags": [
-        "Onboarding",
-        "Information Architecture",
-        "Mental Models"
-      ],
-      "featured": true,
-      "type": "opinion",
-      "category": "UX",
-      "publishedWindow": "today",
-      "image": "https://cdn-images-1.medium.com/max/1672/1*Eq0sK75UssjzQyAFOuTtCg.png",
-      "source": "UX on Medium",
-      "link": "https://medium.com/@mariiastrunkina/expert-users-still-need-a-product-to-explain-itself-c8bb02240498?source=rss------ux-5",
-      "pubDate": "Wed, 16 Dec 2026 19:58:32 GMT"
-    },
-    {
-      "headline": "A Security Header Audit Found Zero Headers Across 21 Pages",
-      "background": "HTTP response headers are a low-effort, high-impact layer of web security — but they're invisible to end users and easy to overlook in product and engineering reviews. This piece documents a first-party audit of a live site that had none configured.",
-      "keyFindings": [
-        "All 21 audited pages returned zero security-relevant response headers, including no Content-Security-Policy, no X-Frame-Options, and no Strict-Transport-Security",
-        "Response headers represent a site's silent security posture — they are sent on every page load but rarely appear in standard QA checklists",
-        "The audit used header inspection tooling that any developer can run without specialist access"
-      ],
-      "implications": "Security headers are frequently absent from UX and product team awareness because they're invisible in the UI, but they affect user safety directly. Product teams should include a response-header check in launch checklists alongside accessibility and performance audits.",
-      "tags": [
-        "Web Security",
-        "Frontend",
-        "Audit"
-      ],
-      "featured": false,
-      "type": "opinion",
-      "category": "UX",
-      "publishedWindow": "today",
-      "image": "https://cdn-images-1.medium.com/max/699/1*8JpvxMAYd4z0HmUAWaSzcw.png",
-      "source": "UX on Medium",
-      "link": "https://medium.com/@designdensolutions/zero-security-headers-on-all-21-pages-the-response-header-audit-we-ran-on-our-own-site-b2e3bcb0a5c0?source=rss------ux-5",
-      "pubDate": "Wed, 16 Dec 2026 19:16:25 GMT"
-    },
-    {
-      "headline": "LinkedIn's Feed Is a Textbook Case of Conflicting Design Goals",
-      "background": "LinkedIn simultaneously operates as a professional network, job board, content platform, and ad business — four models with fundamentally different engagement incentives. This piece uses the feed as a case study in what happens to UX when product strategy is unresolved.",
-      "keyFindings": [
-        "The feed prioritizes engagement signals borrowed from consumer social apps, which conflicts with LinkedIn's stated professional networking purpose",
-        "Ad inventory pressure pushes content ranking toward emotionally engaging posts over professionally relevant ones",
-        "The result is a feed experience that serves none of LinkedIn's four roles consistently well"
-      ],
-      "implications": "LinkedIn's feed is a useful reference case when stakeholders push for engagement metrics without defining what engagement should mean for a specific product. Mixed incentives at the business level reliably produce incoherent information architecture.",
-      "tags": [
-        "Feed Design",
+        "Design Sprints",
         "Product Strategy",
-        "Information Architecture"
+        "Facilitation"
+      ],
+      "featured": false,
+      "type": "opinion",
+      "category": "Research",
+      "publishedWindow": "today",
+      "image": "https://cdn-images-1.medium.com/max/2600/1*zrWVaSU2hVeADnI4kMxurA.jpeg",
+      "source": "UX Research on Medium",
+      "link": "https://medium.com/@athariqraihan8/design-sprint-menguji-ide-produk-dalam-5-hari-fb7a9aec37f1?source=rss------ux_research-5",
+      "pubDate": "Thu, 17 Dec 2026 16:28:59 GMT"
+    },
+    {
+      "headline": "Where Does My Money Go? M-Banking UX Gaps Examined",
+      "background": "Mobile banking apps in Indonesia, including myBCA and BRImo, serve a growing cashless-first generation of users, but transaction clarity and flow continuity remain persistent pain points.",
+      "keyFindings": [
+        "Research was conducted from the perspective of near-fully cashless university students — a high-frequency, low-margin user segment",
+        "Key breakdowns identified in the experience involve moments where money movement is unclear or unconfirmed to the user",
+        "Comparative analysis between myBCA and BRImo surfaces differences in how each app handles transaction feedback and state communication"
+      ],
+      "implications": "Relevant to anyone designing financial or transactional flows: unclear status feedback and missing confirmation states are trust-eroding, especially for users who rely on the app as their primary financial tool.",
+      "tags": [
+        "Mobile Banking",
+        "UX Research",
+        "Transaction Design"
+      ],
+      "featured": false,
+      "type": "opinion",
+      "category": "UX",
+      "publishedWindow": "today",
+      "image": "https://cdn-images-1.medium.com/max/2200/1*ZD-f1NDcNRLxWm96FnFDcA.png",
+      "source": "UX on Medium",
+      "link": "https://medium.com/@widiasantikaw003/uangku-ke-mana-mencari-momen-saat-pengalaman-m-banking-terputus-76a02482a4f4?source=rss------ux-5",
+      "pubDate": "Thu, 17 Dec 2026 16:26:11 GMT"
+    },
+    {
+      "headline": "Gym Websites Lose Visitors in the First 5 Seconds",
+      "background": "Most local and boutique gym websites are built around what the owner wants to say rather than what a first-time visitor needs to know, resulting in high bounce rates from high-intent users.",
+      "keyFindings": [
+        "First-time visitors need location, pricing, and class type visible without scrolling — most gym homepages bury all three",
+        "Hero sections dominated by motivational imagery with no concrete information are identified as a primary conversion killer",
+        "Clear calls-to-action tied to a specific next step (trial class, pricing page) outperform generic 'Join Now' buttons"
+      ],
+      "implications": "Applies broadly to any local service business homepage. If your above-the-fold content doesn't answer 'Is this for me and can I afford it?', visitors leave before the value proposition loads.",
+      "tags": [
+        "Landing Page Design",
+        "Conversion",
+        "Small Business"
+      ],
+      "featured": false,
+      "type": "opinion",
+      "category": "UX",
+      "publishedWindow": "today",
+      "image": null,
+      "source": "UX on Medium",
+      "link": "https://medium.com/@buildfitnessbrands/the-first-five-seconds-on-your-gym-website-ccd7307f268d?source=rss------ux-5",
+      "pubDate": "Thu, 17 Dec 2026 16:01:03 GMT"
+    },
+    {
+      "headline": "'Show Everything' Is Why Enterprise Dashboards Fail",
+      "background": "Enterprise dashboard projects often accumulate requirements from multiple stakeholders until the interface attempts to surface every available metric simultaneously, a pattern that reliably undermines usability.",
+      "keyFindings": [
+        "Dashboards designed to answer every question typically lack the visual hierarchy needed to answer any single question quickly",
+        "Stakeholder-driven feature accumulation is identified as the primary structural cause of overcrowded dashboard UIs",
+        "The piece advocates for audience-specific dashboard views rather than a single universal interface"
+      ],
+      "implications": "If you're in a dashboard design process, push back early on 'can we also add...' requests by tying each metric to a specific decision a specific user needs to make. Designing for everyone usually means designing for no one.",
+      "tags": [
+        "Dashboard Design",
+        "Data Visualization",
+        "Enterprise UX"
       ],
       "featured": true,
       "type": "opinion",
       "category": "Product design",
       "publishedWindow": "today",
-      "image": "https://cdn-images-1.medium.com/max/2000/1*i07w9yIOcttp3nWYkUY1gA.jpeg",
+      "image": "https://cdn-images-1.medium.com/max/2000/1*ouoiHmeOXvuMzgbOv0vFXg.jpeg",
       "source": "Product Design on Medium",
-      "link": "https://medium.com/@emadaldean.hs/linkedins-feed-is-a-ux-case-study-in-mixed-incentives-f04762fb332a?source=rss------product_design-5",
-      "pubDate": "Wed, 16 Dec 2026 19:01:01 GMT"
+      "link": "https://medium.com/@emadaldean.hs/just-show-everything-is-how-enterprise-dashboards-fail-4d6e6d19ad41?source=rss------product_design-5",
+      "pubDate": "Thu, 17 Dec 2026 16:01:03 GMT"
     },
     {
-      "headline": "A Disney Trip Sparked a Startup Idea That Stalled on Execution",
-      "background": "Personal founder stories about idea generation are common, but this piece focuses on the gap between rapid prototyping and actually building a business — specifically around finding time to execute as a non-full-time founder.",
+      "headline": "Hyperquake Designs Microsoft's Immersive Experience Center",
+      "background": "Physical brand experience centers are increasingly used by tech companies to demonstrate platform capabilities to enterprise clients and partners in a hands-on environment.",
       "keyFindings": [
-        "The core product, AmuseMax, was built in two days, suggesting a low-code or rapid prototyping approach",
-        "The bottleneck described is scheduling and prioritization, not technical capability",
-        "The piece frames the tension between speed of ideation and speed of business formation"
+        "Hyperquake was commissioned to design the experience architecture for Microsoft Experience Center One",
+        "The project focuses on immersive, spatial design as the primary communication medium for Microsoft's product ecosystem",
+        "No specific interaction or technology details are disclosed in the available snippet"
       ],
-      "implications": "Minimal relevance to UX or product practice as a professional resource. Of interest primarily to indie builders thinking about the hobbyist-to-startup transition.",
+      "implications": "Limited actionable detail available from the snippet alone. Of interest to practitioners working at the intersection of physical space and digital product experience.",
       "tags": [
-        "Indie Building",
+        "Experience Design",
+        "Spatial Design",
+        "Brand Environments"
+      ],
+      "featured": false,
+      "type": "research",
+      "category": "Industry news",
+      "publishedWindow": "today",
+      "image": null,
+      "source": "Live Design Online",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZFB0VmliVGNjcGliX2tzMUpPMEp5NUVZWEJvZm9iZ21LMWlNQjJVUWRwam5HS0FVam9fT1R5LTVrMkozNTFTXzR1WTFURDlJbTNEUjVRQWJPbGxzODhQZkhSTVJBLVh4ek1IRkNDRUtxbm9ZaVQzdzhBVnA3d2xSLXFxWUJXXzhoU2Y1NmE1LW5leFg4eWNzbTV2X05yTFVfTmIyVmZEaDB4eFhtdTY0T0RlNkliX0pO?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 15:35:33 GMT"
+    },
+    {
+      "headline": "Loughborough Forbidden City Research Wins British Council Funding",
+      "background": "Academic UX and heritage research occasionally surfaces cross-cultural design insights, but funding for international collaborative projects of this kind remains competitive and rare.",
+      "keyFindings": [
+        "Loughborough University research conducted inside Beijing's Forbidden City has led to a British Council-funded follow-on project",
+        "The nature of the research — likely around visitor experience, cultural heritage UX, or conservation — is not detailed in the snippet",
+        "British Council funding signals an international collaboration dimension to the project"
+      ],
+      "implications": "Insufficient detail in the snippet to draw actionable UX conclusions. Worth monitoring if you work in cultural heritage, museum UX, or cross-cultural design research.",
+      "tags": [
+        "Heritage Design",
+        "Research Funding",
+        "Cultural UX"
+      ],
+      "featured": false,
+      "type": "research",
+      "category": "Industry news",
+      "publishedWindow": "today",
+      "image": null,
+      "source": "Loughborough University",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQOHVsM2RGSWdqZmdFMm8yTDBZQ19ickRFVWxWRVc0eGdWOE1zQkFOczhrQ2RpYU5HTXF3eHJQWndzSV9GeFpESUdySHRQLW9xU1MwZW5vZ3lpR3JUajhoSzl6WkhrX1p2cVo2MXJnNF8wd1VxNE85OG1ybE0zNzdRVmExUG5WLVpDUTI4d0xxdVk5T2J6NE9qSHFwUjRlM0tOYURQX2Zkay1xTUVZXy1JMXI5M1NBcHBoY1lhaHpNdHdCRXF1RGhmOFdYaFlqRURQdWMwYWgyZGpna0VwUzU3TXFwbGJ2REx0ZFJLSTVR?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 15:20:17 GMT"
+    },
+    {
+      "headline": "Gmail Kills POP Fetching and Gmailify in 2027",
+      "background": "Gmail's POP mail fetching and Gmailify features have allowed users to consolidate external email accounts inside Gmail for years. Google's decision to deprecate both affects users who rely on Gmail as a unified inbox for multiple addresses.",
+      "keyFindings": [
+        "Google will remove POP mail fetching and Gmailify support from Gmail in January 2027",
+        "Gmailify allowed non-Gmail accounts (e.g., Yahoo, Hotmail) to use Gmail's features without migrating the account",
+        "Users dependent on these features will need to migrate to IMAP forwarding or switch their primary email client before the cutoff"
+      ],
+      "implications": "Relevant to product teams building email-dependent workflows or integrations, and to anyone managing user communications infrastructure. Notify affected users early — January 2027 is closer than it sounds for teams with slow migration cycles.",
+      "tags": [
+        "Email",
+        "Product Deprecation",
+        "Google"
+      ],
+      "featured": false,
+      "type": "research",
+      "category": "Industry news",
+      "publishedWindow": "today",
+      "image": null,
+      "source": "Pasquale Pillitteri",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZVJiVkg3ZHVfdnRKMjExWEVwVU9vMXp6V2hZSmJQRFJUcml1ZFpYdnpSWDFZRzdNb0xPNzh1LVZJa3NsUmF5UVJBd2JrQ1BFR0wxR1F1WkFURnRlR0x0VnhqOV91Z2lGQXZ0S3VlLTdkTm8zWE0yWGJwVDFTZVlLbU1TT0xzTzA?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 15:04:59 GMT"
+    },
+    {
+      "headline": "EU Fines TikTok €1.91B for Addictive Design Practices",
+      "background": "European regulators have been building cases against platforms that use dark patterns and engagement-maximizing design to drive compulsive use, particularly among minors. This is one of the largest fines issued under this regulatory framework.",
+      "keyFindings": [
+        "The EU has issued a €1.91 billion fine against TikTok specifically citing addictive design mechanisms",
+        "This marks a significant regulatory escalation: the fine targets design decisions, not just data practices",
+        "The ruling sets a precedent for holding platforms financially accountable for engagement-pattern design choices"
+      ],
+      "implications": "This is a direct signal to product and design teams that engagement-maximizing dark patterns now carry meaningful legal and financial risk in EU markets. Teams designing recommendation loops, autoplay, or infinite scroll for EU users should audit against DSA compliance criteria now.",
+      "tags": [
+        "Dark Patterns",
+        "Regulation",
+        "Engagement Design"
+      ],
+      "featured": true,
+      "type": "research",
+      "category": "Industry news",
+      "publishedWindow": "today",
+      "image": null,
+      "source": "Pasquale Pillitteri",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMmF2bEhaeVN0YkJKNl9SUzhVdHZPbjBsRFJ4V3NENlFYY0EzaDZNM1hIdHREMEV3X1Bfb3lMQnhYaVJMTklkWFEzdUFidXY4c0t4bzlrS3B2V0N4YmY4NHBoZUt3bFNEYWNUdVJkLXhOb0s3UURPdUJSamRZa3FMLVI4dFJzTmZJZ25iZHFoZHladFNrWW16Qw?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 15:04:57 GMT"
+    },
+    {
+      "headline": "OpenAI Claims Proof of a $1M Unsolved Math Problem",
+      "background": "Beal's Conjecture is a number theory problem with a $1 million prize offered by the American Mathematical Society for a valid proof or counterexample. It has remained unsolved for decades.",
+      "keyFindings": [
+        "OpenAI has claimed to have produced a proof of Beal's Conjecture, a longstanding unsolved problem in number theory",
+        "The claim has not yet been independently verified by the mathematical community as of publication",
+        "If validated, this would represent a significant benchmark for AI-generated formal mathematical reasoning"
+      ],
+      "implications": "Treat this as a developing story — extraordinary claims in AI reasoning require independent verification. For product and AI teams, it's worth watching how the math community's peer review process handles AI-generated proofs, as this will shape trust frameworks for AI reasoning outputs.",
+      "tags": [
+        "AI Reasoning",
+        "OpenAI",
+        "Formal Verification"
+      ],
+      "featured": false,
+      "type": "research",
+      "category": "Industry news",
+      "publishedWindow": "today",
+      "image": null,
+      "source": "Pasquale Pillitteri",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOX09IVllGc3BUNEpjdk5peTA0RWw3RVM1RTdJanFEcVhVSGVFeWFSZ2Utcy1DMU1FOW5VcERwQ0kyR0J0Vk9kUFg2aXgwWUx3Sjc0anpEZWZWTS1LMUw3NXNEaUw1Vm00SnppN180V2VoRVN4bkl5VU04aUZXcXBxMVdXTXItTWdXYzZ5emkwUWZtT0YzZW9JaQ?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 15:02:56 GMT"
+    },
+    {
+      "headline": "Laid Off by AI, Then Investing in AI Startups Anyway",
+      "background": "The current AI hiring wave has simultaneously eliminated roles — particularly in content, support, and junior tech positions — while creating new startup opportunities, leaving some displaced workers in the contradictory position of betting on the same technology that displaced them.",
+      "keyFindings": [
+        "Workers laid off during the AI-driven restructuring wave are, in some cases, redirecting severance or savings into AI startup investment",
+        "The piece frames this as a rational hedge: if AI is inevitable, being an owner rather than a displaced worker changes the outcome",
+        "No specific return data or investment outcomes are cited in the available snippet"
+      ],
+      "implications": "More relevant as a cultural and strategic signal than a tactical one. For product and UX practitioners facing role displacement, the underlying question — whether to compete with AI tooling or build on top of it — is a real career decision worth examining deliberately.",
+      "tags": [
+        "AI Displacement",
+        "Tech Careers",
         "Startups"
       ],
       "featured": false,
-      "type": "opinion",
-      "category": "Product design",
-      "publishedWindow": "today",
-      "image": "https://cdn-images-1.medium.com/max/1672/1*i_iHTOmY7whdiTOc05T2Yw.png",
-      "source": "Product Design on Medium",
-      "link": "https://medium.com/the-messy-road-a-beautiful-journey/the-startup-i-brought-home-from-disney-bed69c06ad98?source=rss------product_design-5",
-      "pubDate": "Wed, 16 Dec 2026 18:49:40 GMT"
-    },
-    {
-      "headline": "Google and Nigeria's FG Open 100,000 Certificate Scholarship Applications",
-      "background": "Google's Career Certificate program has partnered with governments in several countries to subsidize access to tech skills training. This announcement covers a joint initiative with the Federal Government of Nigeria targeting 100,000 recipients.",
-      "keyFindings": [
-        "The scholarship covers Google Career Certificates, which include UX Design, Data Analytics, Project Management, and IT Support tracks",
-        "The program targets Nigerian applicants specifically through a formal FG partnership",
-        "Application is open and process details are available via Business Post Nigeria"
-      ],
-      "implications": "Relevant for practitioners in Nigeria looking to upskill or for organizations considering recommending structured certificate paths to junior team members. The UX Design certificate track is entry-level and best paired with portfolio work.",
-      "tags": [
-        "Education",
-        "Career Development"
-      ],
-      "featured": false,
       "type": "research",
       "category": "Industry news",
       "publishedWindow": "today",
       "image": null,
-      "source": "Business Post Nigeria",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOVZkSjlJQkJVY29UTDBNNzB2aXd0eldGOC1yb3VyX3dSc0VQaEdDQ2ZhTmRtVUJGV3NZRER6SUQtV3c5UU5IbE9COHhxTXU3YmZIOWxBNWFKb285amdEV1lNU2dySnFQaF84UU5MYXBEWnpvOHh0T1BERXh4QUtha01uQ0xFTUk4U0MtVm9tdFZNSUpLU256U3k4NUNlWG1uYkY0?oc=5",
-      "pubDate": "Wed, 16 Dec 2026 15:35:15 GMT"
-    },
-    {
-      "headline": "Google Refunds 33M Zloty to Polish YouTube Premium Subscribers",
-      "background": "Regulatory and consumer protection actions against subscription pricing practices have increased across the EU. This refund follows a ruling or settlement affecting how Google priced or disclosed YouTube Premium to subscribers in Poland.",
-      "keyFindings": [
-        "Google is issuing refunds totaling 33 million Polish zloty to affected YouTube Premium subscribers in Poland",
-        "The case reflects broader EU-level scrutiny of subscription billing transparency",
-        "No product or design changes to YouTube Premium have been reported as part of the resolution"
-      ],
-      "implications": "Limited direct UX implications, but relevant context for product and legal teams designing subscription flows in EU markets where pricing disclosure requirements are stricter than in the US.",
-      "tags": [
-        "Subscription UX",
-        "Regulation",
-        "EU"
-      ],
-      "featured": false,
-      "type": "research",
-      "category": "Industry news",
-      "publishedWindow": "today",
-      "image": null,
-      "source": "Pasquale Pillitteri",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPc0ZKNjd6bUVMUFVxcFktM3UxRXZ3X3ZCLUdubGpvN1ExR245YTFFR2swWHBsbVNMLWFpSm5wZDhCT0doT0hYX1JSR2J1Z2xsOE9pVEFTRVVlTDFacTIyeDk3Q0xSSE1MUmtfazVJYTNNWDFDWEk4MlNpR3RpemVJbTcycWZocWhZRi0ySVJMV0pwTVhUQWs1VEJqSnE4dE0?oc=5",
-      "pubDate": "Wed, 16 Dec 2026 15:18:49 GMT"
-    },
-    {
-      "headline": "llama.cpp 1.2.0 Adds Service Mode and Faster MoE Cache",
-      "background": "llama.cpp is a widely used open-source runtime for running large language models locally and on-device. Version 1.2.0 introduces architectural updates aimed at deployment flexibility and inference speed for mixture-of-experts (MoE) models.",
-      "keyFindings": [
-        "Service mode allows llama.cpp to run as a persistent background service rather than a one-shot CLI tool, enabling easier integration into applications",
-        "MoE cache improvements directly speed up inference for models like Mixtral that use mixture-of-experts architecture",
-        "These changes make llama.cpp more viable as a backend for production-adjacent local AI tooling, not just experimentation"
-      ],
-      "implications": "Relevant for product and engineering teams building on local LLM inference — particularly those prototyping AI features without cloud API dependencies. Service mode specifically reduces integration friction for app-layer developers.",
-      "tags": [
-        "Local LLMs",
-        "AI Infrastructure",
-        "Open Source"
-      ],
-      "featured": false,
-      "type": "research",
-      "category": "Industry news",
-      "publishedWindow": "today",
-      "image": null,
-      "source": "Pasquale Pillitteri",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQ1pTUEFBdTZkSWhlRzZWRzJ6TE4xQkpQUnhELXh1aWdTOWJHVWphMGVZelhhRHpoQWh4Q3pmSkc0ZThobUpjc0VZQndTSF80VWhpUVYwZlZJOW5wajFXM0ppemtTaU9MRjBJYk1mVzJMelA0Tkcwd2pickhLRlhXekJILThwMlN5c3VHbk1TejZqQQ?oc=5",
-      "pubDate": "Wed, 16 Dec 2026 15:18:40 GMT"
-    },
-    {
-      "headline": "AI Catches Random Numbers Fabricated in Nobel Laureate's Study",
-      "background": "Scientific data integrity has become a renewed concern as AI-based anomaly detection tools are being applied to published research. This case involves Nobel Prize winner David Baker, whose lab published a study that AI analysis flagged for containing statistically implausible random-looking data values.",
-      "keyFindings": [
-        "AI-based analysis detected patterns in the study's data consistent with fabricated or randomly generated numbers rather than experimental results",
-        "David Baker issued a public apology following the findings, an unusual step for a Nobel-level researcher",
-        "The case demonstrates that AI anomaly detection is now capable of surfacing integrity issues that peer review missed"
-      ],
-      "implications": "For teams using research — including UX research — as evidence for design decisions, this is a reminder that peer review alone is not a sufficient quality signal. AI-assisted data auditing is becoming a credible and accessible integrity check.",
-      "tags": [
-        "Research Integrity",
-        "AI Tools",
-        "Data"
-      ],
-      "featured": false,
-      "type": "research",
-      "category": "Industry news",
-      "publishedWindow": "today",
-      "image": null,
-      "source": "Pasquale Pillitteri",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSnY3VUtFbGRBX1IwVURSd01LTFhNak1GZncxejFLSG5MX3JJTTlrQVNKaXotWDBFbi1HbzFLd3NQRk9OUzl6WjBfbkM4US1KdlBhb203aURyemctZVI3Z1JYc3luckdOVU5oSHdBNG9iMDhwQkRjeWNZY2dmcHBOd2tRQ3Uyb1ZlY2VHdFBlcmZDSEFKUkJ1VW9vVS1RRmF6cTlOZTh0bUs1OGc?oc=5",
-      "pubDate": "Wed, 16 Dec 2026 15:17:43 GMT"
+      "source": "Dagens.com",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVTVVMk1VLWxCOHpmSUZIRnhCdXlGbnFvVjJKSnpPNkNVcDRkZ2NxVWhfcVFkNVNmMHFDamZGemZEaURyc3BfOXFUVGp4azMwUGdwb3pQQmk3cDEyWXRFcno1S1hrd0lVeXUxUGhJcW96Yk9oTjVLSnpiME40UWk1U01XZ2RCN2tra3l0WTFLZnU5R1U?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 15:01:44 GMT"
     }
   ]
 }
