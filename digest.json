@@ -1,157 +1,134 @@
 {
-  "generatedAt": "2026-12-17T17:43:15.578Z",
+  "generatedAt": "2026-12-18T17:27:52.290Z",
   "items": [
     {
-      "headline": "Design Sprints: Decide in 5 Days, Not 5 Meetings",
-      "background": "Product teams frequently lose weeks to inconclusive meetings and slow decision cycles. The Design Sprint framework, originally developed at Google Ventures, offers a structured alternative for rapidly validating ideas.",
+      "headline": "Good UI Isn't Enough — UX Is the Whole Experience",
+      "background": "There's a persistent conflation in product teams between UI quality and UX quality, leading to products that test well visually but underperform in real use. This piece pushes back on the idea that polished interfaces are sufficient for good user experience.",
       "keyFindings": [
-        "A Design Sprint compresses ideation, prototyping, and user testing into a single 5-day cycle",
-        "The process is designed to produce a testable prototype by day 4 and real user feedback by day 5",
-        "Sprint structure forces teams to commit to one solution direction rather than debating indefinitely"
+        "A visually refined UI can still produce high task failure rates if flows, feedback, and mental models are misaligned",
+        "UX encompasses the full interaction arc — onboarding, error recovery, and emotional response — not just screen aesthetics",
+        "Products that prioritize appearance over usability tend to see lower retention even when initial impressions are positive"
       ],
-      "implications": "Useful for teams stuck in prolonged discovery or stakeholder alignment loops. Most effective when the problem scope is clearly bounded before the sprint begins — sprints on vague briefs tend to produce vague prototypes.",
+      "implications": "Useful reminder for teams where design reviews focus heavily on visual polish. If usability testing and task success metrics aren't part of your definition of 'done,' UI quality alone won't save retention or satisfaction scores.",
       "tags": [
-        "Design Sprints",
-        "Product Strategy",
-        "Facilitation"
+        "Product Design",
+        "Usability",
+        "Design Strategy"
       ],
       "featured": false,
       "type": "opinion",
-      "category": "Research",
-      "publishedWindow": "today",
-      "image": "https://cdn-images-1.medium.com/max/2600/1*zrWVaSU2hVeADnI4kMxurA.jpeg",
-      "source": "UX Research on Medium",
-      "link": "https://medium.com/@athariqraihan8/design-sprint-menguji-ide-produk-dalam-5-hari-fb7a9aec37f1?source=rss------ux_research-5",
-      "pubDate": "Thu, 17 Dec 2026 16:28:59 GMT"
-    },
-    {
-      "headline": "Where Does My Money Go? M-Banking UX Gaps Examined",
-      "background": "Mobile banking apps in Indonesia, including myBCA and BRImo, serve a growing cashless-first generation of users, but transaction clarity and flow continuity remain persistent pain points.",
-      "keyFindings": [
-        "Research was conducted from the perspective of near-fully cashless university students — a high-frequency, low-margin user segment",
-        "Key breakdowns identified in the experience involve moments where money movement is unclear or unconfirmed to the user",
-        "Comparative analysis between myBCA and BRImo surfaces differences in how each app handles transaction feedback and state communication"
-      ],
-      "implications": "Relevant to anyone designing financial or transactional flows: unclear status feedback and missing confirmation states are trust-eroding, especially for users who rely on the app as their primary financial tool.",
-      "tags": [
-        "Mobile Banking",
-        "UX Research",
-        "Transaction Design"
-      ],
-      "featured": false,
-      "type": "opinion",
-      "category": "UX",
-      "publishedWindow": "today",
-      "image": "https://cdn-images-1.medium.com/max/2200/1*ZD-f1NDcNRLxWm96FnFDcA.png",
-      "source": "UX on Medium",
-      "link": "https://medium.com/@widiasantikaw003/uangku-ke-mana-mencari-momen-saat-pengalaman-m-banking-terputus-76a02482a4f4?source=rss------ux-5",
-      "pubDate": "Thu, 17 Dec 2026 16:26:11 GMT"
-    },
-    {
-      "headline": "Gym Websites Lose Visitors in the First 5 Seconds",
-      "background": "Most local and boutique gym websites are built around what the owner wants to say rather than what a first-time visitor needs to know, resulting in high bounce rates from high-intent users.",
-      "keyFindings": [
-        "First-time visitors need location, pricing, and class type visible without scrolling — most gym homepages bury all three",
-        "Hero sections dominated by motivational imagery with no concrete information are identified as a primary conversion killer",
-        "Clear calls-to-action tied to a specific next step (trial class, pricing page) outperform generic 'Join Now' buttons"
-      ],
-      "implications": "Applies broadly to any local service business homepage. If your above-the-fold content doesn't answer 'Is this for me and can I afford it?', visitors leave before the value proposition loads.",
-      "tags": [
-        "Landing Page Design",
-        "Conversion",
-        "Small Business"
-      ],
-      "featured": false,
-      "type": "opinion",
-      "category": "UX",
+      "category": "Product design",
       "publishedWindow": "today",
       "image": null,
-      "source": "UX on Medium",
-      "link": "https://medium.com/@buildfitnessbrands/the-first-five-seconds-on-your-gym-website-ccd7307f268d?source=rss------ux-5",
-      "pubDate": "Thu, 17 Dec 2026 16:01:03 GMT"
+      "source": "Product Design on Medium",
+      "link": "https://medium.com/@disha.lahiri25/good-ui-design-is-not-enough-the-real-value-of-user-experience-507550162b9f?source=rss------product_design-5",
+      "pubDate": "Fri, 18 Dec 2026 17:07:53 GMT"
     },
     {
-      "headline": "'Show Everything' Is Why Enterprise Dashboards Fail",
-      "background": "Enterprise dashboard projects often accumulate requirements from multiple stakeholders until the interface attempts to surface every available metric simultaneously, a pattern that reliably undermines usability.",
+      "headline": "TikTok Fined €1.91B — EU Targets Algorithm Design Itself",
+      "background": "Most EU regulatory action to date has focused on content moderation failures, but this record DSA fine signals a shift toward holding platforms liable for how their recommendation systems are architected — not just what content they surface.",
       "keyFindings": [
-        "Dashboards designed to answer every question typically lack the visual hierarchy needed to answer any single question quickly",
-        "Stakeholder-driven feature accumulation is identified as the primary structural cause of overcrowded dashboard UIs",
-        "The piece advocates for audience-specific dashboard views rather than a single universal interface"
+        "The €1.91 billion fine is the largest issued under the Digital Services Act to date",
+        "The penalty targets TikTok's algorithmic product architecture, not specific content decisions — a meaningful doctrinal shift",
+        "The DSA framework now appears to treat recommendation system design as a direct site of legal liability for platforms"
       ],
-      "implications": "If you're in a dashboard design process, push back early on 'can we also add...' requests by tying each metric to a specific decision a specific user needs to make. Designing for everyone usually means designing for no one.",
+      "implications": "Product and engineering teams at platforms with algorithmic feeds should treat this as a signal that system design choices — not just content policies — are now regulatory exposure. Audit how your recommendation logic is documented and governed.",
       "tags": [
-        "Dashboard Design",
-        "Data Visualization",
-        "Enterprise UX"
+        "Regulation",
+        "Algorithmic Design",
+        "Platform Accountability"
       ],
       "featured": true,
       "type": "opinion",
       "category": "Product design",
       "publishedWindow": "today",
-      "image": "https://cdn-images-1.medium.com/max/2000/1*ouoiHmeOXvuMzgbOv0vFXg.jpeg",
+      "image": "https://cdn-images-1.medium.com/max/2600/1*q0rg2JdI1Uk0RM23Oguf_g.jpeg",
       "source": "Product Design on Medium",
-      "link": "https://medium.com/@emadaldean.hs/just-show-everything-is-how-enterprise-dashboards-fail-4d6e6d19ad41?source=rss------product_design-5",
-      "pubDate": "Thu, 17 Dec 2026 16:01:03 GMT"
+      "link": "https://medium.com/morning-brief-world-english/tiktok-fined-1-91-billion-as-europe-targets-algorithmic-product-architecture-2b643164d001?source=rss------product_design-5",
+      "pubDate": "Fri, 18 Dec 2026 17:01:02 GMT"
     },
     {
-      "headline": "Hyperquake Designs Microsoft's Immersive Experience Center",
-      "background": "Physical brand experience centers are increasingly used by tech companies to demonstrate platform capabilities to enterprise clients and partners in a hands-on environment.",
+      "headline": "BAFTA Grants $15K to Bird Hospital Dating Sim",
+      "background": "BAFTA and e.l.f. Cosmetics run a grant program supporting underrepresented game developers. This round's winner is a niche indie game concept combining dating sim mechanics with a bird hospital setting.",
       "keyFindings": [
-        "Hyperquake was commissioned to design the experience architecture for Microsoft Experience Center One",
-        "The project focuses on immersive, spatial design as the primary communication medium for Microsoft's product ecosystem",
-        "No specific interaction or technology details are disclosed in the available snippet"
+        "Developer Roshelle Patterson won the $15K BAFTA x e.l.f. grant for Lovebirds Medical",
+        "The game is described as a bird hospital dating simulation — an unconventional genre mashup",
+        "The grant is specifically aimed at supporting underrepresented creators in games"
       ],
-      "implications": "Limited actionable detail available from the snippet alone. Of interest to practitioners working at the intersection of physical space and digital product experience.",
+      "implications": "Minimal direct relevance for UX/product practitioners, but worth noting as an example of institutional funding reaching niche, genre-blending indie work. Relevant if you work in games UX or follow diversity funding in the industry.",
       "tags": [
-        "Experience Design",
-        "Spatial Design",
-        "Brand Environments"
+        "Indie Games",
+        "Funding",
+        "Diversity in Tech"
       ],
       "featured": false,
       "type": "research",
       "category": "Industry news",
       "publishedWindow": "today",
       "image": null,
-      "source": "Live Design Online",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZFB0VmliVGNjcGliX2tzMUpPMEp5NUVZWEJvZm9iZ21LMWlNQjJVUWRwam5HS0FVam9fT1R5LTVrMkozNTFTXzR1WTFURDlJbTNEUjVRQWJPbGxzODhQZkhSTVJBLVh4ek1IRkNDRUtxbm9ZaVQzdzhBVnA3d2xSLXFxWUJXXzhoU2Y1NmE1LW5leFg4eWNzbTV2X05yTFVfTmIyVmZEaDB4eFhtdTY0T0RlNkliX0pO?oc=5",
-      "pubDate": "Thu, 17 Dec 2026 15:35:33 GMT"
+      "source": "GamesBeat",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaldQWXhDdkJRams4OXBUV21kT19uSUdCSy11aTlJSmhmcGt0azd4SHRCTURaaEpWQWZKTHFRTFRjVEh5bW9Lc2U0MDJ5d1cwYU1TNGk5RlR6UnpfMGw2R3g3WmhSanV1eWc0bklfdVlrMGg1RVJONmtzLUJSbE1sd1JwaVpvOXVTYmdkNHNTaUZaYUpQc2pMaWxSdXg3OXFHWEE0cG9heGdfR1RKUHAwQnAwSm1nbklRdmExTXNHUVRBeUVzdVE?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 17:00:41 GMT"
     },
     {
-      "headline": "Loughborough Forbidden City Research Wins British Council Funding",
-      "background": "Academic UX and heritage research occasionally surfaces cross-cultural design insights, but funding for international collaborative projects of this kind remains competitive and rare.",
+      "headline": "Live and Launched Are Not the Same Date",
+      "background": "End-of-year launch pressure is a recurring dynamic in client-agency and in-house product relationships, where stakeholders push for 'live before New Year' without accounting for the conditions needed for a real public launch.",
       "keyFindings": [
-        "Loughborough University research conducted inside Beijing's Forbidden City has led to a British Council-funded follow-on project",
-        "The nature of the research — likely around visitor experience, cultural heritage UX, or conservation — is not detailed in the snippet",
-        "British Council funding signals an international collaboration dimension to the project"
+        "A site can be technically live — indexed, accessible — without being meaningfully launched to its intended audience",
+        "Launching on December 31 means launch emails, press, and social go unread due to holiday inbox abandonment",
+        "Separating the go-live date from the launch campaign date protects the ROI of both the product and the marketing push"
       ],
-      "implications": "Insufficient detail in the snippet to draw actionable UX conclusions. Worth monitoring if you work in cultural heritage, museum UX, or cross-cultural design research.",
+      "implications": "Practical and immediately applicable for anyone managing a year-end release. Push clients or stakeholders to agree on two dates: a technical go-live and a public launch activation date — and document why they differ.",
       "tags": [
-        "Heritage Design",
-        "Research Funding",
-        "Cultural UX"
+        "Launch Strategy",
+        "Client Management",
+        "Product Release"
       ],
       "featured": false,
-      "type": "research",
-      "category": "Industry news",
+      "type": "opinion",
+      "category": "Product design",
       "publishedWindow": "today",
-      "image": null,
-      "source": "Loughborough University",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQOHVsM2RGSWdqZmdFMm8yTDBZQ19ickRFVWxWRVc0eGdWOE1zQkFOczhrQ2RpYU5HTXF3eHJQWndzSV9GeFpESUdySHRQLW9xU1MwZW5vZ3lpR3JUajhoSzl6WkhrX1p2cVo2MXJnNF8wd1VxNE85OG1ybE0zNzdRVmExUG5WLVpDUTI4d0xxdVk5T2J6NE9qSHFwUjRlM0tOYURQX2Zkay1xTUVZXy1JMXI5M1NBcHBoY1lhaHpNdHdCRXF1RGhmOFdYaFlqRURQdWMwYWgyZGpna0VwUzU3TXFwbGJ2REx0ZFJLSTVR?oc=5",
-      "pubDate": "Thu, 17 Dec 2026 15:20:17 GMT"
+      "image": "https://cdn-images-1.medium.com/max/1400/1*pgNWi1aJWggd8MHetgyywQ.png",
+      "source": "Product Design on Medium",
+      "link": "https://medium.com/@swatantraUX/nobody-reads-a-launch-email-on-31-december-cce1b06a1ca5?source=rss------product_design-5",
+      "pubDate": "Fri, 18 Dec 2026 16:54:32 GMT"
     },
     {
-      "headline": "Gmail Kills POP Fetching and Gmailify in 2027",
-      "background": "Gmail's POP mail fetching and Gmailify features have allowed users to consolidate external email accounts inside Gmail for years. Google's decision to deprecate both affects users who rely on Gmail as a unified inbox for multiple addresses.",
+      "headline": "5 AWS re:Invent AI Launches That Affect Product Design",
+      "background": "AWS re:Invent surfaced several AI infrastructure announcements that have downstream implications for how teams design AI-powered features. The framing around 'trust' as a design theme reflects growing concern about AI reliability and user confidence.",
       "keyFindings": [
-        "Google will remove POP mail fetching and Gmailify support from Gmail in January 2027",
-        "Gmailify allowed non-Gmail accounts (e.g., Yahoo, Hotmail) to use Gmail's features without migrating the account",
-        "Users dependent on these features will need to migrate to IMAP forwarding or switch their primary email client before the cutoff"
+        "AWS announcements centered on making AI outputs more auditable and controllable — directly relevant to AI feature UX",
+        "New tooling was released targeting agent reliability, which affects how designers should handle failure states in AI workflows",
+        "The 'trust' framing from AWS positions transparency and explainability as infrastructure concerns, not just UI concerns"
       ],
-      "implications": "Relevant to product teams building email-dependent workflows or integrations, and to anyone managing user communications infrastructure. Notify affected users early — January 2027 is closer than it sounds for teams with slow migration cycles.",
+      "implications": "If you're designing AI features on AWS infrastructure, these launches affect what's technically feasible for showing users confidence levels, audit trails, and fallback states. Worth reviewing before your next AI feature spec.",
       "tags": [
-        "Email",
-        "Product Deprecation",
-        "Google"
+        "AI Tools",
+        "Cloud Infrastructure",
+        "AI Feature Design"
+      ],
+      "featured": false,
+      "type": "opinion",
+      "category": "Product design",
+      "publishedWindow": "today",
+      "image": "https://cdn-images-1.medium.com/max/2600/1*aHYjiLPzBHDh2Zg_kt2mIg.png",
+      "source": "Product Design on Medium",
+      "link": "https://medium.com/@melissaleide/5-aws-re-invent-launches-that-change-how-you-design-for-ai-a398336fd6fa?source=rss------product_design-5",
+      "pubDate": "Fri, 18 Dec 2026 16:47:59 GMT"
+    },
+    {
+      "headline": "Puter Launches 50+ Open Source Apps to Challenge Office and Photoshop",
+      "background": "Puter is an open source web-based OS project that has expanded to bundle over 50 applications, positioning itself as a free alternative to dominant productivity and creative software suites.",
+      "keyFindings": [
+        "The Puter 'Everything' release includes 50+ open source applications spanning productivity and creative tooling",
+        "Apps are web-based and bundled within Puter's browser OS environment, requiring no local installation",
+        "The project explicitly targets Microsoft Office and Adobe Photoshop as competitive reference points"
+      ],
+      "implications": "Worth monitoring for UX practitioners who work on productivity or creative tools — if Puter gains traction, it creates new benchmarks for what users expect from free-tier software. Also relevant for teams considering open source tooling in their own stacks.",
+      "tags": [
+        "Open Source",
+        "Productivity Tools",
+        "Software Alternatives"
       ],
       "featured": false,
       "type": "research",
@@ -159,45 +136,91 @@
       "publishedWindow": "today",
       "image": null,
       "source": "Pasquale Pillitteri",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZVJiVkg3ZHVfdnRKMjExWEVwVU9vMXp6V2hZSmJQRFJUcml1ZFpYdnpSWDFZRzdNb0xPNzh1LVZJa3NsUmF5UVJBd2JrQ1BFR0wxR1F1WkFURnRlR0x0VnhqOV91Z2lGQXZ0S3VlLTdkTm8zWE0yWGJwVDFTZVlLbU1TT0xzTzA?oc=5",
-      "pubDate": "Thu, 17 Dec 2026 15:04:59 GMT"
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcFFNY1ZBTlE2eE9YY09OT1ZFLVhGR0lPcXZRSkZCRWZFZXlYTjh2dTctbWZaejVTT1ZaZHVlay1IakZnVXhJaGR5V2VrRnMxc3RiWDVfUlFjTl8ybmZfXzE2ME10U2V3UG8xSGhneTZ0THlINzAxSlJvWGtOci1rbklDSXhJRFRPV3lCbHJQRlJXT29aUTBVdy1B?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 16:26:25 GMT"
     },
     {
-      "headline": "EU Fines TikTok €1.91B for Addictive Design Practices",
-      "background": "European regulators have been building cases against platforms that use dark patterns and engagement-maximizing design to drive compulsive use, particularly among minors. This is one of the largest fines issued under this regulatory framework.",
+      "headline": "What Museum Wayfinding Teaches Us About App IA",
+      "background": "Information architecture in digital products is often designed in isolation from the broader field of environmental wayfinding, despite significant conceptual overlap in how people orient, navigate, and build spatial or conceptual maps.",
       "keyFindings": [
-        "The EU has issued a €1.91 billion fine against TikTok specifically citing addictive design mechanisms",
-        "This marks a significant regulatory escalation: the fine targets design decisions, not just data practices",
-        "The ruling sets a precedent for holding platforms financially accountable for engagement-pattern design choices"
+        "Museums use layered wayfinding systems — overviews, local landmarks, and exit cues — that map directly onto IA patterns like global nav, in-page anchors, and breadcrumbs",
+        "Physical wayfinding research shows users rely heavily on landmarks over sequential instructions, suggesting IA should prioritize distinctive, memorable nodes",
+        "Both domains struggle with the same failure mode: designers who know the space too well to anticipate disorientation in new users"
       ],
-      "implications": "This is a direct signal to product and design teams that engagement-maximizing dark patterns now carry meaningful legal and financial risk in EU markets. Teams designing recommendation loops, autoplay, or infinite scroll for EU users should audit against DSA compliance criteria now.",
+      "implications": "Useful framing for IA reviews and design critiques. If your navigation relies on users following a sequence rather than orienting from landmarks, it may underperform for new or infrequent users. Consider auditing your app's 'landmark' equivalents.",
       "tags": [
-        "Dark Patterns",
-        "Regulation",
-        "Engagement Design"
+        "Information Architecture",
+        "Navigation Design",
+        "Wayfinding"
+      ],
+      "featured": false,
+      "type": "research",
+      "category": "Industry news",
+      "publishedWindow": "today",
+      "image": null,
+      "source": "See Great Art",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORnpuZmJGM094NjEwT1p2MmtCVG5wMVpWX0l1SUh1VlNJdkkxdmNqaHFoRUVLMTg0Z0dTWmNsdnNFY2Nnc3VOR3BERUFaY0Y3VkFoaE42YXhOYW5sdGxYNGQ5czI5N3dwZTJtLUhGNWwwSHdqVGRfN29ocmtNLVBUWF8tVjZLRG00NEJkcnQ2bw?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 16:09:34 GMT"
+    },
+    {
+      "headline": "My-Take Named Fastest Riser in Greenbook GRIT Top 50",
+      "background": "Greenbook's annual GRIT report ranks research technology suppliers by innovation. My-Take, a consumer insights platform, is identified as the biggest year-over-year riser in the 2026 list.",
+      "keyFindings": [
+        "My-Take is ranked as the largest single-year climber on Greenbook's 2026 GRIT Top 50 Most Innovative Suppliers list",
+        "The GRIT list is compiled from industry practitioner surveys, making it a peer-assessed rather than editorially curated ranking",
+        "My-Take focuses on consumer insights and research panel tooling"
+      ],
+      "implications": "Low direct actionability unless you're actively evaluating user research vendors. If you are, My-Take warrants a look given its peer-rated momentum — but verify what specific capabilities drove the ranking before trialing.",
+      "tags": [
+        "User Research Tools",
+        "Market Research",
+        "Research Technology"
+      ],
+      "featured": false,
+      "type": "research",
+      "category": "Industry news",
+      "publishedWindow": "today",
+      "image": null,
+      "source": "PR Newswire",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNVVud2V1eHYwd2k3Tm16cHFuVmJjTERyNDlQQ0tiWWhoaFlIWXFoSEFhYncydXhSUHFHbm5iSmExR1F1TmYtQkktVVhpTGw3eUQ3UjNQTFdaWlJvN0cwT1FLNnEyOEdESXJRYk43QVdvVWpQNmFYTWY4YUJuMUppeklPZVRqSEgwT1NkU3A2LWt5ak56OW45a0hxVlM2dURzV1Z6RXN2RWo4dWliSVFkYTlCZmRhUV9OZGtGc1VaQzRPVlNyR1VrQnVBd2R4bndzWDE3Q1JmNHE0T1JfRHNF?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 14:30:00 GMT"
+    },
+    {
+      "headline": "What AI Is Actually Doing to User Research Right Now",
+      "background": "AI's role in user research is widely discussed but unevenly understood — with claims ranging from full automation of synthesis to AI being only marginally useful. This piece attempts a grounded assessment of real current impact versus projected capability.",
+      "keyFindings": [
+        "AI tools are showing genuine utility in research synthesis and transcript analysis, but struggle with interpretive tasks requiring contextual judgment",
+        "Recruitment and screening automation is one of the highest-ROI current applications of AI in research workflows",
+        "The gap between AI-assisted research and AI-replaced research remains significant — human researchers are still needed for study design and insight framing"
+      ],
+      "implications": "Relevant for research ops and UX researchers evaluating where to invest in AI tooling. Focus AI adoption on synthesis speed and recruitment efficiency first; be skeptical of claims that AI can own the interpretive or strategic layer of research.",
+      "tags": [
+        "User Research",
+        "AI Tools",
+        "Research Ops"
       ],
       "featured": true,
       "type": "research",
       "category": "Industry news",
       "publishedWindow": "today",
       "image": null,
-      "source": "Pasquale Pillitteri",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMmF2bEhaeVN0YkJKNl9SUzhVdHZPbjBsRFJ4V3NENlFYY0EzaDZNM1hIdHREMEV3X1Bfb3lMQnhYaVJMTklkWFEzdUFidXY4c0t4bzlrS3B2V0N4YmY4NHBoZUt3bFNEYWNUdVJkLXhOb0s3UURPdUJSamRZa3FMLVI4dFJzTmZJZ25iZHFoZHladFNrWW16Qw?oc=5",
-      "pubDate": "Thu, 17 Dec 2026 15:04:57 GMT"
+      "source": "Superpower Daily",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNk9WQl80YnV0UXpabm9Zd0pQNzJqd0ZMY1djdHZSaEViME03V051QlJNMnB2VGVPRnlZNjFNNklwRlhOUmZya1dxUjlfNFpOeDNMekdtUW1PUUpRdTlMMmNrcFlwdjlKSWR1UGVqZGctcHhMNzAtU1MzMmwya0I4emlDdnF3Zkt5VzVFakFDSXBYNDJ0MENRTXpMOG1oV3ZudVRfb2ZvbWxicmZ1M1NjcXB6Nm1ISEtsUmZ3cUIyVWlzcWZm?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 10:35:52 GMT"
     },
     {
-      "headline": "OpenAI Claims Proof of a $1M Unsolved Math Problem",
-      "background": "Beal's Conjecture is a number theory problem with a $1 million prize offered by the American Mathematical Society for a valid proof or counterexample. It has remained unsolved for decades.",
+      "headline": "Sony Delays PS6 as PS5 Sales Remain Strong",
+      "background": "Console hardware cycles are closely watched in the games industry. Sony's decision to slow PS6 development is driven by continued PS5 demand, extending the current generation's lifespan beyond initial expectations.",
       "keyFindings": [
-        "OpenAI has claimed to have produced a proof of Beal's Conjecture, a longstanding unsolved problem in number theory",
-        "The claim has not yet been independently verified by the mathematical community as of publication",
-        "If validated, this would represent a significant benchmark for AI-generated formal mathematical reasoning"
+        "Sony has formally slowed PS6 development timelines in response to sustained PS5 sales performance",
+        "A longer PS5 lifecycle means developers and UX designers targeting PlayStation must continue optimizing for current-gen hardware constraints",
+        "The delay extends the window before Sony will introduce new platform UX paradigms or hardware-level interaction changes"
       ],
-      "implications": "Treat this as a developing story — extraordinary claims in AI reasoning require independent verification. For product and AI teams, it's worth watching how the math community's peer review process handles AI-generated proofs, as this will shape trust frameworks for AI reasoning outputs.",
+      "implications": "Minimal direct UX implication for most practitioners. If you work in games or console platform design, this extends the planning horizon for PS5-native experiences and delays any need to design for next-gen PlayStation capabilities.",
       "tags": [
-        "AI Reasoning",
-        "OpenAI",
-        "Formal Verification"
+        "Games Industry",
+        "Console Hardware",
+        "Platform Strategy"
       ],
       "featured": false,
       "type": "research",
@@ -205,31 +228,8 @@
       "publishedWindow": "today",
       "image": null,
       "source": "Pasquale Pillitteri",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOX09IVllGc3BUNEpjdk5peTA0RWw3RVM1RTdJanFEcVhVSGVFeWFSZ2Utcy1DMU1FOW5VcERwQ0kyR0J0Vk9kUFg2aXgwWUx3Sjc0anpEZWZWTS1LMUw3NXNEaUw1Vm00SnppN180V2VoRVN4bkl5VU04aUZXcXBxMVdXTXItTWdXYzZ5emkwUWZtT0YzZW9JaQ?oc=5",
-      "pubDate": "Thu, 17 Dec 2026 15:02:56 GMT"
-    },
-    {
-      "headline": "Laid Off by AI, Then Investing in AI Startups Anyway",
-      "background": "The current AI hiring wave has simultaneously eliminated roles — particularly in content, support, and junior tech positions — while creating new startup opportunities, leaving some displaced workers in the contradictory position of betting on the same technology that displaced them.",
-      "keyFindings": [
-        "Workers laid off during the AI-driven restructuring wave are, in some cases, redirecting severance or savings into AI startup investment",
-        "The piece frames this as a rational hedge: if AI is inevitable, being an owner rather than a displaced worker changes the outcome",
-        "No specific return data or investment outcomes are cited in the available snippet"
-      ],
-      "implications": "More relevant as a cultural and strategic signal than a tactical one. For product and UX practitioners facing role displacement, the underlying question — whether to compete with AI tooling or build on top of it — is a real career decision worth examining deliberately.",
-      "tags": [
-        "AI Displacement",
-        "Tech Careers",
-        "Startups"
-      ],
-      "featured": false,
-      "type": "research",
-      "category": "Industry news",
-      "publishedWindow": "today",
-      "image": null,
-      "source": "Dagens.com",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVTVVMk1VLWxCOHpmSUZIRnhCdXlGbnFvVjJKSnpPNkNVcDRkZ2NxVWhfcVFkNVNmMHFDamZGemZEaURyc3BfOXFUVGp4azMwUGdwb3pQQmk3cDEyWXRFcno1S1hrd0lVeXUxUGhJcW96Yk9oTjVLSnpiME40UWk1U01XZ2RCN2tra3l0WTFLZnU5R1U?oc=5",
-      "pubDate": "Thu, 17 Dec 2026 15:01:44 GMT"
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ETmlTdXBucEtOa0ZrTUxyTXdBX19HcUNjUVNPbEk5anBkbmN5ZTFPU01BNUFBVHI2LXJ2Z1ZycW52MF9zTmwtSlRkS09XckRJaHgxSzdfb1pkLUtnRU1adjl4dC12T2RTQTFCQW9iWVFha1BTNXJ0NFFZbw?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 10:17:21 GMT"
     }
   ]
 }
