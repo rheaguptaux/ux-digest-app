@@ -1,134 +1,191 @@
 {
-  "generatedAt": "2026-12-18T17:27:52.290Z",
+  "generatedAt": "2026-12-19T16:37:41.352Z",
   "items": [
     {
-      "headline": "Good UI Isn't Enough — UX Is the Whole Experience",
-      "background": "There's a persistent conflation in product teams between UI quality and UX quality, leading to products that test well visually but underperform in real use. This piece pushes back on the idea that polished interfaces are sufficient for good user experience.",
+      "headline": "AI won't kill graphic design, but it will restructure it",
+      "background": "Generative AI tools have made image and layout creation accessible to non-designers, prompting ongoing debate about whether professional graphic designers face displacement or transformation in their roles.",
       "keyFindings": [
-        "A visually refined UI can still produce high task failure rates if flows, feedback, and mental models are misaligned",
-        "UX encompasses the full interaction arc — onboarding, error recovery, and emotional response — not just screen aesthetics",
-        "Products that prioritize appearance over usability tend to see lower retention even when initial impressions are positive"
+        "Article argues designers who adapt to AI as a production tool will shift focus toward strategy, curation, and creative direction",
+        "Commodity design work (stock illustrations, basic layouts) is most at risk of automation",
+        "Human judgment in brand consistency, cultural context, and client communication remains difficult to automate"
       ],
-      "implications": "Useful reminder for teams where design reviews focus heavily on visual polish. If usability testing and task success metrics aren't part of your definition of 'done,' UI quality alone won't save retention or satisfaction scores.",
+      "implications": "Designers should audit which parts of their current work are production-heavy versus judgment-heavy — the former is at risk, the latter is where to invest skill development. This is most urgent for junior designers whose entry-level tasks are being automated first.",
       "tags": [
-        "Product Design",
-        "Usability",
-        "Design Strategy"
+        "AI tools",
+        "Design careers",
+        "Generative AI"
       ],
       "featured": false,
       "type": "opinion",
       "category": "Product design",
       "publishedWindow": "today",
-      "image": null,
+      "image": "https://cdn-images-1.medium.com/max/1672/1*7fVTYFsQZlsHuMnKo8Uk3Q.png",
       "source": "Product Design on Medium",
-      "link": "https://medium.com/@disha.lahiri25/good-ui-design-is-not-enough-the-real-value-of-user-experience-507550162b9f?source=rss------product_design-5",
-      "pubDate": "Fri, 18 Dec 2026 17:07:53 GMT"
+      "link": "https://medium.com/@stancertstudio/what-is-the-future-of-graphic-designers-2c12220da530?source=rss------product_design-5",
+      "pubDate": "Sat, 19 Dec 2026 16:19:15 GMT"
     },
     {
-      "headline": "TikTok Fined €1.91B — EU Targets Algorithm Design Itself",
-      "background": "Most EU regulatory action to date has focused on content moderation failures, but this record DSA fine signals a shift toward holding platforms liable for how their recommendation systems are architected — not just what content they surface.",
+      "headline": "How to structure a PM product sense answer for Meta",
+      "background": "Meta PM interviews are known for open-ended product design questions that test structured thinking, user empathy, and prioritization — skills that overlap heavily with UX product work. Practice walkthroughs are scarce in public.",
       "keyFindings": [
-        "The €1.91 billion fine is the largest issued under the Digital Services Act to date",
-        "The penalty targets TikTok's algorithmic product architecture, not specific content decisions — a meaningful doctrinal shift",
-        "The DSA framework now appears to treat recommendation system design as a direct site of legal liability for platforms"
+        "The walkthrough uses a framework: user segments, goals, pain points, feature prioritization, and success metrics",
+        "Volunteering as a domain surfaces tension between intrinsic motivation and social platform engagement loops",
+        "The author flags that Meta's social graph is a key differentiator to lean into when proposing features"
       ],
-      "implications": "Product and engineering teams at platforms with algorithmic feeds should treat this as a signal that system design choices — not just content policies — are now regulatory exposure. Audit how your recommendation logic is documented and governed.",
+      "implications": "Useful for UX leads or product designers preparing for Meta-style interviews or working on prosocial feature design. The framework is transferable to any product sense exercise, not just this prompt.",
       "tags": [
-        "Regulation",
-        "Algorithmic Design",
-        "Platform Accountability"
+        "Product strategy",
+        "PM interviews",
+        "Feature design"
+      ],
+      "featured": false,
+      "type": "opinion",
+      "category": "Product design",
+      "publishedWindow": "today",
+      "image": "https://cdn-images-1.medium.com/max/1344/1*0zaiEvAl9FcPDm9sf0IfOA.jpeg",
+      "source": "Product Design on Medium",
+      "link": "https://medium.com/@pawan.baweja/youre-a-pm-at-meta-design-a-product-for-volunteering-70b0a6b46043?source=rss------product_design-5",
+      "pubDate": "Sat, 19 Dec 2026 16:02:39 GMT"
+    },
+    {
+      "headline": "15 specific mistakes that stall mobile design iteration",
+      "background": "Design iteration in mobile apps is frequently mismanaged — teams either over-index on aesthetics or move fast without grounding changes in user behavior data, leading to wasted cycles and stagnant metrics.",
+      "keyFindings": [
+        "Common mistakes include iterating on visual polish before validating core flows, and treating user feedback as feature requests rather than signals",
+        "Teams often skip regression testing on existing flows when shipping design updates, creating new friction",
+        "Iteration without defined success metrics makes it impossible to know if a change improved anything"
+      ],
+      "implications": "Teams should establish a pre-iteration checklist: what problem are we solving, what metric proves it, and what existing flows could break. Most applicable to product teams in growth or post-launch phases.",
+      "tags": [
+        "Mobile design",
+        "Design iteration",
+        "Product teams"
+      ],
+      "featured": false,
+      "type": "opinion",
+      "category": "Product design",
+      "publishedWindow": "today",
+      "image": "https://cdn-images-1.medium.com/max/1672/1*f_yPo6Bq36BqWeh6eYEevQ.png",
+      "source": "Product Design on Medium",
+      "link": "https://medium.com/@graphicdigits/15-mobile-app-design-iteration-mistakes-that-can-hold-your-product-back-73d62031d930?source=rss------product_design-5",
+      "pubDate": "Sat, 19 Dec 2026 16:01:03 GMT"
+    },
+    {
+      "headline": "Your design looks right but will break in the app — here's what to check",
+      "background": "Handoff between design and development is a persistent source of production bugs, particularly around edge cases that static mockups never show. Designers often don't account for dynamic content states.",
+      "keyFindings": [
+        "Key failure points include long text truncation, empty states, loading states, and error states — all typically missing from design files",
+        "A design that covers only the happy path will produce a product that feels broken to real users",
+        "The piece provides a concrete pre-handoff checklist covering these dynamic conditions"
+      ],
+      "implications": "Designers should build empty, loading, and error states into every component before handoff — not as an afterthought. This is especially critical in design systems work where components get reused across unpredictable contexts.",
+      "tags": [
+        "Design handoff",
+        "Edge cases",
+        "Design systems"
       ],
       "featured": true,
       "type": "opinion",
       "category": "Product design",
       "publishedWindow": "today",
-      "image": "https://cdn-images-1.medium.com/max/2600/1*q0rg2JdI1Uk0RM23Oguf_g.jpeg",
+      "image": "https://cdn-images-1.medium.com/max/2160/1*HeviuHeD2r9Cac_6g7Utmw.png",
       "source": "Product Design on Medium",
-      "link": "https://medium.com/morning-brief-world-english/tiktok-fined-1-91-billion-as-europe-targets-algorithmic-product-architecture-2b643164d001?source=rss------product_design-5",
-      "pubDate": "Fri, 18 Dec 2026 17:01:02 GMT"
+      "link": "https://medium.com/@mohamedebrahim7/whats-in-the-design-and-what-happens-in-the-app-645fd8b75fcc?source=rss------product_design-5",
+      "pubDate": "Sat, 19 Dec 2026 16:01:02 GMT"
     },
     {
-      "headline": "BAFTA Grants $15K to Bird Hospital Dating Sim",
-      "background": "BAFTA and e.l.f. Cosmetics run a grant program supporting underrepresented game developers. This round's winner is a niche indie game concept combining dating sim mechanics with a bird hospital setting.",
+      "headline": "RMIT's new font hides text from AI scrapers without hiding it from humans",
+      "background": "AI training on web content without consent has pushed researchers and publishers to explore technical countermeasures. Font-level obfuscation is an emerging and largely unexplored approach.",
       "keyFindings": [
-        "Developer Roshelle Patterson won the $15K BAFTA x e.l.f. grant for Lovebirds Medical",
-        "The game is described as a bird hospital dating simulation — an unconventional genre mashup",
-        "The grant is specifically aimed at supporting underrepresented creators in games"
+        "Sans AI renders text visually normally to human readers but encodes characters in ways that confuse scraping and OCR pipelines",
+        "A separate script is required to decode the actual text, meaning the font itself acts as a lightweight obfuscation layer",
+        "RMIT developed this as a research project — it is not yet a commercial or widely deployable solution"
       ],
-      "implications": "Minimal direct relevance for UX/product practitioners, but worth noting as an example of institutional funding reaching niche, genre-blending indie work. Relevant if you work in games UX or follow diversity funding in the industry.",
+      "implications": "Worth monitoring for anyone responsible for protecting original content from AI ingestion — particularly publishers, design studios, and research institutions. Practical deployment at scale remains unproven.",
       "tags": [
-        "Indie Games",
-        "Funding",
-        "Diversity in Tech"
+        "AI scraping",
+        "Typography",
+        "Content protection"
+      ],
+      "featured": true,
+      "type": "research",
+      "category": "Industry news",
+      "publishedWindow": "today",
+      "image": null,
+      "source": "Pasquale Pillitteri",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOclRLOFdfTlJBNXd4WnFfVDZ3X05ObUdUamNyRDYycDlRTXREYWlXRnJlYjIzemU4UVp2VmlUemNpUEdzRXdBNWNaWllXQ3p5LWJmRUhYY3gyOWtxZ1hla3dOMHZvNHlEd21kUkdpYzhuaWE5UDd4Tlp5ck5YMVhGZ3duZm5KWFhkRlRZ?oc=5",
+      "pubDate": "Sat, 19 Dec 2026 14:53:24 GMT"
+    },
+    {
+      "headline": "Irrelevant market report: skip",
+      "background": "This article covers the differential scanning calorimeters market forecast through 2035, driven by battery research demand.",
+      "keyFindings": [
+        "No relevance to UX, product, or technology practice"
+      ],
+      "implications": "Not applicable to this publication's scope.",
+      "tags": [
+        "Off-topic"
       ],
       "featured": false,
       "type": "research",
       "category": "Industry news",
       "publishedWindow": "today",
       "image": null,
-      "source": "GamesBeat",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaldQWXhDdkJRams4OXBUV21kT19uSUdCSy11aTlJSmhmcGt0azd4SHRCTURaaEpWQWZKTHFRTFRjVEh5bW9Lc2U0MDJ5d1cwYU1TNGk5RlR6UnpfMGw2R3g3WmhSanV1eWc0bklfdVlrMGg1RVJONmtzLUJSbE1sd1JwaVpvOXVTYmdkNHNTaUZaYUpQc2pMaWxSdXg3OXFHWEE0cG9heGdfR1RKUHAwQnAwSm1nbklRdmExTXNHUVRBeUVzdVE?oc=5",
-      "pubDate": "Fri, 18 Dec 2026 17:00:41 GMT"
+      "source": "IndexBox",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQZkl0clk1U2puSFNfbWc3T2Z1TXJHd3pSLTlBbG4ycko3cUNrdHl0RXVFT2V6RnNjYXlod3E3SzRpSUh2YXA5YnN0YXAwTVc1aUtFWmhHdFBIeFloUjhmWno0dXlPbEMxdll3SUxFT1RQYURZaVFLVURJbmhyV1hHZVJ2SVRCa3hXTU15Z0oxbFF3UV9kWFAwc3FpMkw2ZTdIQmljQVBkUnZlXzNKRk1YNjdLRGIwWUZpelE5VDVnVFBnV1h4emxYTmFSdmVQaVdTQmV2U2hieUlTVVAwaU42eUtIb2oxdw?oc=5",
+      "pubDate": "Sat, 19 Dec 2026 12:51:16 GMT"
     },
     {
-      "headline": "Live and Launched Are Not the Same Date",
-      "background": "End-of-year launch pressure is a recurring dynamic in client-agency and in-house product relationships, where stakeholders push for 'live before New Year' without accounting for the conditions needed for a real public launch.",
+      "headline": "Irrelevant market report: skip",
+      "background": "This article covers the protein extraction reagents market forecast through 2035 linked to proteomics research growth.",
       "keyFindings": [
-        "A site can be technically live — indexed, accessible — without being meaningfully launched to its intended audience",
-        "Launching on December 31 means launch emails, press, and social go unread due to holiday inbox abandonment",
-        "Separating the go-live date from the launch campaign date protects the ROI of both the product and the marketing push"
+        "No relevance to UX, product, or technology practice"
       ],
-      "implications": "Practical and immediately applicable for anyone managing a year-end release. Push clients or stakeholders to agree on two dates: a technical go-live and a public launch activation date — and document why they differ.",
+      "implications": "Not applicable to this publication's scope.",
       "tags": [
-        "Launch Strategy",
-        "Client Management",
-        "Product Release"
+        "Off-topic"
       ],
       "featured": false,
-      "type": "opinion",
-      "category": "Product design",
+      "type": "research",
+      "category": "Industry news",
       "publishedWindow": "today",
-      "image": "https://cdn-images-1.medium.com/max/1400/1*pgNWi1aJWggd8MHetgyywQ.png",
-      "source": "Product Design on Medium",
-      "link": "https://medium.com/@swatantraUX/nobody-reads-a-launch-email-on-31-december-cce1b06a1ca5?source=rss------product_design-5",
-      "pubDate": "Fri, 18 Dec 2026 16:54:32 GMT"
+      "image": null,
+      "source": "IndexBox",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOWh6SEZqb2JwNm9Bd0tILXhSVzBiMVJJenJVWTFUUUhVeTdwc1AwLXpKZkZKMW9MVGhXMkFRV3FlSU9BUjljbUwzRzdrSkc0VlZ1WmxvLXNLZEwyQmRmSHVRSFRfLTljU0M3c3VyNk90c0dMc1BMTnlULWRzSWJZcFFPY0J0SEhsT095OGc2Qk0wM1BQM2F5VW5pay0xc29odFo3c0NsSU1hSkliazFfUWVlTVlYM1hUbHRPcXRRcw?oc=5",
+      "pubDate": "Sat, 19 Dec 2026 10:51:13 GMT"
     },
     {
-      "headline": "5 AWS re:Invent AI Launches That Affect Product Design",
-      "background": "AWS re:Invent surfaced several AI infrastructure announcements that have downstream implications for how teams design AI-powered features. The framing around 'trust' as a design theme reflects growing concern about AI reliability and user confidence.",
+      "headline": "Agency award announcement with no actionable content",
+      "background": "Graphiters, a Cincinnati-based agency, received TechBehemoths awards across three categories for 2026.",
       "keyFindings": [
-        "AWS announcements centered on making AI outputs more auditable and controllable — directly relevant to AI feature UX",
-        "New tooling was released targeting agent reliability, which affects how designers should handle failure states in AI workflows",
-        "The 'trust' framing from AWS positions transparency and explainability as infrastructure concerns, not just UI concerns"
+        "No findings relevant to UX, product, or tech practice"
       ],
-      "implications": "If you're designing AI features on AWS infrastructure, these launches affect what's technically feasible for showing users confidence levels, audit trails, and fallback states. Worth reviewing before your next AI feature spec.",
+      "implications": "Not applicable to this publication's scope.",
       "tags": [
-        "AI Tools",
-        "Cloud Infrastructure",
-        "AI Feature Design"
+        "Off-topic"
       ],
       "featured": false,
-      "type": "opinion",
-      "category": "Product design",
+      "type": "research",
+      "category": "Industry news",
       "publishedWindow": "today",
-      "image": "https://cdn-images-1.medium.com/max/2600/1*aHYjiLPzBHDh2Zg_kt2mIg.png",
-      "source": "Product Design on Medium",
-      "link": "https://medium.com/@melissaleide/5-aws-re-invent-launches-that-change-how-you-design-for-ai-a398336fd6fa?source=rss------product_design-5",
-      "pubDate": "Fri, 18 Dec 2026 16:47:59 GMT"
+      "image": null,
+      "source": "Cincinnati Enquirer",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNc29ZOE4xbGdMbjlnUjdHZVh3bzMtWHZTVEFYYmZLZXNtdmYyN2twY0F4d1JQVUoza1ctcm5ZeFRDNDRGVmFTckxUenRhXzBxNEVtRjEyaldFcWhMTC1mbGcxU2ZHZHotLUtCblRTOW9kcE1FVngxN1dmckx6OXdaZTh1LXRXRzA4UEZYVlI2czlNNmVsVHJXalJsQ0pLQ1JYUjE2aGctdnF0SEpYLXFCOVF0eHdWWUpUYWtOZkFRbFQ0X3FwcFBwZVU4OE43WUhsQkZGT296b1EwYnpMeFdLb1ZDWjV0N2M?oc=5",
+      "pubDate": "Sat, 19 Dec 2026 10:18:09 GMT"
     },
     {
-      "headline": "Puter Launches 50+ Open Source Apps to Challenge Office and Photoshop",
-      "background": "Puter is an open source web-based OS project that has expanded to bundle over 50 applications, positioning itself as a free alternative to dominant productivity and creative software suites.",
+      "headline": "OpenRouter offers two uncensored models that aren't abliterated",
+      "background": "Most 'uncensored' open-weight models achieve that status through abliteration — a technique that removes refusal behavior by subtracting refusal-associated directions from model weights. OpenRouter's two uncensored offerings take a different approach.",
       "keyFindings": [
-        "The Puter 'Everything' release includes 50+ open source applications spanning productivity and creative tooling",
-        "Apps are web-based and bundled within Puter's browser OS environment, requiring no local installation",
-        "The project explicitly targets Microsoft Office and Adobe Photoshop as competitive reference points"
+        "Neither model uses abliteration, meaning refusal behavior was removed through fine-tuning or alternative training methods rather than post-hoc weight manipulation",
+        "Abliteration is known to degrade model capability in some reasoning tasks, so non-abliterated uncensored models may perform better on complex prompts",
+        "OpenRouter is positioning these as options for developers who need fewer content restrictions without the quality tradeoff of abliteration"
       ],
-      "implications": "Worth monitoring for UX practitioners who work on productivity or creative tools — if Puter gains traction, it creates new benchmarks for what users expect from free-tier software. Also relevant for teams considering open source tooling in their own stacks.",
+      "implications": "Relevant for developers building applications that require uncensored outputs — creative tools, research interfaces, or red-teaming environments. The distinction from abliterated models matters if output quality on reasoning tasks is a requirement.",
       "tags": [
-        "Open Source",
-        "Productivity Tools",
-        "Software Alternatives"
+        "AI models",
+        "Open-weight models",
+        "Developer tools"
       ],
       "featured": false,
       "type": "research",
@@ -136,91 +193,22 @@
       "publishedWindow": "today",
       "image": null,
       "source": "Pasquale Pillitteri",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcFFNY1ZBTlE2eE9YY09OT1ZFLVhGR0lPcXZRSkZCRWZFZXlYTjh2dTctbWZaejVTT1ZaZHVlay1IakZnVXhJaGR5V2VrRnMxc3RiWDVfUlFjTl8ybmZfXzE2ME10U2V3UG8xSGhneTZ0THlINzAxSlJvWGtOci1rbklDSXhJRFRPV3lCbHJQRlJXT29aUTBVdy1B?oc=5",
-      "pubDate": "Fri, 18 Dec 2026 16:26:25 GMT"
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVm5PYWRkck1uZzFYY1dITFBJUVNMUlRQdmM0X01MMUZoa0xCQ2JfT09XZENCUTQyMnVfMGFzTnhqMHlUaTNuTTJFSVFPYXdDQkV4NmhzZ2VlRERmSHVObDBzZDdPaEQxX295YTJTOWFDNl90WHUyV0tHQnpvSW1sek9ReEJfMkExOThRWjNNSVdZTXN4elVpSjlQOWlYZ1VFdWp4OVluaEU3ejA?oc=5",
+      "pubDate": "Sat, 19 Dec 2026 08:04:30 GMT"
     },
     {
-      "headline": "What Museum Wayfinding Teaches Us About App IA",
-      "background": "Information architecture in digital products is often designed in isolation from the broader field of environmental wayfinding, despite significant conceptual overlap in how people orient, navigate, and build spatial or conceptual maps.",
+      "headline": "Prime Intellect drops Intellect-4 with MIT license on OpenRouter",
+      "background": "Open-weight model releases with permissive licensing are significant for developers and organizations that need to self-host or fine-tune without legal ambiguity. Prime Intellect has been building toward larger collaborative training runs.",
       "keyFindings": [
-        "Museums use layered wayfinding systems — overviews, local landmarks, and exit cues — that map directly onto IA patterns like global nav, in-page anchors, and breadcrumbs",
-        "Physical wayfinding research shows users rely heavily on landmarks over sequential instructions, suggesting IA should prioritize distinctive, memorable nodes",
-        "Both domains struggle with the same failure mode: designers who know the space too well to anticipate disorientation in new users"
+        "Intellect-4 is released under the MIT license, one of the most permissive available — allowing commercial use, modification, and redistribution without restriction",
+        "The model is available free on OpenRouter, lowering the access barrier for developers who want to test it without infrastructure setup",
+        "Prime Intellect's approach involves decentralized training across contributors, making this release a checkpoint in an ongoing research effort rather than a finished product"
       ],
-      "implications": "Useful framing for IA reviews and design critiques. If your navigation relies on users following a sequence rather than orienting from landmarks, it may underperform for new or infrequent users. Consider auditing your app's 'landmark' equivalents.",
+      "implications": "The MIT license makes Intellect-4 a low-risk option for teams exploring open-weight model integration into products or workflows. Worth evaluating against Mistral and similar permissively licensed models on your specific task benchmarks.",
       "tags": [
-        "Information Architecture",
-        "Navigation Design",
-        "Wayfinding"
-      ],
-      "featured": false,
-      "type": "research",
-      "category": "Industry news",
-      "publishedWindow": "today",
-      "image": null,
-      "source": "See Great Art",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORnpuZmJGM094NjEwT1p2MmtCVG5wMVpWX0l1SUh1VlNJdkkxdmNqaHFoRUVLMTg0Z0dTWmNsdnNFY2Nnc3VOR3BERUFaY0Y3VkFoaE42YXhOYW5sdGxYNGQ5czI5N3dwZTJtLUhGNWwwSHdqVGRfN29ocmtNLVBUWF8tVjZLRG00NEJkcnQ2bw?oc=5",
-      "pubDate": "Fri, 18 Dec 2026 16:09:34 GMT"
-    },
-    {
-      "headline": "My-Take Named Fastest Riser in Greenbook GRIT Top 50",
-      "background": "Greenbook's annual GRIT report ranks research technology suppliers by innovation. My-Take, a consumer insights platform, is identified as the biggest year-over-year riser in the 2026 list.",
-      "keyFindings": [
-        "My-Take is ranked as the largest single-year climber on Greenbook's 2026 GRIT Top 50 Most Innovative Suppliers list",
-        "The GRIT list is compiled from industry practitioner surveys, making it a peer-assessed rather than editorially curated ranking",
-        "My-Take focuses on consumer insights and research panel tooling"
-      ],
-      "implications": "Low direct actionability unless you're actively evaluating user research vendors. If you are, My-Take warrants a look given its peer-rated momentum — but verify what specific capabilities drove the ranking before trialing.",
-      "tags": [
-        "User Research Tools",
-        "Market Research",
-        "Research Technology"
-      ],
-      "featured": false,
-      "type": "research",
-      "category": "Industry news",
-      "publishedWindow": "today",
-      "image": null,
-      "source": "PR Newswire",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNVVud2V1eHYwd2k3Tm16cHFuVmJjTERyNDlQQ0tiWWhoaFlIWXFoSEFhYncydXhSUHFHbm5iSmExR1F1TmYtQkktVVhpTGw3eUQ3UjNQTFdaWlJvN0cwT1FLNnEyOEdESXJRYk43QVdvVWpQNmFYTWY4YUJuMUppeklPZVRqSEgwT1NkU3A2LWt5ak56OW45a0hxVlM2dURzV1Z6RXN2RWo4dWliSVFkYTlCZmRhUV9OZGtGc1VaQzRPVlNyR1VrQnVBd2R4bndzWDE3Q1JmNHE0T1JfRHNF?oc=5",
-      "pubDate": "Fri, 18 Dec 2026 14:30:00 GMT"
-    },
-    {
-      "headline": "What AI Is Actually Doing to User Research Right Now",
-      "background": "AI's role in user research is widely discussed but unevenly understood — with claims ranging from full automation of synthesis to AI being only marginally useful. This piece attempts a grounded assessment of real current impact versus projected capability.",
-      "keyFindings": [
-        "AI tools are showing genuine utility in research synthesis and transcript analysis, but struggle with interpretive tasks requiring contextual judgment",
-        "Recruitment and screening automation is one of the highest-ROI current applications of AI in research workflows",
-        "The gap between AI-assisted research and AI-replaced research remains significant — human researchers are still needed for study design and insight framing"
-      ],
-      "implications": "Relevant for research ops and UX researchers evaluating where to invest in AI tooling. Focus AI adoption on synthesis speed and recruitment efficiency first; be skeptical of claims that AI can own the interpretive or strategic layer of research.",
-      "tags": [
-        "User Research",
-        "AI Tools",
-        "Research Ops"
-      ],
-      "featured": true,
-      "type": "research",
-      "category": "Industry news",
-      "publishedWindow": "today",
-      "image": null,
-      "source": "Superpower Daily",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNk9WQl80YnV0UXpabm9Zd0pQNzJqd0ZMY1djdHZSaEViME03V051QlJNMnB2VGVPRnlZNjFNNklwRlhOUmZya1dxUjlfNFpOeDNMekdtUW1PUUpRdTlMMmNrcFlwdjlKSWR1UGVqZGctcHhMNzAtU1MzMmwya0I4emlDdnF3Zkt5VzVFakFDSXBYNDJ0MENRTXpMOG1oV3ZudVRfb2ZvbWxicmZ1M1NjcXB6Nm1ISEtsUmZ3cUIyVWlzcWZm?oc=5",
-      "pubDate": "Fri, 18 Dec 2026 10:35:52 GMT"
-    },
-    {
-      "headline": "Sony Delays PS6 as PS5 Sales Remain Strong",
-      "background": "Console hardware cycles are closely watched in the games industry. Sony's decision to slow PS6 development is driven by continued PS5 demand, extending the current generation's lifespan beyond initial expectations.",
-      "keyFindings": [
-        "Sony has formally slowed PS6 development timelines in response to sustained PS5 sales performance",
-        "A longer PS5 lifecycle means developers and UX designers targeting PlayStation must continue optimizing for current-gen hardware constraints",
-        "The delay extends the window before Sony will introduce new platform UX paradigms or hardware-level interaction changes"
-      ],
-      "implications": "Minimal direct UX implication for most practitioners. If you work in games or console platform design, this extends the planning horizon for PS5-native experiences and delays any need to design for next-gen PlayStation capabilities.",
-      "tags": [
-        "Games Industry",
-        "Console Hardware",
-        "Platform Strategy"
+        "Open-weight models",
+        "AI licensing",
+        "Developer tools"
       ],
       "featured": false,
       "type": "research",
@@ -228,8 +216,8 @@
       "publishedWindow": "today",
       "image": null,
       "source": "Pasquale Pillitteri",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ETmlTdXBucEtOa0ZrTUxyTXdBX19HcUNjUVNPbEk5anBkbmN5ZTFPU01BNUFBVHI2LXJ2Z1ZycW52MF9zTmwtSlRkS09XckRJaHgxSzdfb1pkLUtnRU1adjl4dC12T2RTQTFCQW9iWVFha1BTNXJ0NFFZbw?oc=5",
-      "pubDate": "Fri, 18 Dec 2026 10:17:21 GMT"
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPclFnemFxcDYzcDV5SXpObHZuYl9zQlB6RmstMThoeXBtUlVlZVZQZm1sRDd6YXRrdGZPZFV4cEtQczc0T29Zb1dMWDVxSUxKLWVNV21URHpUYVBjMENKZThPZm9NTUhNQlk5MUxiY1dMRnNfekZpMldKXzNFRjFLTGZlWW45SXprQUltLWdRNVpaRHVwMkkwZjFqU1Bmak5L?oc=5",
+      "pubDate": "Sat, 19 Dec 2026 08:00:18 GMT"
     }
   ]
 }
