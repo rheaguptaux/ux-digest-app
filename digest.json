@@ -1,223 +1,233 @@
 {
-  "generatedAt": "2026-12-19T16:37:41.352Z",
+  "generatedAt": "2026-12-20T16:56:28.658Z",
   "items": [
     {
-      "headline": "AI won't kill graphic design, but it will restructure it",
-      "background": "Generative AI tools have made image and layout creation accessible to non-designers, prompting ongoing debate about whether professional graphic designers face displacement or transformation in their roles.",
+      "headline": "15 Branded Merch Mistakes to Fix Before Production",
+      "background": "Branded merchandise is often treated as an afterthought in brand strategy, with businesses prioritizing digital touchpoints. Poor execution—wrong materials, illegible logos, impractical items—wastes budget and can actively damage brand perception.",
       "keyFindings": [
-        "Article argues designers who adapt to AI as a production tool will shift focus toward strategy, curation, and creative direction",
-        "Commodity design work (stock illustrations, basic layouts) is most at risk of automation",
-        "Human judgment in brand consistency, cultural context, and client communication remains difficult to automate"
+        "Effective merch must function as a useful object first, not just a logo vehicle",
+        "Mistakes commonly occur at the brief stage, before any design work begins",
+        "Production constraints like minimum order quantities and print limitations are frequently ignored until it's too late"
       ],
-      "implications": "Designers should audit which parts of their current work are production-heavy versus judgment-heavy — the former is at risk, the latter is where to invest skill development. This is most urgent for junior designers whose entry-level tasks are being automated first.",
+      "implications": "Relevant for brand and product teams commissioning physical goods. Audit merch briefs against production specs early—changes after proofing are expensive and slow.",
       "tags": [
-        "AI tools",
-        "Design careers",
-        "Generative AI"
+        "Brand Design",
+        "Physical Products",
+        "Production"
       ],
       "featured": false,
       "type": "opinion",
       "category": "Product design",
       "publishedWindow": "today",
-      "image": "https://cdn-images-1.medium.com/max/1672/1*7fVTYFsQZlsHuMnKo8Uk3Q.png",
+      "image": "https://cdn-images-1.medium.com/max/1671/1*oEV-Zr479UTyfMG3EmNikw.png",
       "source": "Product Design on Medium",
-      "link": "https://medium.com/@stancertstudio/what-is-the-future-of-graphic-designers-2c12220da530?source=rss------product_design-5",
-      "pubDate": "Sat, 19 Dec 2026 16:19:15 GMT"
+      "link": "https://medium.com/@graphicdigits/15-branded-merchandise-design-mistakes-businesses-should-avoid-before-production-62849bdaad12?source=rss------product_design-5",
+      "pubDate": "Sun, 20 Dec 2026 16:38:44 GMT"
     },
     {
-      "headline": "How to structure a PM product sense answer for Meta",
-      "background": "Meta PM interviews are known for open-ended product design questions that test structured thinking, user empathy, and prioritization — skills that overlap heavily with UX product work. Practice walkthroughs are scarce in public.",
+      "headline": "16 Packaging Design Mistakes to Avoid Before Launch",
+      "background": "Packaging sits at the intersection of branding, logistics, retail, and regulation—making it one of the most technically constrained design deliverables. Teams frequently underestimate how late-stage production requirements invalidate earlier creative decisions.",
       "keyFindings": [
-        "The walkthrough uses a framework: user segments, goals, pain points, feature prioritization, and success metrics",
-        "Volunteering as a domain surfaces tension between intrinsic motivation and social platform engagement loops",
-        "The author flags that Meta's social graph is a key differentiator to lean into when proposing features"
+        "Packaging must simultaneously serve brand, retailer, and supply chain requirements, which often conflict",
+        "Common failures include insufficient contrast for shelf legibility and ignoring dieline tolerances",
+        "Regulatory copy requirements (ingredients, barcodes, certifications) are routinely omitted from early design rounds, forcing costly rework"
       ],
-      "implications": "Useful for UX leads or product designers preparing for Meta-style interviews or working on prosocial feature design. The framework is transferable to any product sense exercise, not just this prompt.",
+      "implications": "For product and packaging designers: involve structural engineers and print vendors at the concept stage, not the handoff stage. Shelf context and production format should constrain the brief from the start.",
       "tags": [
-        "Product strategy",
-        "PM interviews",
-        "Feature design"
+        "Packaging Design",
+        "Brand Design",
+        "Production"
       ],
       "featured": false,
       "type": "opinion",
       "category": "Product design",
       "publishedWindow": "today",
-      "image": "https://cdn-images-1.medium.com/max/1344/1*0zaiEvAl9FcPDm9sf0IfOA.jpeg",
+      "image": "https://cdn-images-1.medium.com/max/1672/1*DPIndZ2vBOUIQxgyKJeE_Q.png",
       "source": "Product Design on Medium",
-      "link": "https://medium.com/@pawan.baweja/youre-a-pm-at-meta-design-a-product-for-volunteering-70b0a6b46043?source=rss------product_design-5",
-      "pubDate": "Sat, 19 Dec 2026 16:02:39 GMT"
+      "link": "https://medium.com/@graphicdigits/15-packaging-design-mistakes-businesses-should-avoid-before-launching-a-product-a8d7d03f4b34?source=rss------product_design-5",
+      "pubDate": "Sun, 20 Dec 2026 16:37:39 GMT"
     },
     {
-      "headline": "15 specific mistakes that stall mobile design iteration",
-      "background": "Design iteration in mobile apps is frequently mismanaged — teams either over-index on aesthetics or move fast without grounding changes in user behavior data, leading to wasted cycles and stagnant metrics.",
+      "headline": "Why Design Handoffs Now Always Include a File",
+      "background": "The design handoff process has shifted significantly as tools like Figma became standard, but the expectations around what 'done' means still vary widely between design and engineering teams. This piece reflects on how that norm evolved from vague link-sharing to structured file delivery.",
       "keyFindings": [
-        "Common mistakes include iterating on visual polish before validating core flows, and treating user feedback as feature requests rather than signals",
-        "Teams often skip regression testing on existing flows when shipping design updates, creating new friction",
-        "Iteration without defined success metrics makes it impossible to know if a change improved anything"
+        "Early handoff practice was often just sharing a Figma link with no accompanying context or structure",
+        "Engineers regularly had to reverse-engineer intent from unlabeled frames on oversized canvases",
+        "Structured file delivery—with organized layers, named components, and annotated specs—has become the de facto professional standard"
       ],
-      "implications": "Teams should establish a pre-iteration checklist: what problem are we solving, what metric proves it, and what existing flows could break. Most applicable to product teams in growth or post-launch phases.",
+      "implications": "Useful for designers still treating a shared link as a complete handoff. If your engineers are asking repeated clarifying questions post-handoff, the file structure and annotation are likely the problem, not their comprehension.",
       "tags": [
-        "Mobile design",
-        "Design iteration",
-        "Product teams"
+        "Design Handoff",
+        "Collaboration",
+        "Figma"
       ],
       "featured": false,
       "type": "opinion",
       "category": "Product design",
       "publishedWindow": "today",
-      "image": "https://cdn-images-1.medium.com/max/1672/1*f_yPo6Bq36BqWeh6eYEevQ.png",
+      "image": "https://cdn-images-1.medium.com/max/2600/0*QJ7CkjGV4cgKBJEq",
       "source": "Product Design on Medium",
-      "link": "https://medium.com/@graphicdigits/15-mobile-app-design-iteration-mistakes-that-can-hold-your-product-back-73d62031d930?source=rss------product_design-5",
-      "pubDate": "Sat, 19 Dec 2026 16:01:03 GMT"
+      "link": "https://medium.com/@Shirupam/why-every-design-handover-ships-with-a-file-now-00b9d8a4fccf?source=rss------product_design-5",
+      "pubDate": "Sun, 20 Dec 2026 16:31:01 GMT"
     },
     {
-      "headline": "Your design looks right but will break in the app — here's what to check",
-      "background": "Handoff between design and development is a persistent source of production bugs, particularly around edge cases that static mockups never show. Designers often don't account for dynamic content states.",
+      "headline": "One Developer Built an App to Track Appliance Documents",
+      "background": "Lost warranties, missing receipts, and misplaced manuals are a near-universal household problem with no dominant solution. This is a solo developer's account of building a personal utility app to solve it.",
       "keyFindings": [
-        "Key failure points include long text truncation, empty states, loading states, and error states — all typically missing from design files",
-        "A design that covers only the happy path will produce a product that feels broken to real users",
-        "The piece provides a concrete pre-handoff checklist covering these dynamic conditions"
+        "The core problem is document retrieval, not document storage—people keep physical items but can't locate associated paperwork when needed",
+        "The app centralizes appliance records, purchase dates, and warranty documents in one searchable place",
+        "Built to scratch a personal itch, suggesting limited initial user research but high founder-problem fit"
       ],
-      "implications": "Designers should build empty, loading, and error states into every component before handoff — not as an afterthought. This is especially critical in design systems work where components get reused across unpredictable contexts.",
+      "implications": "Of interest to product designers working on personal finance or home management tools. The problem space (document organization for infrequent but high-stakes retrieval) is underserved and worth studying for onboarding and reminder design patterns.",
       "tags": [
-        "Design handoff",
-        "Edge cases",
-        "Design systems"
+        "Personal Productivity",
+        "App Design",
+        "Solo Dev"
+      ],
+      "featured": false,
+      "type": "opinion",
+      "category": "Product design",
+      "publishedWindow": "today",
+      "image": null,
+      "source": "Product Design on Medium",
+      "link": "https://medium.com/@specoz/i-built-an-app-because-nobody-remembers-where-they-kept-the-bill-7ea9a5d90313?source=rss------product_design-5",
+      "pubDate": "Sun, 20 Dec 2026 16:30:37 GMT"
+    },
+    {
+      "headline": "Celebrity Graduation Story — Not Relevant",
+      "background": "This article covers the graduation of a Bollywood celebrity's family member from a business school in India.",
+      "keyFindings": [
+        "No UX, product, or technology content",
+        "Appears to be celebrity lifestyle news",
+        "Included in feed likely due to aggregation error"
+      ],
+      "implications": "No applicable insight for UX, product, or tech practitioners. Can be filtered or deprioritized in future ingestion.",
+      "tags": [
+        "Off-Topic"
+      ],
+      "featured": false,
+      "type": "research",
+      "category": "Industry news",
+      "publishedWindow": "today",
+      "image": null,
+      "source": "Gulf News",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMi1wcVJhYW9LMU14bGNEUGZrTjN3aXR3MWFlVUozWng0aVBOeFBYdm9SMktvbWtvVWg2QzRjQTJUS1ZHOXQ1OXFkSkkzUGVSUkJRUzVMcDJDU1hpU2h5Z0VTdlF5MHNWWjhaNDlNMXB3cDNRZ3M4Q0RHZTJfTW5tYzRWSzk0NzZZWEw5WFhDQk5kZHNHX1dIQndncUZmMHV3Y2VmRDhFcGNsdXpLNFVKSXNTb2dNcTRpOTQ0R3l6Ym5BVXJVSVFCUldib0ZhQlktWVNUMHp2RzR5LU0xUkHSAfABQVVfeXFMUF9KaWUtNkF0dTBSRFFvVElPTWNMeFhIMTRfX2UtUW1hRUNBYndQbXcwSE5EX3lBak5pSUxUYkhNZVBfQ3FRcjl3UWdoa21fMTNoVVNBSThSRWVZM2pXZG9jalZyVllGb19kLXRBTkR5X2J1LXF5cE9vY19lZDR6ZDdSbEpLcmd2RUtQaE54TUY1Q0RRNlFrLWZMUWRPbnUwaUxhS25wM21Xay13bTFlV1Uyc0JrbUtHMUFUUGJVOVRzM2t0VlA1ZjZSZ2JGNEFhb3lSZDhpcjY3bVpfOGdoeHIxZmt0QnEzc3dCTkE4TUZ0?oc=5",
+      "pubDate": "Sun, 20 Dec 2026 10:08:53 GMT"
+    },
+    {
+      "headline": "Five Fields Where Computer Science Is Expanding",
+      "background": "As CS methodologies permeate fields beyond software engineering, practitioners in adjacent domains are increasingly expected to have computational literacy. This piece surveys emerging application areas.",
+      "keyFindings": [
+        "The article identifies fields including healthcare, climate science, and creative industries as active CS expansion zones",
+        "No specific tools, datasets, or case studies are cited in the available snippet",
+        "Coverage appears broad and introductory rather than technical"
+      ],
+      "implications": "Low immediate utility for experienced practitioners, but useful as orientation material for UX researchers or product managers moving into technically adjacent domains.",
+      "tags": [
+        "Computer Science",
+        "Interdisciplinary",
+        "Career"
+      ],
+      "featured": false,
+      "type": "research",
+      "category": "Industry news",
+      "publishedWindow": "today",
+      "image": null,
+      "source": "The Hindu",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORHFKczRoUUdhbVBpM20wODdRRjBxYzZtQV8zaUV2elBNb2hhUlhzN0x1OEdSakJHY1A1UXE5RFAyNG9zYXJiQmkyZEZBTndZSzBxTjlEelVOc2FMaDV2c3BhOVpYQ04zcy1zZ2NmMXNFMkFOUEowbFMtLTd6QzJfR3V1bG91QmtwSWRnbUxaVjVlQV9WeFNxdDlHVzJKVEVDR1daVlVkdnpITHFvRlNmX29TS3AxMko5UU5ObWdSZEZIOUs5WFZfRFZB0gHQAUFVX3lxTE9ibEM5ODA4MU1abVg2bFA4OTB1UEczU19IVnJvd3JTNFZXTmpQR0tDODUtYnlzQkRRM2RxaFo1NFpZbjY3SzRWQVBrR3BQR1FTNUhQY2tmcmJLWkRIWkpQYTVtdGRMNUNoUUlXeEZfdTBlQjZaRHZPbHRudVZpc2dBZXBSSVlsQVpyVWtBSzRaTEF5cmdhS3NCN21IWkhVc00zd2FhbVNRTFlieFV2a05GdWFIdGF0VV93T3lkTS1YX2JpZEhCSHVTc1VoM3BveS0?oc=5",
+      "pubDate": "Sun, 20 Dec 2026 05:30:00 GMT"
+    },
+    {
+      "headline": "2026 Car Interiors Prioritize Novelty Over Usability",
+      "background": "Automotive UX is increasingly a competitive differentiator, with manufacturers racing to introduce futuristic interface concepts at auto shows. Critics argue these concepts prioritize press attention over driver safety and usability.",
+      "keyFindings": [
+        "Some 2026 concept vehicles feature disappearing or retractable steering wheels, raising unresolved safety and regulatory questions",
+        "Self-leveling interior elements are being designed to compensate for autonomous driving posture shifts",
+        "The trend reflects marketing pressure to signal innovation rather than validated user needs"
+      ],
+      "implications": "For UX designers working in automotive or hardware: this is a live case study in novelty-driven design outpacing human factors research. Worth monitoring as these concepts move toward production—regulatory pushback is likely.",
+      "tags": [
+        "Automotive UX",
+        "Hardware Design",
+        "Emerging Tech"
+      ],
+      "featured": false,
+      "type": "research",
+      "category": "Industry news",
+      "publishedWindow": "today",
+      "image": null,
+      "source": "freeyork",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5SNE9EME5vcTdoVU5jWTNISXBFYmJJNTBVTXZLSm9HNURDbGZuR185UTZrRTBMUXBJLTI0dzNqUjFEQ2prVTFxT3JnU2w5d2g2SnFnR2N5cnc?oc=5",
+      "pubDate": "Sun, 20 Dec 2026 05:17:49 GMT"
+    },
+    {
+      "headline": "DeepMind Interpretability Lead Quits, Warns of AI Safety Crisis",
+      "background": "Neel Nanda led mechanistic interpretability research at Google DeepMind—work aimed at understanding what neural networks are actually doing internally. His departure and public warning signal growing tension between AI safety research and commercial AI development pace.",
+      "keyFindings": [
+        "Nanda explicitly invoked Chernobyl as a risk analogy, suggesting he believes AI development is proceeding without adequate safety infrastructure",
+        "His exit from DeepMind implies the safety research environment inside a major AI lab was insufficient by his standards",
+        "Mechanistic interpretability—the field he led—remains one of the few technical approaches to making AI behavior auditable"
+      ],
+      "implications": "For product teams building on top of LLMs: interpretability gaps are real and unresolved, not marketing concerns. If your product depends on consistent or auditable model behavior, this is a signal to maintain human oversight layers and avoid over-relying on model outputs for high-stakes decisions.",
+      "tags": [
+        "AI Safety",
+        "LLMs",
+        "Machine Learning"
       ],
       "featured": true,
-      "type": "opinion",
-      "category": "Product design",
-      "publishedWindow": "today",
-      "image": "https://cdn-images-1.medium.com/max/2160/1*HeviuHeD2r9Cac_6g7Utmw.png",
-      "source": "Product Design on Medium",
-      "link": "https://medium.com/@mohamedebrahim7/whats-in-the-design-and-what-happens-in-the-app-645fd8b75fcc?source=rss------product_design-5",
-      "pubDate": "Sat, 19 Dec 2026 16:01:02 GMT"
+      "type": "research",
+      "category": "Industry news",
+      "publishedWindow": "week",
+      "image": null,
+      "source": "Pasquale Pillitteri",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNGxOX0pSWWxzTTRLWkNZTTBadzdpMW5wYl9uNHFSTGtvX1RVR05fRXVCWDJMVVlGNVVTYWNMSGFfOWw0YlgxbGlnTmxVbVY2NXdWUWhEdTBzek1ZXy15djVOOXRjLUtrUDdENzdWSzBZWl8tVXUxTkpMaVkyeV8xS1BaRmxaaUJyZ1JZR1JJQzJTSXhVQXlhaXNXQQ?oc=5",
+      "pubDate": "Sat, 19 Dec 2026 08:12:19 GMT"
     },
     {
-      "headline": "RMIT's new font hides text from AI scrapers without hiding it from humans",
-      "background": "AI training on web content without consent has pushed researchers and publishers to explore technical countermeasures. Font-level obfuscation is an emerging and largely unexplored approach.",
+      "headline": "Anthropic Restricts Pretraining Research From Opus Models",
+      "background": "There is ongoing tension in AI development between openness to academic and safety research and protecting proprietary model training methods. Anthropic's decision to block LLM pretraining research access from its Opus line is a notable policy shift.",
       "keyFindings": [
-        "Sans AI renders text visually normally to human readers but encodes characters in ways that confuse scraping and OCR pipelines",
-        "A separate script is required to decode the actual text, meaning the font itself acts as a lightweight obfuscation layer",
-        "RMIT developed this as a research project — it is not yet a commercial or widely deployable solution"
+        "Anthropic is restricting external research access to pretraining data or methods for the next Opus release, possibly including Opus 5.6",
+        "This limits independent researchers' ability to audit or study how the model was built",
+        "The move contrasts with Anthropic's public positioning as a safety-focused lab prioritizing transparency"
       ],
-      "implications": "Worth monitoring for anyone responsible for protecting original content from AI ingestion — particularly publishers, design studios, and research institutions. Practical deployment at scale remains unproven.",
+      "implications": "For teams evaluating Anthropic models for enterprise use: reduced research transparency makes independent capability and bias auditing harder. Factor this into vendor risk assessments, particularly for regulated industries.",
       "tags": [
-        "AI scraping",
-        "Typography",
-        "Content protection"
+        "AI Policy",
+        "LLMs",
+        "Anthropic"
+      ],
+      "featured": false,
+      "type": "research",
+      "category": "Industry news",
+      "publishedWindow": "week",
+      "image": null,
+      "source": "Pasquale Pillitteri",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeXFZTEZyZzdUVHJGeGtzWWluQzVPS01xRlRqVE1UV1FucjF2cnhjUlpIZE53REN2Tk1lTFJTWERjZEplMUdicWpYb1VTUGkzbFJRME04RjR4TEVxQnZCX2tHVEZVM3VCYWE3VjdubHBOcjA1QllOa1RRTWR3TFZEWXJwcC1IelY4TGF6YnB1RHI3b0F0QzJxaktONVFkeUhmWFJQRzVBbGpNbmdxSktuZ3R2TFMtZw?oc=5",
+      "pubDate": "Sat, 19 Dec 2026 07:58:14 GMT"
+    },
+    {
+      "headline": "Meta Releases 30B Open-Weight Model With 1M Token Context",
+      "background": "The race to release capable open-weight models continues, with context window size becoming a key competitive metric. A 1 million token context window is significantly larger than most publicly available models.",
+      "keyFindings": [
+        "Muse Glimmer 1.5 is a 30 billion parameter open-weight model, meaning weights are publicly available for self-hosting",
+        "The 1 million token context window enables processing of very long documents, codebases, or conversation histories in a single pass",
+        "Open-weight release lowers the barrier for teams wanting to run models without API dependency or data-sharing concerns"
+      ],
+      "implications": "Directly relevant for product and engineering teams evaluating self-hosted LLM options—especially those with long-document use cases like contract review, research synthesis, or large codebase analysis. Evaluate benchmark performance and licensing terms before committing.",
+      "tags": [
+        "Open-Source AI",
+        "LLMs",
+        "Model Releases"
       ],
       "featured": true,
       "type": "research",
       "category": "Industry news",
-      "publishedWindow": "today",
+      "publishedWindow": "week",
       "image": null,
       "source": "Pasquale Pillitteri",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOclRLOFdfTlJBNXd4WnFfVDZ3X05ObUdUamNyRDYycDlRTXREYWlXRnJlYjIzemU4UVp2VmlUemNpUEdzRXdBNWNaWllXQ3p5LWJmRUhYY3gyOWtxZ1hla3dOMHZvNHlEd21kUkdpYzhuaWE5UDd4Tlp5ck5YMVhGZ3duZm5KWFhkRlRZ?oc=5",
-      "pubDate": "Sat, 19 Dec 2026 14:53:24 GMT"
-    },
-    {
-      "headline": "Irrelevant market report: skip",
-      "background": "This article covers the differential scanning calorimeters market forecast through 2035, driven by battery research demand.",
-      "keyFindings": [
-        "No relevance to UX, product, or technology practice"
-      ],
-      "implications": "Not applicable to this publication's scope.",
-      "tags": [
-        "Off-topic"
-      ],
-      "featured": false,
-      "type": "research",
-      "category": "Industry news",
-      "publishedWindow": "today",
-      "image": null,
-      "source": "IndexBox",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQZkl0clk1U2puSFNfbWc3T2Z1TXJHd3pSLTlBbG4ycko3cUNrdHl0RXVFT2V6RnNjYXlod3E3SzRpSUh2YXA5YnN0YXAwTVc1aUtFWmhHdFBIeFloUjhmWno0dXlPbEMxdll3SUxFT1RQYURZaVFLVURJbmhyV1hHZVJ2SVRCa3hXTU15Z0oxbFF3UV9kWFAwc3FpMkw2ZTdIQmljQVBkUnZlXzNKRk1YNjdLRGIwWUZpelE5VDVnVFBnV1h4emxYTmFSdmVQaVdTQmV2U2hieUlTVVAwaU42eUtIb2oxdw?oc=5",
-      "pubDate": "Sat, 19 Dec 2026 12:51:16 GMT"
-    },
-    {
-      "headline": "Irrelevant market report: skip",
-      "background": "This article covers the protein extraction reagents market forecast through 2035 linked to proteomics research growth.",
-      "keyFindings": [
-        "No relevance to UX, product, or technology practice"
-      ],
-      "implications": "Not applicable to this publication's scope.",
-      "tags": [
-        "Off-topic"
-      ],
-      "featured": false,
-      "type": "research",
-      "category": "Industry news",
-      "publishedWindow": "today",
-      "image": null,
-      "source": "IndexBox",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOWh6SEZqb2JwNm9Bd0tILXhSVzBiMVJJenJVWTFUUUhVeTdwc1AwLXpKZkZKMW9MVGhXMkFRV3FlSU9BUjljbUwzRzdrSkc0VlZ1WmxvLXNLZEwyQmRmSHVRSFRfLTljU0M3c3VyNk90c0dMc1BMTnlULWRzSWJZcFFPY0J0SEhsT095OGc2Qk0wM1BQM2F5VW5pay0xc29odFo3c0NsSU1hSkliazFfUWVlTVlYM1hUbHRPcXRRcw?oc=5",
-      "pubDate": "Sat, 19 Dec 2026 10:51:13 GMT"
-    },
-    {
-      "headline": "Agency award announcement with no actionable content",
-      "background": "Graphiters, a Cincinnati-based agency, received TechBehemoths awards across three categories for 2026.",
-      "keyFindings": [
-        "No findings relevant to UX, product, or tech practice"
-      ],
-      "implications": "Not applicable to this publication's scope.",
-      "tags": [
-        "Off-topic"
-      ],
-      "featured": false,
-      "type": "research",
-      "category": "Industry news",
-      "publishedWindow": "today",
-      "image": null,
-      "source": "Cincinnati Enquirer",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNc29ZOE4xbGdMbjlnUjdHZVh3bzMtWHZTVEFYYmZLZXNtdmYyN2twY0F4d1JQVUoza1ctcm5ZeFRDNDRGVmFTckxUenRhXzBxNEVtRjEyaldFcWhMTC1mbGcxU2ZHZHotLUtCblRTOW9kcE1FVngxN1dmckx6OXdaZTh1LXRXRzA4UEZYVlI2czlNNmVsVHJXalJsQ0pLQ1JYUjE2aGctdnF0SEpYLXFCOVF0eHdWWUpUYWtOZkFRbFQ0X3FwcFBwZVU4OE43WUhsQkZGT296b1EwYnpMeFdLb1ZDWjV0N2M?oc=5",
-      "pubDate": "Sat, 19 Dec 2026 10:18:09 GMT"
-    },
-    {
-      "headline": "OpenRouter offers two uncensored models that aren't abliterated",
-      "background": "Most 'uncensored' open-weight models achieve that status through abliteration — a technique that removes refusal behavior by subtracting refusal-associated directions from model weights. OpenRouter's two uncensored offerings take a different approach.",
-      "keyFindings": [
-        "Neither model uses abliteration, meaning refusal behavior was removed through fine-tuning or alternative training methods rather than post-hoc weight manipulation",
-        "Abliteration is known to degrade model capability in some reasoning tasks, so non-abliterated uncensored models may perform better on complex prompts",
-        "OpenRouter is positioning these as options for developers who need fewer content restrictions without the quality tradeoff of abliteration"
-      ],
-      "implications": "Relevant for developers building applications that require uncensored outputs — creative tools, research interfaces, or red-teaming environments. The distinction from abliterated models matters if output quality on reasoning tasks is a requirement.",
-      "tags": [
-        "AI models",
-        "Open-weight models",
-        "Developer tools"
-      ],
-      "featured": false,
-      "type": "research",
-      "category": "Industry news",
-      "publishedWindow": "today",
-      "image": null,
-      "source": "Pasquale Pillitteri",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVm5PYWRkck1uZzFYY1dITFBJUVNMUlRQdmM0X01MMUZoa0xCQ2JfT09XZENCUTQyMnVfMGFzTnhqMHlUaTNuTTJFSVFPYXdDQkV4NmhzZ2VlRERmSHVObDBzZDdPaEQxX295YTJTOWFDNl90WHUyV0tHQnpvSW1sek9ReEJfMkExOThRWjNNSVdZTXN4elVpSjlQOWlYZ1VFdWp4OVluaEU3ejA?oc=5",
-      "pubDate": "Sat, 19 Dec 2026 08:04:30 GMT"
-    },
-    {
-      "headline": "Prime Intellect drops Intellect-4 with MIT license on OpenRouter",
-      "background": "Open-weight model releases with permissive licensing are significant for developers and organizations that need to self-host or fine-tune without legal ambiguity. Prime Intellect has been building toward larger collaborative training runs.",
-      "keyFindings": [
-        "Intellect-4 is released under the MIT license, one of the most permissive available — allowing commercial use, modification, and redistribution without restriction",
-        "The model is available free on OpenRouter, lowering the access barrier for developers who want to test it without infrastructure setup",
-        "Prime Intellect's approach involves decentralized training across contributors, making this release a checkpoint in an ongoing research effort rather than a finished product"
-      ],
-      "implications": "The MIT license makes Intellect-4 a low-risk option for teams exploring open-weight model integration into products or workflows. Worth evaluating against Mistral and similar permissively licensed models on your specific task benchmarks.",
-      "tags": [
-        "Open-weight models",
-        "AI licensing",
-        "Developer tools"
-      ],
-      "featured": false,
-      "type": "research",
-      "category": "Industry news",
-      "publishedWindow": "today",
-      "image": null,
-      "source": "Pasquale Pillitteri",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPclFnemFxcDYzcDV5SXpObHZuYl9zQlB6RmstMThoeXBtUlVlZVZQZm1sRDd6YXRrdGZPZFV4cEtQczc0T29Zb1dMWDVxSUxKLWVNV21URHpUYVBjMENKZThPZm9NTUhNQlk5MUxiY1dMRnNfekZpMldKXzNFRjFLTGZlWW45SXprQUltLWdRNVpaRHVwMkkwZjFqU1Bmak5L?oc=5",
-      "pubDate": "Sat, 19 Dec 2026 08:00:18 GMT"
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNmNtUzl2YXc5dno2MGJJNGNLcTYtTG00YVYtRERrUWV5QlhjV1NQY0g3dzQ0SGVNSmZISXI0Q1JwUDNHS1BMOFJRMGNWajBEYmc1TkdkWDJ0ckNYenJwMTAyeTZsanJTUGJNQllvSkJBU1lTSGRlN2ZEcllMcUxCM094bkIzVHNBVlh1TThnaUVUTDBVSDNj?oc=5",
+      "pubDate": "Sat, 19 Dec 2026 07:56:21 GMT"
     }
   ]
 }
