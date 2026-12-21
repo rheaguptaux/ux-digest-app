@@ -1,233 +1,215 @@
 {
-  "generatedAt": "2026-12-20T16:56:28.658Z",
+  "generatedAt": "2026-12-21T20:51:50.047Z",
   "items": [
     {
-      "headline": "15 Branded Merch Mistakes to Fix Before Production",
-      "background": "Branded merchandise is often treated as an afterthought in brand strategy, with businesses prioritizing digital touchpoints. Poor execution—wrong materials, illegible logos, impractical items—wastes budget and can actively damage brand perception.",
+      "headline": "Interactive portfolio as a walkable desk — gimmick or signal?",
+      "background": "UX portfolios are notoriously skimmed or skipped entirely by hiring managers. Designers are increasingly experimenting with unconventional formats to stand out beyond the standard case-study scroll.",
       "keyFindings": [
-        "Effective merch must function as a useful object first, not just a logo vehicle",
-        "Mistakes commonly occur at the brief stage, before any design work begins",
-        "Production constraints like minimum order quantities and print limitations are frequently ignored until it's too late"
+        "The author built an interactive illustrated desk environment as the entry point to their portfolio work",
+        "The format is intended to create a sense of personal space and identity before showing any formal case studies",
+        "No data is provided on recruiter response rates or time-on-site compared to a standard portfolio"
       ],
-      "implications": "Relevant for brand and product teams commissioning physical goods. Audit merch briefs against production specs early—changes after proofing are expensive and slow.",
+      "implications": "Worth watching as a creative direction, but there's no evidence yet this converts better with hiring teams. Suits designers applying to studios or agencies that value craft over process; riskier for enterprise or consulting roles where structured case studies are expected.",
       "tags": [
-        "Brand Design",
-        "Physical Products",
-        "Production"
+        "Portfolio",
+        "Career",
+        "Interaction Design"
       ],
       "featured": false,
       "type": "opinion",
       "category": "Product design",
       "publishedWindow": "today",
-      "image": "https://cdn-images-1.medium.com/max/1671/1*oEV-Zr479UTyfMG3EmNikw.png",
+      "image": "https://cdn-images-1.medium.com/max/1792/1*SsvquaQMJX59VYwy13O1Gg.png",
       "source": "Product Design on Medium",
-      "link": "https://medium.com/@graphicdigits/15-branded-merchandise-design-mistakes-businesses-should-avoid-before-production-62849bdaad12?source=rss------product_design-5",
-      "pubDate": "Sun, 20 Dec 2026 16:38:44 GMT"
+      "link": "https://medium.com/@hola.sharanya/nobody-reads-portfolios-so-i-made-mine-a-desk-you-can-walk-up-to-4c958e60948e?source=rss------product_design-5",
+      "pubDate": "Mon, 21 Dec 2026 20:34:13 GMT"
     },
     {
-      "headline": "16 Packaging Design Mistakes to Avoid Before Launch",
-      "background": "Packaging sits at the intersection of branding, logistics, retail, and regulation—making it one of the most technically constrained design deliverables. Teams frequently underestimate how late-stage production requirements invalidate earlier creative decisions.",
+      "headline": "Four-tier help system for complex software onboarding",
+      "background": "Designers of enterprise and professional tools constantly wrestle with how much guidance to surface inline versus offloading to documentation — too little leaves users stuck, too much creates noise.",
       "keyFindings": [
-        "Packaging must simultaneously serve brand, retailer, and supply chain requirements, which often conflict",
-        "Common failures include insufficient contrast for shelf legibility and ignoring dieline tolerances",
-        "Regulatory copy requirements (ingredients, barcodes, certifications) are routinely omitted from early design rounds, forcing costly rework"
+        "The framework proposes four distinct layers: tooltips, hint text, contextual help panels, and full documentation — each triggered by different user states or actions",
+        "Tooltips are reserved for labeled UI elements needing brief clarification; hint text lives persistently in forms or fields",
+        "The model argues that layering help by complexity and user intent reduces cognitive load compared to relying on a single help modality"
       ],
-      "implications": "For product and packaging designers: involve structural engineers and print vendors at the concept stage, not the handoff stage. Shelf context and production format should constrain the brief from the start.",
+      "implications": "Directly applicable to product teams building B2B, developer, or data-heavy tools. Use this as a starting framework when auditing where users drop off during onboarding — map each friction point to the appropriate help tier rather than defaulting to tooltips everywhere.",
       "tags": [
-        "Packaging Design",
-        "Brand Design",
-        "Production"
-      ],
-      "featured": false,
-      "type": "opinion",
-      "category": "Product design",
-      "publishedWindow": "today",
-      "image": "https://cdn-images-1.medium.com/max/1672/1*DPIndZ2vBOUIQxgyKJeE_Q.png",
-      "source": "Product Design on Medium",
-      "link": "https://medium.com/@graphicdigits/15-packaging-design-mistakes-businesses-should-avoid-before-launching-a-product-a8d7d03f4b34?source=rss------product_design-5",
-      "pubDate": "Sun, 20 Dec 2026 16:37:39 GMT"
-    },
-    {
-      "headline": "Why Design Handoffs Now Always Include a File",
-      "background": "The design handoff process has shifted significantly as tools like Figma became standard, but the expectations around what 'done' means still vary widely between design and engineering teams. This piece reflects on how that norm evolved from vague link-sharing to structured file delivery.",
-      "keyFindings": [
-        "Early handoff practice was often just sharing a Figma link with no accompanying context or structure",
-        "Engineers regularly had to reverse-engineer intent from unlabeled frames on oversized canvases",
-        "Structured file delivery—with organized layers, named components, and annotated specs—has become the de facto professional standard"
-      ],
-      "implications": "Useful for designers still treating a shared link as a complete handoff. If your engineers are asking repeated clarifying questions post-handoff, the file structure and annotation are likely the problem, not their comprehension.",
-      "tags": [
-        "Design Handoff",
-        "Collaboration",
-        "Figma"
-      ],
-      "featured": false,
-      "type": "opinion",
-      "category": "Product design",
-      "publishedWindow": "today",
-      "image": "https://cdn-images-1.medium.com/max/2600/0*QJ7CkjGV4cgKBJEq",
-      "source": "Product Design on Medium",
-      "link": "https://medium.com/@Shirupam/why-every-design-handover-ships-with-a-file-now-00b9d8a4fccf?source=rss------product_design-5",
-      "pubDate": "Sun, 20 Dec 2026 16:31:01 GMT"
-    },
-    {
-      "headline": "One Developer Built an App to Track Appliance Documents",
-      "background": "Lost warranties, missing receipts, and misplaced manuals are a near-universal household problem with no dominant solution. This is a solo developer's account of building a personal utility app to solve it.",
-      "keyFindings": [
-        "The core problem is document retrieval, not document storage—people keep physical items but can't locate associated paperwork when needed",
-        "The app centralizes appliance records, purchase dates, and warranty documents in one searchable place",
-        "Built to scratch a personal itch, suggesting limited initial user research but high founder-problem fit"
-      ],
-      "implications": "Of interest to product designers working on personal finance or home management tools. The problem space (document organization for infrequent but high-stakes retrieval) is underserved and worth studying for onboarding and reminder design patterns.",
-      "tags": [
-        "Personal Productivity",
-        "App Design",
-        "Solo Dev"
-      ],
-      "featured": false,
-      "type": "opinion",
-      "category": "Product design",
-      "publishedWindow": "today",
-      "image": null,
-      "source": "Product Design on Medium",
-      "link": "https://medium.com/@specoz/i-built-an-app-because-nobody-remembers-where-they-kept-the-bill-7ea9a5d90313?source=rss------product_design-5",
-      "pubDate": "Sun, 20 Dec 2026 16:30:37 GMT"
-    },
-    {
-      "headline": "Celebrity Graduation Story — Not Relevant",
-      "background": "This article covers the graduation of a Bollywood celebrity's family member from a business school in India.",
-      "keyFindings": [
-        "No UX, product, or technology content",
-        "Appears to be celebrity lifestyle news",
-        "Included in feed likely due to aggregation error"
-      ],
-      "implications": "No applicable insight for UX, product, or tech practitioners. Can be filtered or deprioritized in future ingestion.",
-      "tags": [
-        "Off-Topic"
-      ],
-      "featured": false,
-      "type": "research",
-      "category": "Industry news",
-      "publishedWindow": "today",
-      "image": null,
-      "source": "Gulf News",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMi1wcVJhYW9LMU14bGNEUGZrTjN3aXR3MWFlVUozWng0aVBOeFBYdm9SMktvbWtvVWg2QzRjQTJUS1ZHOXQ1OXFkSkkzUGVSUkJRUzVMcDJDU1hpU2h5Z0VTdlF5MHNWWjhaNDlNMXB3cDNRZ3M4Q0RHZTJfTW5tYzRWSzk0NzZZWEw5WFhDQk5kZHNHX1dIQndncUZmMHV3Y2VmRDhFcGNsdXpLNFVKSXNTb2dNcTRpOTQ0R3l6Ym5BVXJVSVFCUldib0ZhQlktWVNUMHp2RzR5LU0xUkHSAfABQVVfeXFMUF9KaWUtNkF0dTBSRFFvVElPTWNMeFhIMTRfX2UtUW1hRUNBYndQbXcwSE5EX3lBak5pSUxUYkhNZVBfQ3FRcjl3UWdoa21fMTNoVVNBSThSRWVZM2pXZG9jalZyVllGb19kLXRBTkR5X2J1LXF5cE9vY19lZDR6ZDdSbEpLcmd2RUtQaE54TUY1Q0RRNlFrLWZMUWRPbnUwaUxhS25wM21Xay13bTFlV1Uyc0JrbUtHMUFUUGJVOVRzM2t0VlA1ZjZSZ2JGNEFhb3lSZDhpcjY3bVpfOGdoeHIxZmt0QnEzc3dCTkE4TUZ0?oc=5",
-      "pubDate": "Sun, 20 Dec 2026 10:08:53 GMT"
-    },
-    {
-      "headline": "Five Fields Where Computer Science Is Expanding",
-      "background": "As CS methodologies permeate fields beyond software engineering, practitioners in adjacent domains are increasingly expected to have computational literacy. This piece surveys emerging application areas.",
-      "keyFindings": [
-        "The article identifies fields including healthcare, climate science, and creative industries as active CS expansion zones",
-        "No specific tools, datasets, or case studies are cited in the available snippet",
-        "Coverage appears broad and introductory rather than technical"
-      ],
-      "implications": "Low immediate utility for experienced practitioners, but useful as orientation material for UX researchers or product managers moving into technically adjacent domains.",
-      "tags": [
-        "Computer Science",
-        "Interdisciplinary",
-        "Career"
-      ],
-      "featured": false,
-      "type": "research",
-      "category": "Industry news",
-      "publishedWindow": "today",
-      "image": null,
-      "source": "The Hindu",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORHFKczRoUUdhbVBpM20wODdRRjBxYzZtQV8zaUV2elBNb2hhUlhzN0x1OEdSakJHY1A1UXE5RFAyNG9zYXJiQmkyZEZBTndZSzBxTjlEelVOc2FMaDV2c3BhOVpYQ04zcy1zZ2NmMXNFMkFOUEowbFMtLTd6QzJfR3V1bG91QmtwSWRnbUxaVjVlQV9WeFNxdDlHVzJKVEVDR1daVlVkdnpITHFvRlNmX29TS3AxMko5UU5ObWdSZEZIOUs5WFZfRFZB0gHQAUFVX3lxTE9ibEM5ODA4MU1abVg2bFA4OTB1UEczU19IVnJvd3JTNFZXTmpQR0tDODUtYnlzQkRRM2RxaFo1NFpZbjY3SzRWQVBrR3BQR1FTNUhQY2tmcmJLWkRIWkpQYTVtdGRMNUNoUUlXeEZfdTBlQjZaRHZPbHRudVZpc2dBZXBSSVlsQVpyVWtBSzRaTEF5cmdhS3NCN21IWkhVc00zd2FhbVNRTFlieFV2a05GdWFIdGF0VV93T3lkTS1YX2JpZEhCSHVTc1VoM3BveS0?oc=5",
-      "pubDate": "Sun, 20 Dec 2026 05:30:00 GMT"
-    },
-    {
-      "headline": "2026 Car Interiors Prioritize Novelty Over Usability",
-      "background": "Automotive UX is increasingly a competitive differentiator, with manufacturers racing to introduce futuristic interface concepts at auto shows. Critics argue these concepts prioritize press attention over driver safety and usability.",
-      "keyFindings": [
-        "Some 2026 concept vehicles feature disappearing or retractable steering wheels, raising unresolved safety and regulatory questions",
-        "Self-leveling interior elements are being designed to compensate for autonomous driving posture shifts",
-        "The trend reflects marketing pressure to signal innovation rather than validated user needs"
-      ],
-      "implications": "For UX designers working in automotive or hardware: this is a live case study in novelty-driven design outpacing human factors research. Worth monitoring as these concepts move toward production—regulatory pushback is likely.",
-      "tags": [
-        "Automotive UX",
-        "Hardware Design",
-        "Emerging Tech"
-      ],
-      "featured": false,
-      "type": "research",
-      "category": "Industry news",
-      "publishedWindow": "today",
-      "image": null,
-      "source": "freeyork",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5SNE9EME5vcTdoVU5jWTNISXBFYmJJNTBVTXZLSm9HNURDbGZuR185UTZrRTBMUXBJLTI0dzNqUjFEQ2prVTFxT3JnU2w5d2g2SnFnR2N5cnc?oc=5",
-      "pubDate": "Sun, 20 Dec 2026 05:17:49 GMT"
-    },
-    {
-      "headline": "DeepMind Interpretability Lead Quits, Warns of AI Safety Crisis",
-      "background": "Neel Nanda led mechanistic interpretability research at Google DeepMind—work aimed at understanding what neural networks are actually doing internally. His departure and public warning signal growing tension between AI safety research and commercial AI development pace.",
-      "keyFindings": [
-        "Nanda explicitly invoked Chernobyl as a risk analogy, suggesting he believes AI development is proceeding without adequate safety infrastructure",
-        "His exit from DeepMind implies the safety research environment inside a major AI lab was insufficient by his standards",
-        "Mechanistic interpretability—the field he led—remains one of the few technical approaches to making AI behavior auditable"
-      ],
-      "implications": "For product teams building on top of LLMs: interpretability gaps are real and unresolved, not marketing concerns. If your product depends on consistent or auditable model behavior, this is a signal to maintain human oversight layers and avoid over-relying on model outputs for high-stakes decisions.",
-      "tags": [
-        "AI Safety",
-        "LLMs",
-        "Machine Learning"
+        "Onboarding",
+        "Complex Systems",
+        "Help Design"
       ],
       "featured": true,
-      "type": "research",
-      "category": "Industry news",
-      "publishedWindow": "week",
-      "image": null,
-      "source": "Pasquale Pillitteri",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNGxOX0pSWWxzTTRLWkNZTTBadzdpMW5wYl9uNHFSTGtvX1RVR05fRXVCWDJMVVlGNVVTYWNMSGFfOWw0YlgxbGlnTmxVbVY2NXdWUWhEdTBzek1ZXy15djVOOXRjLUtrUDdENzdWSzBZWl8tVXUxTkpMaVkyeV8xS1BaRmxaaUJyZ1JZR1JJQzJTSXhVQXlhaXNXQQ?oc=5",
-      "pubDate": "Sat, 19 Dec 2026 08:12:19 GMT"
+      "type": "opinion",
+      "category": "Product design",
+      "publishedWindow": "today",
+      "image": "https://cdn-images-1.medium.com/max/1200/1*lKaCegeItXa7bQ_WJu7nMg.png",
+      "source": "Product Design on Medium",
+      "link": "https://medium.com/@pixelperfectbyjohnny/tooltip-hint-text-or-docs-four-levels-of-help-for-complex-software-21acd938ab38?source=rss------product_design-5",
+      "pubDate": "Mon, 21 Dec 2026 19:54:45 GMT"
     },
     {
-      "headline": "Anthropic Restricts Pretraining Research From Opus Models",
-      "background": "There is ongoing tension in AI development between openness to academic and safety research and protecting proprietary model training methods. Anthropic's decision to block LLM pretraining research access from its Opus line is a notable policy shift.",
+      "headline": "One font, 21 pages of compliance and privacy surprises",
+      "background": "Google Fonts is ubiquitous, but its privacy implications — particularly around GDPR and data transfer to Google servers — have been contested in European courts and are poorly understood by most design and dev teams.",
       "keyFindings": [
-        "Anthropic is restricting external research access to pretraining data or methods for the next Opus release, possibly including Opus 5.6",
-        "This limits independent researchers' ability to audit or study how the model was built",
-        "The move contrasts with Anthropic's public positioning as a safety-focused lab prioritizing transparency"
+        "A 21-page audit of a single site using only Plus Jakarta Sans via Google Fonts uncovered multiple policy and compliance issues",
+        "Loading fonts from Google Fonts means user IP addresses are transmitted to Google's servers on every page load, which has been ruled a GDPR violation in some EU jurisdictions",
+        "Self-hosting the same font file eliminates the data-transfer issue while maintaining identical visual output"
       ],
-      "implications": "For teams evaluating Anthropic models for enterprise use: reduced research transparency makes independent capability and bias auditing harder. Factor this into vendor risk assessments, particularly for regulated industries.",
+      "implications": "Any team using Google Fonts on products serving EU users should treat this as a prompt to self-host instead. The fix is low-effort — download the font, serve it locally — and removes meaningful legal and privacy exposure.",
       "tags": [
-        "AI Policy",
-        "LLMs",
-        "Anthropic"
+        "Privacy",
+        "GDPR",
+        "Web Performance"
+      ],
+      "featured": false,
+      "type": "opinion",
+      "category": "UX",
+      "publishedWindow": "today",
+      "image": "https://cdn-images-1.medium.com/max/699/1*WI67pHix79UJxToQ19JgJg.png",
+      "source": "UX on Medium",
+      "link": "https://medium.com/@designdensolutions/one-font-file-two-policies-what-a-21-page-web-font-audit-found-on-our-own-site-e842a94cd2fa?source=rss------ux-5",
+      "pubDate": "Mon, 21 Dec 2026 19:50:01 GMT"
+    },
+    {
+      "headline": "Irrelevant to this digest — biotech market report",
+      "background": "This article is a market research report on silver staining kits for proteomics workflows and has no relevance to UX, product design, or technology.",
+      "keyFindings": [
+        "No applicable findings for a UX/product/tech audience"
+      ],
+      "implications": "No implications for this readership.",
+      "tags": [
+        "Off-topic"
       ],
       "featured": false,
       "type": "research",
       "category": "Industry news",
-      "publishedWindow": "week",
+      "publishedWindow": "today",
       "image": null,
-      "source": "Pasquale Pillitteri",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeXFZTEZyZzdUVHJGeGtzWWluQzVPS01xRlRqVE1UV1FucjF2cnhjUlpIZE53REN2Tk1lTFJTWERjZEplMUdicWpYb1VTUGkzbFJRME04RjR4TEVxQnZCX2tHVEZVM3VCYWE3VjdubHBOcjA1QllOa1RRTWR3TFZEWXJwcC1IelY4TGF6YnB1RHI3b0F0QzJxaktONVFkeUhmWFJQRzVBbGpNbmdxSktuZ3R2TFMtZw?oc=5",
-      "pubDate": "Sat, 19 Dec 2026 07:58:14 GMT"
+      "source": "IndexBox",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUThMOTIzVUhUSlN0ZHJjcnZUMHVWellxME1GNnRmbXV4ODc5d2JUVl9MY0s0Tlg3Vmh6eDdLdXo0T0dQSW1vdjUyZTlLQ3FNYm5rQll5bHdLQTJzNVJwVzZPNnhiR1lzNF9ldldia1VQOFVYRTdHczZIR09aeWFodkpUTTFVaU9HOGV1Y2N3TTJ4elF1Rm5yQzg1R0NVSzUtOEU3TDJPYkZCN1pqeFVmTDBwc3ZqQlZqNTFtV09BLXR0Q2dCUnlpMkNiYnRQN1B5NFRjYw?oc=5",
+      "pubDate": "Mon, 21 Dec 2026 19:46:17 GMT"
     },
     {
-      "headline": "Meta Releases 30B Open-Weight Model With 1M Token Context",
-      "background": "The race to release capable open-weight models continues, with context window size becoming a key competitive metric. A 1 million token context window is significantly larger than most publicly available models.",
+      "headline": "Codex vs Claude Code: what each AI missed on a real UI brief",
+      "background": "AI coding assistants are being used increasingly to generate or audit UI code, but systematic comparisons using practitioner-defined quality criteria are rare — most coverage is anecdotal or benchmark-driven.",
       "keyFindings": [
-        "Muse Glimmer 1.5 is a 30 billion parameter open-weight model, meaning weights are publicly available for self-hosting",
-        "The 1 million token context window enables processing of very long documents, codebases, or conversation histories in a single pass",
-        "Open-weight release lowers the barrier for teams wanting to run models without API dependency or data-sharing concerns"
+        "The author applied the same pre-ship UI checklist to outputs from both OpenAI Codex and Anthropic Claude Code given an identical product brief",
+        "The two tools failed on different checklist items — Codex and Claude Code each had distinct blind spots rather than sharing the same weaknesses",
+        "Neither tool caught all issues a manual review would surface, suggesting complementary use rather than full replacement of human QA"
       ],
-      "implications": "Directly relevant for product and engineering teams evaluating self-hosted LLM options—especially those with long-document use cases like contract review, research synthesis, or large codebase analysis. Evaluate benchmark performance and licensing terms before committing.",
+      "implications": "If you're integrating AI coding assistants into UI review workflows, running more than one tool against the same output is a practical hedge against each tool's specific gaps. Document which checklist items each tool consistently misses so you know where to focus manual review.",
       "tags": [
-        "Open-Source AI",
-        "LLMs",
-        "Model Releases"
+        "AI Tools",
+        "Code Review",
+        "UI Quality"
       ],
       "featured": true,
+      "type": "opinion",
+      "category": "Product design",
+      "publishedWindow": "today",
+      "image": "https://cdn-images-1.medium.com/max/1600/1*gAV_PqfsFHccCeSJvybLdg.png",
+      "source": "Product Design on Medium",
+      "link": "https://uxplanet.org/i-tested-codex-and-claude-code-with-my-ui-checklist-both-missed-different-things-42cdbd742adb?source=rss------product_design-5",
+      "pubDate": "Mon, 21 Dec 2026 19:23:03 GMT"
+    },
+    {
+      "headline": "Irrelevant to this digest — biomedical market report",
+      "background": "This is a market forecast report on aquaporin-4 antigen peptide pools in neurology research with no relevance to UX, product, or tech.",
+      "keyFindings": [
+        "No applicable findings for a UX/product/tech audience"
+      ],
+      "implications": "No implications for this readership.",
+      "tags": [
+        "Off-topic"
+      ],
+      "featured": false,
       "type": "research",
       "category": "Industry news",
-      "publishedWindow": "week",
+      "publishedWindow": "today",
       "image": null,
-      "source": "Pasquale Pillitteri",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNmNtUzl2YXc5dno2MGJJNGNLcTYtTG00YVYtRERrUWV5QlhjV1NQY0g3dzQ0SGVNSmZISXI0Q1JwUDNHS1BMOFJRMGNWajBEYmc1TkdkWDJ0ckNYenJwMTAyeTZsanJTUGJNQllvSkJBU1lTSGRlN2ZEcllMcUxCM094bkIzVHNBVlh1TThnaUVUTDBVSDNj?oc=5",
-      "pubDate": "Sat, 19 Dec 2026 07:56:21 GMT"
+      "source": "IndexBox",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZkIxdjRvRXItZ3dZYlJYOFZyS3czSmNPTlE5dkFVSV9uM2Ryc2ViVmJuNFJ1azlxcXBWWGVwRnoxUnpmelllZDR0OGRpTTFWajJzTG9yT0FraUpCTWNMNnhhbGplTXI4d1B5S3VWc3dJQjdBWVR4T3dxV2k5QzlCUTRHMlFKNW05elpVNUNYWjRNMHNDY1VDX0pWTkFobHNDdnZqNnI2VDZTRXB3YXoyS3otaUxWczVtX3JlLUt0UQ?oc=5",
+      "pubDate": "Mon, 21 Dec 2026 19:07:06 GMT"
+    },
+    {
+      "headline": "Irrelevant to this digest — campus mentorship event",
+      "background": "A Whitman College announcement about visiting mentors for a human-centered design program returning to campus. Institutional news with no transferable findings.",
+      "keyFindings": [
+        "No applicable findings for a UX/product/tech audience"
+      ],
+      "implications": "No implications for this readership.",
+      "tags": [
+        "Off-topic"
+      ],
+      "featured": false,
+      "type": "research",
+      "category": "Industry news",
+      "publishedWindow": "today",
+      "image": null,
+      "source": "Whitman College",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNGFxN3pmaFlIa1gyREJOTy1qWUtudVVWWVozZUVhQmtzX3lrQkthbzQ5WnN0RWh1ak1YejJwY21LTGl6MzRjZGpnOVBKOTVFTGFETlRZTHdEVDNOU0tua1RvNXc5NXhKVFFHekZMbXJuUVp1YzgtaWMwZ01BamdDOXhwNXREZ2RZdlZVQ3oxOXZLclpWWjJjQkJiSQ?oc=5",
+      "pubDate": "Mon, 21 Dec 2026 16:36:52 GMT"
+    },
+    {
+      "headline": "Irrelevant to this digest — CES partnership announcement",
+      "background": "A press release about a strategic collaboration between Ottawa Infotainment and Star ahead of CES 2027, with no substantive UX or product design content.",
+      "keyFindings": [
+        "No applicable findings for a UX/product/tech audience"
+      ],
+      "implications": "No implications for this readership.",
+      "tags": [
+        "Off-topic"
+      ],
+      "featured": false,
+      "type": "research",
+      "category": "Industry news",
+      "publishedWindow": "today",
+      "image": null,
+      "source": "The Detroit News",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdVJQNXBlRXVTZE41RUZVLTZ5ckY0TUFrdmR6ek9BRkVLc0FkSXE2cWQ5b0I3SS1vTTVFQVJvZGlfSGQ1VjVGeVh1bnFZYUdaVWtMLVpfWURfR1d6N2ZqVUoyd09XdFE5M1dVeUY2X1ozbHhmdHp1ZjFSUWJYM2g3VXdhQnVHT1N4blJoSVItd01yZnBzSlNyaU9CclZrSkdoU1VGYTRRTkpFSzJYZC1LZ0FkdjQyN2d4Vlp0ZjdUYkt3TXJfa1lJS0xnZUd5TFpu?oc=5",
+      "pubDate": "Mon, 21 Dec 2026 16:07:16 GMT"
+    },
+    {
+      "headline": "Irrelevant to this digest — viral internet content list",
+      "background": "A Bored Panda listicle of humorous internet moments with no relevance to UX, product, or technology practice.",
+      "keyFindings": [
+        "No applicable findings for a UX/product/tech audience"
+      ],
+      "implications": "No implications for this readership.",
+      "tags": [
+        "Off-topic"
+      ],
+      "featured": false,
+      "type": "research",
+      "category": "Industry news",
+      "publishedWindow": "today",
+      "image": null,
+      "source": "Bored Panda",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9YS2dQOTVxVXRLQkZtXzVwR2dGZzR6d0lCRjhDX01IaHVIOFdYZk1VR3QtSnNiLXRGSDJKMllHZndETmhiRkNza2o1bXhQbVlzcThzWVFDbUNXWWNFQlNYTDkxQkFjSS1EcVVj?oc=5",
+      "pubDate": "Mon, 21 Dec 2026 15:38:57 GMT"
+    },
+    {
+      "headline": "iMotions adds webcam eye tracking to its lab research platform",
+      "background": "Eye tracking has historically required expensive dedicated hardware, limiting access for smaller UX research teams. Webcam-based alternatives have existed but been treated as lower-fidelity consumer tools rather than lab-grade instruments.",
+      "keyFindings": [
+        "iMotions Lab now supports webcam-based eye tracking, removing the need for dedicated infrared eye-tracking hardware for desktop research sessions",
+        "The feature is integrated into iMotions' existing multimodal research platform, meaning gaze data can be combined with other biometric signals in the same session",
+        "No independent accuracy benchmarks against hardware eye trackers are cited in the announcement"
+      ],
+      "implications": "Worth evaluating for research teams priced out of hardware eye-tracking setups — but validate accuracy against your specific use case before treating webcam gaze data as equivalent to dedicated tracker output. Best suited for exploratory or directional studies rather than precision fixation analysis.",
+      "tags": [
+        "User Research",
+        "Eye Tracking",
+        "Research Tools"
+      ],
+      "featured": false,
+      "type": "research",
+      "category": "Industry news",
+      "publishedWindow": "today",
+      "image": null,
+      "source": "USA Today",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSGkyMlBtWjFRTlFzZmlQanJCQ2ZLZ2thT2NHVDhWZjlJSEJxVXdVZ0IycXE5NE5MZUYzSkxBNlpkd2NOSVRTLTR3MTNQU0ZIYlZKTHBtM0pVaVNaVlJnXzV6Wmt4M1BPUXE3Z0pnc3Qzbk5lZHVmUVlSQmRlV2gzMzZ3UURpcFIwQnVLYXd5UElTMXZ2bG55cjZ6aFlPS25zSnRlM0xsTFhZNTBOWnJUZWQ2WHNTXzZWaVNmbzBRRldBRDA?oc=5",
+      "pubDate": "Mon, 21 Dec 2026 14:24:04 GMT"
     }
   ]
 }
