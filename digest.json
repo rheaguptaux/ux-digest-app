@@ -1,124 +1,129 @@
 {
-  "generatedAt": "2026-12-21T20:51:50.047Z",
+  "generatedAt": "2026-12-22T18:50:51.222Z",
   "items": [
     {
-      "headline": "Interactive portfolio as a walkable desk — gimmick or signal?",
-      "background": "UX portfolios are notoriously skimmed or skipped entirely by hiring managers. Designers are increasingly experimenting with unconventional formats to stand out beyond the standard case-study scroll.",
+      "headline": "Corporate Learning Platforms Are Broken by Design",
+      "background": "Enterprise learning platforms have ballooned in course libraries while failing to drive actual employee engagement or completion. This piece reflects on why the standard LMS model — massive catalogs, mandatory modules, blunt progress tracking — produces disengagement rather than development.",
       "keyFindings": [
-        "The author built an interactive illustrated desk environment as the entry point to their portfolio work",
-        "The format is intended to create a sense of personal space and identity before showing any formal case studies",
-        "No data is provided on recruiter response rates or time-on-site compared to a standard portfolio"
+        "A catalog of 4,000 courses with a progress bar stuck at 0% is cited as a typical employee experience",
+        "Mandatory incomplete modules resurface repeatedly, creating guilt loops rather than motivation",
+        "The current platform model optimizes for content volume over learner outcome"
       ],
-      "implications": "Worth watching as a creative direction, but there's no evidence yet this converts better with hiring teams. Suits designers applying to studios or agencies that value craft over process; riskier for enterprise or consulting roles where structured case studies are expected.",
+      "implications": "For product and UX teams building or buying internal learning tools, this is a reminder that more content and more tracking metrics are not the same as better learning design. Personalization and contextual relevance matter more than catalog depth.",
       "tags": [
-        "Portfolio",
-        "Career",
-        "Interaction Design"
-      ],
-      "featured": false,
-      "type": "opinion",
-      "category": "Product design",
-      "publishedWindow": "today",
-      "image": "https://cdn-images-1.medium.com/max/1792/1*SsvquaQMJX59VYwy13O1Gg.png",
-      "source": "Product Design on Medium",
-      "link": "https://medium.com/@hola.sharanya/nobody-reads-portfolios-so-i-made-mine-a-desk-you-can-walk-up-to-4c958e60948e?source=rss------product_design-5",
-      "pubDate": "Mon, 21 Dec 2026 20:34:13 GMT"
-    },
-    {
-      "headline": "Four-tier help system for complex software onboarding",
-      "background": "Designers of enterprise and professional tools constantly wrestle with how much guidance to surface inline versus offloading to documentation — too little leaves users stuck, too much creates noise.",
-      "keyFindings": [
-        "The framework proposes four distinct layers: tooltips, hint text, contextual help panels, and full documentation — each triggered by different user states or actions",
-        "Tooltips are reserved for labeled UI elements needing brief clarification; hint text lives persistently in forms or fields",
-        "The model argues that layering help by complexity and user intent reduces cognitive load compared to relying on a single help modality"
-      ],
-      "implications": "Directly applicable to product teams building B2B, developer, or data-heavy tools. Use this as a starting framework when auditing where users drop off during onboarding — map each friction point to the appropriate help tier rather than defaulting to tooltips everywhere.",
-      "tags": [
-        "Onboarding",
-        "Complex Systems",
-        "Help Design"
-      ],
-      "featured": true,
-      "type": "opinion",
-      "category": "Product design",
-      "publishedWindow": "today",
-      "image": "https://cdn-images-1.medium.com/max/1200/1*lKaCegeItXa7bQ_WJu7nMg.png",
-      "source": "Product Design on Medium",
-      "link": "https://medium.com/@pixelperfectbyjohnny/tooltip-hint-text-or-docs-four-levels-of-help-for-complex-software-21acd938ab38?source=rss------product_design-5",
-      "pubDate": "Mon, 21 Dec 2026 19:54:45 GMT"
-    },
-    {
-      "headline": "One font, 21 pages of compliance and privacy surprises",
-      "background": "Google Fonts is ubiquitous, but its privacy implications — particularly around GDPR and data transfer to Google servers — have been contested in European courts and are poorly understood by most design and dev teams.",
-      "keyFindings": [
-        "A 21-page audit of a single site using only Plus Jakarta Sans via Google Fonts uncovered multiple policy and compliance issues",
-        "Loading fonts from Google Fonts means user IP addresses are transmitted to Google's servers on every page load, which has been ruled a GDPR violation in some EU jurisdictions",
-        "Self-hosting the same font file eliminates the data-transfer issue while maintaining identical visual output"
-      ],
-      "implications": "Any team using Google Fonts on products serving EU users should treat this as a prompt to self-host instead. The fix is low-effort — download the font, serve it locally — and removes meaningful legal and privacy exposure.",
-      "tags": [
-        "Privacy",
-        "GDPR",
-        "Web Performance"
+        "Learning & Development",
+        "Enterprise UX",
+        "Information Architecture"
       ],
       "featured": false,
       "type": "opinion",
       "category": "UX",
       "publishedWindow": "today",
-      "image": "https://cdn-images-1.medium.com/max/699/1*WI67pHix79UJxToQ19JgJg.png",
+      "image": "https://cdn-images-1.medium.com/max/2276/1*YVxhaj5fcbLqyWOMjpZDfg.png",
       "source": "UX on Medium",
-      "link": "https://medium.com/@designdensolutions/one-font-file-two-policies-what-a-21-page-web-font-audit-found-on-our-own-site-e842a94cd2fa?source=rss------ux-5",
-      "pubDate": "Mon, 21 Dec 2026 19:50:01 GMT"
+      "link": "https://medium.com/@themathsmaster/the-next-generation-of-learning-platforms-will-look-different-fa1061f55d66?source=rss------ux-5",
+      "pubDate": "Tue, 22 Dec 2026 18:31:01 GMT"
     },
     {
-      "headline": "Irrelevant to this digest — biotech market report",
-      "background": "This article is a market research report on silver staining kits for proteomics workflows and has no relevance to UX, product design, or technology.",
+      "headline": "Truly Personalized Learning May Arrive by 2027",
+      "background": "Personalization in edtech has long been promised but rarely delivered beyond surface-level recommendations. This piece argues that by 2027, learning platforms will adapt to individuals the way a skilled human service provider does — reading context, not just history.",
       "keyFindings": [
-        "No applicable findings for a UX/product/tech audience"
+        "The piece uses a barista analogy to describe adaptive systems that respond to present context, not just past behavior",
+        "The 2027 timeline is tied to maturation of AI inference capabilities applied to learning systems",
+        "Current personalization is characterized as reactive; the next generation is framed as anticipatory"
       ],
-      "implications": "No implications for this readership.",
+      "implications": "UX and product designers working in edtech or L&D should start stress-testing whether their personalization logic accounts for real-time context signals — not just completion history. The gap between today's recommendation engines and genuinely adaptive systems is still large.",
       "tags": [
-        "Off-topic"
+        "Personalization",
+        "EdTech",
+        "AI tools"
       ],
       "featured": false,
-      "type": "research",
-      "category": "Industry news",
-      "publishedWindow": "today",
-      "image": null,
-      "source": "IndexBox",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUThMOTIzVUhUSlN0ZHJjcnZUMHVWellxME1GNnRmbXV4ODc5d2JUVl9MY0s0Tlg3Vmh6eDdLdXo0T0dQSW1vdjUyZTlLQ3FNYm5rQll5bHdLQTJzNVJwVzZPNnhiR1lzNF9ldldia1VQOFVYRTdHczZIR09aeWFodkpUTTFVaU9HOGV1Y2N3TTJ4elF1Rm5yQzg1R0NVSzUtOEU3TDJPYkZCN1pqeFVmTDBwc3ZqQlZqNTFtV09BLXR0Q2dCUnlpMkNiYnRQN1B5NFRjYw?oc=5",
-      "pubDate": "Mon, 21 Dec 2026 19:46:17 GMT"
-    },
-    {
-      "headline": "Codex vs Claude Code: what each AI missed on a real UI brief",
-      "background": "AI coding assistants are being used increasingly to generate or audit UI code, but systematic comparisons using practitioner-defined quality criteria are rare — most coverage is anecdotal or benchmark-driven.",
-      "keyFindings": [
-        "The author applied the same pre-ship UI checklist to outputs from both OpenAI Codex and Anthropic Claude Code given an identical product brief",
-        "The two tools failed on different checklist items — Codex and Claude Code each had distinct blind spots rather than sharing the same weaknesses",
-        "Neither tool caught all issues a manual review would surface, suggesting complementary use rather than full replacement of human QA"
-      ],
-      "implications": "If you're integrating AI coding assistants into UI review workflows, running more than one tool against the same output is a practical hedge against each tool's specific gaps. Document which checklist items each tool consistently misses so you know where to focus manual review.",
-      "tags": [
-        "AI Tools",
-        "Code Review",
-        "UI Quality"
-      ],
-      "featured": true,
       "type": "opinion",
       "category": "Product design",
       "publishedWindow": "today",
-      "image": "https://cdn-images-1.medium.com/max/1600/1*gAV_PqfsFHccCeSJvybLdg.png",
+      "image": "https://cdn-images-1.medium.com/max/2278/1*Ble-KNst9FHtxXW4VfYFFw.png",
       "source": "Product Design on Medium",
-      "link": "https://uxplanet.org/i-tested-codex-and-claude-code-with-my-ui-checklist-both-missed-different-things-42cdbd742adb?source=rss------product_design-5",
-      "pubDate": "Mon, 21 Dec 2026 19:23:03 GMT"
+      "link": "https://medium.com/@theworkingprepper/2027-is-the-year-learning-becomes-truly-personal-a2f89765657a?source=rss------product_design-5",
+      "pubDate": "Tue, 22 Dec 2026 18:31:01 GMT"
     },
     {
-      "headline": "Irrelevant to this digest — biomedical market report",
-      "background": "This is a market forecast report on aquaporin-4 antigen peptide pools in neurology research with no relevance to UX, product, or tech.",
+      "headline": "PWA Design Decisions Should Vary by Industry and Context",
+      "background": "Progressive Web Apps are often treated as a single design pattern, but connectivity constraints, customer journeys, and regulatory environments differ sharply across sectors. This piece argues that a one-size-fits-all PWA approach produces suboptimal experiences.",
       "keyFindings": [
-        "No applicable findings for a UX/product/tech audience"
+        "Industry-specific connectivity challenges — such as retail offline scenarios or healthcare compliance requirements — should directly shape PWA architecture decisions",
+        "Customer journey mapping is presented as a prerequisite to PWA feature prioritization, not an afterthought",
+        "The piece distinguishes between web-first design philosophy and simply porting a native app experience to the browser"
       ],
-      "implications": "No implications for this readership.",
+      "implications": "If you're designing or speccing a PWA for a specific vertical, map the connectivity edge cases and journey breakpoints before committing to a feature set. Generic PWA templates tend to fail at the edges that matter most to real users in that industry.",
+      "tags": [
+        "PWA",
+        "Mobile Design",
+        "Industry-specific Design"
+      ],
+      "featured": false,
+      "type": "opinion",
+      "category": "Product design",
+      "publishedWindow": "today",
+      "image": "https://cdn-images-1.medium.com/max/1672/1*eSApV17hv9H3gm6uOUBH6w.png",
+      "source": "Product Design on Medium",
+      "link": "https://medium.com/@graphicdigits/progressive-web-app-design-for-different-industries-building-better-web-first-experiences-dd9928183633?source=rss------product_design-5",
+      "pubDate": "Tue, 22 Dec 2026 17:54:55 GMT"
+    },
+    {
+      "headline": "The Kano Model Explained Through a Cooking Oil Bottle",
+      "background": "The Kano Model is a staple of product strategy education but is often taught abstractly, leaving practitioners unsure how to apply it to everyday design decisions. This piece uses a physical consumer product to ground the framework concretely.",
+      "keyFindings": [
+        "The cooking oil bottle example is used to distinguish between basic expectations (threshold attributes), performance features, and delighters in a tangible, non-digital context",
+        "Noriaki Kano developed the model in the 1980s to categorize how different product features map to customer satisfaction",
+        "The piece demonstrates that must-be qualities become invisible when present but cause strong dissatisfaction when absent"
+      ],
+      "implications": "Useful as a teaching reference or onboarding material for junior product and UX practitioners who struggle to apply the Kano Model beyond abstract definitions. The physical product framing makes threshold vs. delight distinctions easier to internalize.",
+      "tags": [
+        "Product Strategy",
+        "Kano Model",
+        "Frameworks"
+      ],
+      "featured": false,
+      "type": "opinion",
+      "category": "Product design",
+      "publishedWindow": "today",
+      "image": "https://cdn-images-1.medium.com/max/800/1*ACpKF-TFDPne7-3px_8gRA.png",
+      "source": "Product Design on Medium",
+      "link": "https://medium.com/@tapassarma/what-a-cooking-oil-bottle-taught-me-about-the-kano-model-3babe367d940?source=rss------product_design-5",
+      "pubDate": "Tue, 22 Dec 2026 17:54:11 GMT"
+    },
+    {
+      "headline": "A Five-Question Framework for Designing Trustworthy AI Recommendations",
+      "background": "As AI recommendation systems become embedded in consequential product decisions, there is growing recognition that surfacing a recommendation is not enough — users need enough context to evaluate and own that recommendation. Most current interfaces don't provide this.",
+      "keyFindings": [
+        "The diagnostic framework covers five dimensions: evidence, assumptions, impacts, controls, and rationales — each mapped to what users need to make an informed decision",
+        "The piece frames the core design problem as decision support, not just recommendation delivery",
+        "Giving users visibility into the assumptions behind a recommendation is identified as a critical and commonly missing interface element"
+      ],
+      "implications": "UX practitioners designing AI-powered features should audit existing recommendation interfaces against all five diagnostic dimensions — most will fail on assumptions and rationale transparency. This framework is especially relevant for high-stakes domains like health, finance, or hiring tools.",
+      "tags": [
+        "AI Design",
+        "Trust & Transparency",
+        "Decision Support"
+      ],
+      "featured": true,
+      "type": "research",
+      "category": "Design & dev",
+      "publishedWindow": "today",
+      "image": "http://files.smashing.media/articles/designing-ai-recommendations-users-can-own/designing-ai-recommendations-users-can-own.jpg",
+      "source": "Articles on Smashing Magazine — For Web Designers And Developers",
+      "link": "https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/",
+      "pubDate": "Tue, 22 Dec 2026 13:00:00 GMT"
+    },
+    {
+      "headline": "Navya Nanda Graduates from IIM Ahmedabad",
+      "background": "This is a celebrity lifestyle and education news item about Navya Naveli Nanda, granddaughter of Amitabh Bachchan, completing an MBA program.",
+      "keyFindings": [
+        "Navya Naveli Nanda completed her MBA at IIM Ahmedabad",
+        "Her mother Shweta Bachchan publicly congratulated her on social media"
+      ],
+      "implications": "Not relevant to UX, product, or technology practice. No actionable insight for this audience.",
       "tags": [
         "Off-topic"
       ],
@@ -127,17 +132,18 @@
       "category": "Industry news",
       "publishedWindow": "today",
       "image": null,
-      "source": "IndexBox",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZkIxdjRvRXItZ3dZYlJYOFZyS3czSmNPTlE5dkFVSV9uM2Ryc2ViVmJuNFJ1azlxcXBWWGVwRnoxUnpmelllZDR0OGRpTTFWajJzTG9yT0FraUpCTWNMNnhhbGplTXI4d1B5S3VWc3dJQjdBWVR4T3dxV2k5QzlCUTRHMlFKNW05elpVNUNYWjRNMHNDY1VDX0pWTkFobHNDdnZqNnI2VDZTRXB3YXoyS3otaUxWczVtX3JlLUt0UQ?oc=5",
-      "pubDate": "Mon, 21 Dec 2026 19:07:06 GMT"
+      "source": "Education Times",
+      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQMW9NYTRCRUpWSlVYVzV5OXU5LUgtdksyM1c1X1B3ODItTEdiV19OVll3bVJsWHJEMG95Rm9ZOExRQVF2cG9VWE5pd3hDaF91SnJneE1MNlVYcFdpVHEwUV9zblR2NDVFUGFlaXV3Q2UybDNRLW5VSWdsbU1TdkVPaTRieG1GLXJhenlsbXdwdWtNOUs1TmxuNmh5Sjc2d3NESkZsMDFxSDFqOW9LcGFmdXZjREd6ZzllY2l1UWZfMkpHc3YyYjRnZm8tQnJHTkpMR3k0WkZOM05NeTJQQ28zR01MeUVhZ3J6aXJPaUFmLU1DMEZSWW9UZWZ3anRLbGNJQjA4UFYza2tfMjlINFZreXlPSkcwVHUx0gGeAkFVX3lxTE9qem5FdE1qRmNJbk5XNWNXNVIzVy0zc19DWlJpSzBPVldYdEtqSWNhVGNkd0pNdE1sT2NES05NV3dBME9JT3IwQmczTDVsbldMZkZlVWZ0UmVGclhZbjZxV3AzNmV6WXV5QzNzTkZiTWp4TTFiTU9SemZEUi1ibXRQckUza0pDVmFpWlFHZGNHX3R2VXFjMzJkS3ZXRC14cTdqc1VzNWNfbHNzZVBwd1MwMV9Nb3NlT0ZTaHRCNnRRMmdBU1FtbFk1WmdHUE9jVjk3MUJmVTVLWHJOOWctZUdtdlAtN21QZlk1cWowTUE5WWxGRko2amQ5UW9TbEZyYkJZWjVad1djOXg0ZU9Cdk94TERkQWxidHVVREU4dHc?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 12:23:00 GMT"
     },
     {
-      "headline": "Irrelevant to this digest — campus mentorship event",
-      "background": "A Whitman College announcement about visiting mentors for a human-centered design program returning to campus. Institutional news with no transferable findings.",
+      "headline": "Tata Elxsi Named Finalist at CDN People Awards 2026",
+      "background": "This is a corporate press release announcing an award nomination for Tata Elxsi in two unspecified categories at an HR-focused awards program.",
       "keyFindings": [
-        "No applicable findings for a UX/product/tech audience"
+        "Tata Elxsi was named a finalist in two categories at the CDN People Awards 2026",
+        "No specific design, product, or technology criteria are described in the snippet"
       ],
-      "implications": "No implications for this readership.",
+      "implications": "No substantive UX or product insight. This is vendor PR content and not relevant to practitioners.",
       "tags": [
         "Off-topic"
       ],
@@ -146,17 +152,18 @@
       "category": "Industry news",
       "publishedWindow": "today",
       "image": null,
-      "source": "Whitman College",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNGFxN3pmaFlIa1gyREJOTy1qWUtudVVWWVozZUVhQmtzX3lrQkthbzQ5WnN0RWh1ak1YejJwY21LTGl6MzRjZGpnOVBKOTVFTGFETlRZTHdEVDNOU0tua1RvNXc5NXhKVFFHekZMbXJuUVp1YzgtaWMwZ01BamdDOXhwNXREZ2RZdlZVQ3oxOXZLclpWWjJjQkJiSQ?oc=5",
-      "pubDate": "Mon, 21 Dec 2026 16:36:52 GMT"
+      "source": "Tata Elxsi",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRW9XV0NBb2U3UXJoOWN3Yy05eHluejl2cDY4VF9HaE1icTVOVmJweWhTaEFDZ1Y1bmNqVUtXMWVNN1hMc1lVUVJub2YycDVaZFhhWi00b1J0NjZ3OURhVEdQVURmc0dHeFRCbmpKTWZvWXRGQ3JpX0ZSZHlUemlfUDNYeTlQUThmS0dFY3AtNER0Y0VtekQ5b3pJOWw0Ym1mTHgweU9WTHpiVU05SmpIMkZOM24zNzdEX2c?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 10:00:42 GMT"
     },
     {
-      "headline": "Irrelevant to this digest — CES partnership announcement",
-      "background": "A press release about a strategic collaboration between Ottawa Infotainment and Star ahead of CES 2027, with no substantive UX or product design content.",
+      "headline": "Top MVP Development Companies in India for 2027",
+      "background": "Listicle-style vendor roundups are common in tech media and typically serve lead-generation purposes rather than editorial analysis. This piece ranks Indian MVP development firms.",
       "keyFindings": [
-        "No applicable findings for a UX/product/tech audience"
+        "The piece lists ten MVP development companies operating in India as of 2027",
+        "No evaluation methodology or ranking criteria are described in the available snippet"
       ],
-      "implications": "No implications for this readership.",
+      "implications": "No original research or design insight. Useful only if actively sourcing MVP development vendors in India, and even then requires independent vetting of criteria.",
       "tags": [
         "Off-topic"
       ],
@@ -165,17 +172,41 @@
       "category": "Industry news",
       "publishedWindow": "today",
       "image": null,
-      "source": "The Detroit News",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdVJQNXBlRXVTZE41RUZVLTZ5ckY0TUFrdmR6ek9BRkVLc0FkSXE2cWQ5b0I3SS1vTTVFQVJvZGlfSGQ1VjVGeVh1bnFZYUdaVWtMLVpfWURfR1d6N2ZqVUoyd09XdFE5M1dVeUY2X1ozbHhmdHp1ZjFSUWJYM2g3VXdhQnVHT1N4blJoSVItd01yZnBzSlNyaU9CclZrSkdoU1VGYTRRTkpFSzJYZC1LZ0FkdjQyN2d4Vlp0ZjdUYkt3TXJfa1lJS0xnZUd5TFpu?oc=5",
-      "pubDate": "Mon, 21 Dec 2026 16:07:16 GMT"
+      "source": "Inventiva",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbFphTnRJam1FMnpSOExqSzZHZ3BsdWZ5LV9uSmZjendQWm9VdHpqZ3VrNjFIMW8tWk5CdC1CLUJQUzkxcDh2Sk9zTlBZQjN5TnF3U25famM4aEhBQVdvY1hPQ3JMTXJCODFXNTdVTElVNGc1MEZaaFpVOFhKczNoU1FVU0oyQUtTU2VTQktvM0l3V25q?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 08:16:10 GMT"
     },
     {
-      "headline": "Irrelevant to this digest — viral internet content list",
-      "background": "A Bored Panda listicle of humorous internet moments with no relevance to UX, product, or technology practice.",
+      "headline": "EV Interfaces Introduce New UX Tradeoffs Over ICE Vehicles",
+      "background": "As automotive OEMs shift from internal combustion engine (ICE) vehicles to battery electric vehicles (BEVs), the UI and UX paradigms change substantially — touch-heavy interfaces, regenerative braking feedback, and range anxiety flows create new design challenges that don't exist in legacy vehicle UX.",
       "keyFindings": [
-        "No applicable findings for a UX/product/tech audience"
+        "The piece frames the ICE-to-BEV transition as a product development math problem involving UX quality, UI design, and quality-of-life tradeoffs",
+        "Touch and screen-centric BEV interfaces are contrasted with the tactile, physical controls typical in ICE vehicles",
+        "Quality-of-life factors like charging experience and range feedback are identified as key UX differentiators in the BEV space"
       ],
-      "implications": "No implications for this readership.",
+      "implications": "Relevant for designers working in automotive or adjacent hardware-software product contexts. The shift away from physical controls in BEVs is a live debate with real usability consequences — especially for eyes-free interaction and driver safety.",
+      "tags": [
+        "Automotive UX",
+        "Hardware-Software Integration",
+        "Interface Design"
+      ],
+      "featured": false,
+      "type": "research",
+      "category": "Industry news",
+      "publishedWindow": "today",
+      "image": null,
+      "source": "CarAndBike",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbHJwTDR2THZ5TU1DTThpajJMWHdBdEJHMFE3S1ktMGFHMVhTSkxhbFJ6RjZrSDI1cGVJS2FMU3UxdGVobl9EdS1WTEEwZ1BxU25NaXR4WkY5VG9sZExwRDc4cnRVR01lYnpUeWt4Mlpadk5ibFlrLVVHVHVGRlJ3aHBuTVVaX1pKUTY3SWtyVHZMeHpmSTBMYTBVTGtuaC04bHpTLXZGMkc2SDNEUWw2OHRpWdIBuwFBVV95cUxOR0Q0UzJOdlJGMkI3Y1FlLVJYU1hyeFpmX09LcE0wZUpSWUF4TE1fSjZCLTl5RkplT2ZwbzZnVjFQMDFVU2htcmNjR19taG1RdzFGLWdfMk9qVFdGRXNTYUk1N3QwMl9YVmJuUmpGdHJDeE5VVmJzS0o0Slkxd21YZkVIUml2NlNubGtqaDRsYl9EVk0xX2NtT0FhazlPMENkY05VclRHT0wyUDZXZF9qUGQ3bEZUTTNyd0Y0?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 08:15:03 GMT"
+    },
+    {
+      "headline": "Eleven SaaS Development Firms for US-Based Software Projects",
+      "background": "Vendor listicles targeting buyers of outsourced software development are common filler content in tech media, often produced for SEO and lead generation rather than editorial value.",
+      "keyFindings": [
+        "The piece lists eleven SaaS development companies positioned for US client engagements",
+        "No evaluation methodology, pricing data, or comparative criteria are described in the snippet"
+      ],
+      "implications": "No original UX or product insight. Only relevant if actively sourcing a SaaS development partner, and independent due diligence would be required regardless.",
       "tags": [
         "Off-topic"
       ],
@@ -184,32 +215,9 @@
       "category": "Industry news",
       "publishedWindow": "today",
       "image": null,
-      "source": "Bored Panda",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9YS2dQOTVxVXRLQkZtXzVwR2dGZzR6d0lCRjhDX01IaHVIOFdYZk1VR3QtSnNiLXRGSDJKMllHZndETmhiRkNza2o1bXhQbVlzcThzWVFDbUNXWWNFQlNYTDkxQkFjSS1EcVVj?oc=5",
-      "pubDate": "Mon, 21 Dec 2026 15:38:57 GMT"
-    },
-    {
-      "headline": "iMotions adds webcam eye tracking to its lab research platform",
-      "background": "Eye tracking has historically required expensive dedicated hardware, limiting access for smaller UX research teams. Webcam-based alternatives have existed but been treated as lower-fidelity consumer tools rather than lab-grade instruments.",
-      "keyFindings": [
-        "iMotions Lab now supports webcam-based eye tracking, removing the need for dedicated infrared eye-tracking hardware for desktop research sessions",
-        "The feature is integrated into iMotions' existing multimodal research platform, meaning gaze data can be combined with other biometric signals in the same session",
-        "No independent accuracy benchmarks against hardware eye trackers are cited in the announcement"
-      ],
-      "implications": "Worth evaluating for research teams priced out of hardware eye-tracking setups — but validate accuracy against your specific use case before treating webcam gaze data as equivalent to dedicated tracker output. Best suited for exploratory or directional studies rather than precision fixation analysis.",
-      "tags": [
-        "User Research",
-        "Eye Tracking",
-        "Research Tools"
-      ],
-      "featured": false,
-      "type": "research",
-      "category": "Industry news",
-      "publishedWindow": "today",
-      "image": null,
-      "source": "USA Today",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSGkyMlBtWjFRTlFzZmlQanJCQ2ZLZ2thT2NHVDhWZjlJSEJxVXdVZ0IycXE5NE5MZUYzSkxBNlpkd2NOSVRTLTR3MTNQU0ZIYlZKTHBtM0pVaVNaVlJnXzV6Wmt4M1BPUXE3Z0pnc3Qzbk5lZHVmUVlSQmRlV2gzMzZ3UURpcFIwQnVLYXd5UElTMXZ2bG55cjZ6aFlPS25zSnRlM0xsTFhZNTBOWnJUZWQ2WHNTXzZWaVNmbzBRRldBRDA?oc=5",
-      "pubDate": "Mon, 21 Dec 2026 14:24:04 GMT"
+      "source": "WhaTech",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWjZtUWlxWHROOUpxNmlLS1Q2YjRHSkV2MWdTUW44Z015OG5VNFFMVU9DaVFLSXNtNGtvOFNPZDQ0ZHk4ZnhyRkdhUG5tZHVfdHNSQ1lZRHM4b0IyNHJTb0JUb0tpWlp0NXNMNUhxY3NyOE0tMXkyaXZ6Rnd3WUxxb1laZWRnM3dUTWlxdGI0RHRxRl9Dajc3c0pqcVhteFFpbTNoSFNkRmM0WTJ0SkU1YkItU1VUeWd5MUNiZTVGbWXSAcABQVVfeXFMTVo2bVFpcVh0TjlKcTZpS0tUNmI0R0pFdjFnU1FuOGdNeThuVTRRTFVPQ2lRS0lzbTRrbzhTT2Q0NGR5OGZ4ckZHYVBubWR1X3RzUkNZWURzOG9CMjRyU29CVG9LaVpadDVzTDVIcWNzcjhNLTF5Mml2ekZ3d1lMcW9ZWmVkZzN3VE1pcXRiNER0cUZfQ2o3N3NKanFYbXhRaW0zaEhTZEZjNFkydEpFNWJCLVNVVHlneTFDYmU1Rm1l?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 07:48:45 GMT"
     }
   ]
 }
