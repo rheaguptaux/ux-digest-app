@@ -1,223 +1,231 @@
 {
-  "generatedAt": "2026-12-22T18:50:51.222Z",
+  "generatedAt": "2026-12-23T18:44:35.822Z",
   "items": [
     {
-      "headline": "Corporate Learning Platforms Are Broken by Design",
-      "background": "Enterprise learning platforms have ballooned in course libraries while failing to drive actual employee engagement or completion. This piece reflects on why the standard LMS model — massive catalogs, mandatory modules, blunt progress tracking — produces disengagement rather than development.",
+      "headline": "UX Design Job Market Outlook for 2027",
+      "background": "The UX job market has undergone significant contraction since 2022, with layoffs at major tech companies and growing uncertainty about how AI tools will reshape the role. Practitioners and job seekers are actively trying to gauge where demand is heading.",
       "keyFindings": [
-        "A catalog of 4,000 courses with a progress bar stuck at 0% is cited as a typical employee experience",
-        "Mandatory incomplete modules resurface repeatedly, creating guilt loops rather than motivation",
-        "The current platform model optimizes for content volume over learner outcome"
+        "Snippet provides no substantive data, findings, or projections — full content is paywalled or truncated on Medium",
+        "No specific hiring trends, salary data, or role-type breakdowns are available from this entry",
+        "Cannot verify claims or methodology without access to the full article"
       ],
-      "implications": "For product and UX teams building or buying internal learning tools, this is a reminder that more content and more tracking metrics are not the same as better learning design. Personalization and contextual relevance matter more than catalog depth.",
+      "implications": "No actionable insight can be extracted from this entry as published. Treat with caution until full content is accessible — job market predictions vary widely in rigor.",
       "tags": [
-        "Learning & Development",
-        "Enterprise UX",
-        "Information Architecture"
+        "Careers",
+        "Job Market",
+        "UX Roles"
+      ],
+      "featured": false,
+      "type": "opinion",
+      "category": "Product design",
+      "publishedWindow": "today",
+      "image": "https://cdn-images-1.medium.com/max/2600/1*SUCNvNl37UGxTIaOub1ZYw.png",
+      "source": "Product Design on Medium",
+      "link": "https://nurxmedov.medium.com/ux-design-job-market-2027-49634a20e266?source=rss------product_design-5",
+      "pubDate": "Wed, 23 Dec 2026 18:31:54 GMT"
+    },
+    {
+      "headline": "Rubik's Cube Lost Its Trademark — Here's the Design Rule Why",
+      "background": "Rubik's Brand Ltd. spent thirteen years in European courts trying to protect the Rubik's Cube's shape as a trademark. The case became a landmark test of whether a product's functional form can receive trademark protection.",
+      "keyFindings": [
+        "The EU Court of Justice ruled the cube's shape cannot be trademarked because its appearance is necessary to achieve a technical result — the rotation mechanism",
+        "The legal principle at stake: functional shapes are excluded from trademark protection to prevent one company from monopolizing a technical solution indefinitely",
+        "This 'technical result' doctrine is now a concrete boundary product and IP teams must design around when seeking trade dress protection"
+      ],
+      "implications": "If your product's distinctive shape or UI pattern is primarily functional rather than decorative, it likely cannot be trademarked — only patented, with a time limit. Designers seeking long-term brand protection need to build in non-functional distinctiveness intentionally.",
+      "tags": [
+        "IP & Trade Dress",
+        "Product Design",
+        "Brand Protection"
+      ],
+      "featured": true,
+      "type": "opinion",
+      "category": "Product design",
+      "publishedWindow": "today",
+      "image": "https://cdn-images-1.medium.com/max/2600/0*q1dsKo40Lz3eDksV",
+      "source": "Product Design on Medium",
+      "link": "https://blog.venturemagazine.net/everyone-knows-the-rubiks-cube-so-why-did-it-lose-its-trademark-4304c5fc9453?source=rss------product_design-5",
+      "pubDate": "Wed, 23 Dec 2026 18:14:31 GMT"
+    },
+    {
+      "headline": "Unrelated Humor Roundup — Not Relevant to This Digest",
+      "background": "This entry appears to be a viral content listicle from Bored Panda with no connection to UX, product design, or technology.",
+      "keyFindings": [
+        "Contains no UX, product, or tech content",
+        "Appears to have been included in the feed via a miscategorized or broad content scrape",
+        "No findings applicable to this audience"
+      ],
+      "implications": "No relevance to UX, product, or tech practice. Likely a feed ingestion error.",
+      "tags": [
+        "Off-Topic"
+      ],
+      "featured": false,
+      "type": "research",
+      "category": "Industry news",
+      "publishedWindow": "today",
+      "image": null,
+      "source": "Bored Panda",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1HczMxX3NlLS0wSExZdGpncThWZWhBNHExTzh2WkwxVFlaRFdENWd1dUt6aHZ3Zjh6X29JNzVHOWxyODJDLXNhVGZ3LUkzNUZ5S0hQdUMxbDA5VTZNd0JqU01ZSC13blh1?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 17:34:42 GMT"
+    },
+    {
+      "headline": "Why SaaS Dashboards Break on Mobile — and How to Fix Them",
+      "background": "Most SaaS products are designed desktop-first, and responsive CSS alone rarely makes complex data interfaces usable on small screens. Tables collapse unreadably, modals overflow viewports, and filters become inaccessible — a persistent gap between 'mobile responsive' and 'mobile usable.'",
+      "keyFindings": [
+        "Data tables require rethinking on mobile — approaches include horizontal scroll with sticky first columns, card-based row transformation, or progressive disclosure of columns based on priority",
+        "Modals and overlays frequently fail on mobile because they're sized and positioned relative to the desktop viewport; full-screen takeovers or bottom sheets are more reliable patterns",
+        "Filter and form interactions need touch-target sizing of at least 44x44px and should avoid hover-dependent UI patterns entirely on mobile"
+      ],
+      "implications": "Teams shipping SaaS products should audit mobile flows specifically against task completion — not just visual rendering. Responsive design is a layout strategy, not a UX strategy; the two require separate attention.",
+      "tags": [
+        "Mobile UX",
+        "SaaS",
+        "Dashboard Design"
+      ],
+      "featured": true,
+      "type": "opinion",
+      "category": "Research",
+      "publishedWindow": "today",
+      "image": "https://cdn-images-1.medium.com/max/2600/1*3FSnvsQaASSj6k-id7lnCQ.png",
+      "source": "UX Research on Medium",
+      "link": "https://medium.com/@taqwahagency/saas-mobile-web-ux-why-your-responsive-product-breaks-the-moment-someone-opens-it-on-a-phone-b701c996e521?source=rss------ux_research-5",
+      "pubDate": "Wed, 23 Dec 2026 17:33:13 GMT"
+    },
+    {
+      "headline": "Five Micro-Interactions That Make Buttons Feel Polished",
+      "background": "Button design is often treated as solved — a shape, a label, a color. But there's growing practitioner interest in the tactile and behavioral qualities of interactive elements, particularly as design systems mature and teams look for differentiation at the detail level.",
+      "keyFindings": [
+        "Snippet is too thin to extract specific button techniques or interaction patterns from this entry",
+        "The piece is framed around feel over function, suggesting focus on animation, feedback states, or haptic-adjacent visual response",
+        "No concrete implementation details are available without reading the full Medium post"
+      ],
+      "implications": "Potentially useful for teams refining design system components, but no specific techniques can be verified from this snippet alone. Worth reading in full if you're working on interaction polish.",
+      "tags": [
+        "Interaction Design",
+        "Design Systems",
+        "Micro-interactions"
       ],
       "featured": false,
       "type": "opinion",
       "category": "UX",
       "publishedWindow": "today",
-      "image": "https://cdn-images-1.medium.com/max/2276/1*YVxhaj5fcbLqyWOMjpZDfg.png",
+      "image": "https://cdn-images-1.medium.com/max/1600/1*zdHHhoHkj3Ro3OPVmC0XTw.jpeg",
       "source": "UX on Medium",
-      "link": "https://medium.com/@themathsmaster/the-next-generation-of-learning-platforms-will-look-different-fa1061f55d66?source=rss------ux-5",
-      "pubDate": "Tue, 22 Dec 2026 18:31:01 GMT"
+      "link": "https://medium.com/@amishsharma2005/5-buttons-that-feel-better-than-they-need-to-fc9390848187?source=rss------ux-5",
+      "pubDate": "Wed, 23 Dec 2026 17:01:27 GMT"
     },
     {
-      "headline": "Truly Personalized Learning May Arrive by 2027",
-      "background": "Personalization in edtech has long been promised but rarely delivered beyond surface-level recommendations. This piece argues that by 2027, learning platforms will adapt to individuals the way a skilled human service provider does — reading context, not just history.",
+      "headline": "How Integra Magna Balances AI Automation With Human UX Judgment",
+      "background": "As AI gets embedded into more product workflows, design and product teams are grappling with where human oversight is essential versus where automation is safe to scale. This piece profiles Integra Magna's approach as a case study.",
       "keyFindings": [
-        "The piece uses a barista analogy to describe adaptive systems that respond to present context, not just past behavior",
-        "The 2027 timeline is tied to maturation of AI inference capabilities applied to learning systems",
-        "Current personalization is characterized as reactive; the next generation is framed as anticipatory"
+        "Snippet provides no specific methodology, metrics, or design decisions — it is essentially a headline reprint",
+        "Cannot determine whether the piece contains original research, an interview, or opinion without full access",
+        "No verifiable claims about AI-human balance frameworks are extractable from this entry"
       ],
-      "implications": "UX and product designers working in edtech or L&D should start stress-testing whether their personalization logic accounts for real-time context signals — not just completion history. The gap between today's recommendation engines and genuinely adaptive systems is still large.",
+      "implications": "No concrete takeaways available from this snippet. If the full piece contains specific workflow or governance details, it may be worth reading for teams building AI-assisted design or product operations.",
       "tags": [
-        "Personalization",
-        "EdTech",
-        "AI tools"
+        "AI Tools",
+        "Design Operations",
+        "Human-AI Interaction"
       ],
       "featured": false,
-      "type": "opinion",
-      "category": "Product design",
+      "type": "research",
+      "category": "Industry news",
       "publishedWindow": "today",
-      "image": "https://cdn-images-1.medium.com/max/2278/1*Ble-KNst9FHtxXW4VfYFFw.png",
-      "source": "Product Design on Medium",
-      "link": "https://medium.com/@theworkingprepper/2027-is-the-year-learning-becomes-truly-personal-a2f89765657a?source=rss------product_design-5",
-      "pubDate": "Tue, 22 Dec 2026 18:31:01 GMT"
+      "image": null,
+      "source": "Roastbrief US",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNWM2WnhkZmdBcThJRUFwVHRJOWFxMkwtMGhXSmFxcGkzNTg4RkZTYzdQSWRqQUNaZkQ5NF9wdHNYVDZHYzhUWUVyYmRaZ3RFLURmVUpIQVgtTmZ6WjRyd0RQR0ZSUDNGZHZ3X05WWkdrMzRNSDNjOEFkTk41d09rUFpBM0xCWmJOZkRxM0dyTU1jSk1fXzNfNmhNN3hrQQ?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 16:56:41 GMT"
     },
     {
-      "headline": "PWA Design Decisions Should Vary by Industry and Context",
-      "background": "Progressive Web Apps are often treated as a single design pattern, but connectivity constraints, customer journeys, and regulatory environments differ sharply across sectors. This piece argues that a one-size-fits-all PWA approach produces suboptimal experiences.",
+      "headline": "Three Psychological Principles Behind Effective Thumbnails",
+      "background": "Thumbnail design has become a studied discipline among content creators and media product teams, with click-through rate used as a direct performance signal. Understanding what drives visual attention at small sizes has implications beyond YouTube — including cards, previews, and feed-based UI.",
       "keyFindings": [
-        "Industry-specific connectivity challenges — such as retail offline scenarios or healthcare compliance requirements — should directly shape PWA architecture decisions",
-        "Customer journey mapping is presented as a prerequisite to PWA feature prioritization, not an afterthought",
-        "The piece distinguishes between web-first design philosophy and simply porting a native app experience to the browser"
+        "Snippet provides no detail on which psychological principles are covered or what evidence supports them",
+        "Published by The Publish Press, a creator-economy newsletter — framing is likely aimed at content producers, not UX practitioners",
+        "No specific design guidelines or research citations are available from this entry"
       ],
-      "implications": "If you're designing or speccing a PWA for a specific vertical, map the connectivity edge cases and journey breakpoints before committing to a feature set. Generic PWA templates tend to fail at the edges that matter most to real users in that industry.",
+      "implications": "May be relevant for teams designing content card or feed components, but the creator-economy framing means findings may not transfer directly to product UI contexts without validation.",
       "tags": [
-        "PWA",
-        "Mobile Design",
-        "Industry-specific Design"
+        "Visual Design",
+        "Content Strategy",
+        "Attention & Perception"
       ],
       "featured": false,
-      "type": "opinion",
-      "category": "Product design",
+      "type": "research",
+      "category": "Industry news",
       "publishedWindow": "today",
-      "image": "https://cdn-images-1.medium.com/max/1672/1*eSApV17hv9H3gm6uOUBH6w.png",
-      "source": "Product Design on Medium",
-      "link": "https://medium.com/@graphicdigits/progressive-web-app-design-for-different-industries-building-better-web-first-experiences-dd9928183633?source=rss------product_design-5",
-      "pubDate": "Tue, 22 Dec 2026 17:54:55 GMT"
+      "image": null,
+      "source": "The Publish Press",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1kOFRyeE9xU3o2d05BUDhQYVdJUUk5UlRPdVlXZjZ1UE9FODlNODBkX2JFcVcwYzAtaUpyX0pTcU8xN093bk5tVmFPNHBJdFJyWjFlRXRlclpjR1B4YktoOS10cS1WTTI2WW42WTRKQ25XZ3Zr?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 15:57:45 GMT"
     },
     {
-      "headline": "The Kano Model Explained Through a Cooking Oil Bottle",
-      "background": "The Kano Model is a staple of product strategy education but is often taught abstractly, leaving practitioners unsure how to apply it to everyday design decisions. This piece uses a physical consumer product to ground the framework concretely.",
+      "headline": "Local Business Launch — Not Relevant to This Digest",
+      "background": "This entry covers a new company founded by brothers from Loughgiel, as reported by a local Northern Ireland news outlet.",
       "keyFindings": [
-        "The cooking oil bottle example is used to distinguish between basic expectations (threshold attributes), performance features, and delighters in a tangible, non-digital context",
-        "Noriaki Kano developed the model in the 1980s to categorize how different product features map to customer satisfaction",
-        "The piece demonstrates that must-be qualities become invisible when present but cause strong dissatisfaction when absent"
+        "No UX, product design, or technology content",
+        "Appears to be a feed ingestion error from a local news source",
+        "No findings applicable to this audience"
       ],
-      "implications": "Useful as a teaching reference or onboarding material for junior product and UX practitioners who struggle to apply the Kano Model beyond abstract definitions. The physical product framing makes threshold vs. delight distinctions easier to internalize.",
+      "implications": "No relevance to UX, product, or tech practice. Should be filtered from this feed.",
       "tags": [
+        "Off-Topic"
+      ],
+      "featured": false,
+      "type": "research",
+      "category": "Industry news",
+      "publishedWindow": "today",
+      "image": null,
+      "source": "www.colerainenow.co.uk",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOd0h0bFBiWF9QZnhEUFFPYk5nSGtVT2pOZ0Nwb2tJN2g4WldycDhocjdKdWVGaDFQOThZOGxuUzVWckpIcjRjWmwwQkdYaFpJVGo0QTJQQkVtM0dxX01hZ25vbEFpYnM5Yl9LdVNpLXhGUzNyYmJ4S292SWNPa2w5WllpRVcyWFE?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 10:43:00 GMT"
+    },
+    {
+      "headline": "Tencent's Ardot Design Tool Gains Layered Editing and Code Export",
+      "background": "Tencent's internal design toolchain has been relatively opaque to Western practitioners, but Ardot has been gaining attention as a Figma-adjacent tool with tighter developer handoff integration. This update adds capabilities that close the gap with industry-standard tools.",
+      "keyFindings": [
+        "The WorkBuddy integration now supports layered editing, allowing multiple collaborators to work on component layers without full file conflicts",
+        "Code export has been added, enabling direct handoff of design specs to developers — a workflow previously requiring third-party plugins or manual annotation",
+        "These features position Ardot more directly against Figma and Sketch in enterprise design-to-dev workflows, particularly within Tencent's ecosystem"
+      ],
+      "implications": "Primarily relevant to teams operating within Tencent's product ecosystem or evaluating Chinese enterprise design tooling. The layered editing model is worth watching as a pattern — it addresses a known pain point in multi-designer Figma workflows.",
+      "tags": [
+        "Design Tools",
+        "Design-to-Dev Handoff",
+        "Collaboration"
+      ],
+      "featured": false,
+      "type": "research",
+      "category": "Industry news",
+      "publishedWindow": "today",
+      "image": null,
+      "source": "Pandaily",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUHJVRGRvdzlkVThHU3NDNWUtWHdnOEhBMVcyWUhkVGdnZjZaU00tSFgyZ3ItbjRnMWp6UGl2LU9WQ0M5LUhOR3JIU2NVX2VBOWZ5STQ3Uld6V0JhT2llanJ3TEx1al9vY1ZRUWhRdGR0Q0RtYWEtNVliWmM4X1ljZ3FJZ3ZYX0xKR0MwQ3VoNDU?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 01:54:13 GMT"
+    },
+    {
+      "headline": "Enterprise Consulting Lessons for Building Products Users Actually Want",
+      "background": "Enterprise product teams often struggle to reconcile stakeholder-driven roadmaps with genuine user needs — a tension that consulting engagements tend to surface quickly. This piece draws on enterprise consulting experience to offer product-building principles.",
+      "keyFindings": [
+        "Snippet and title provide no specific frameworks, case examples, or data points extractable without reading the full article",
+        "Published on DataDrivenInvestor, suggesting a business and product management audience rather than pure UX practitioners",
+        "Cannot verify whether findings are based on original research, anecdote, or synthesis without full access"
+      ],
+      "implications": "The enterprise consulting framing may offer relevant perspective for product managers and UX leads working in large organizations, but no specific techniques can be evaluated from this entry alone.",
+      "tags": [
+        "Enterprise UX",
         "Product Strategy",
-        "Kano Model",
-        "Frameworks"
-      ],
-      "featured": false,
-      "type": "opinion",
-      "category": "Product design",
-      "publishedWindow": "today",
-      "image": "https://cdn-images-1.medium.com/max/800/1*ACpKF-TFDPne7-3px_8gRA.png",
-      "source": "Product Design on Medium",
-      "link": "https://medium.com/@tapassarma/what-a-cooking-oil-bottle-taught-me-about-the-kano-model-3babe367d940?source=rss------product_design-5",
-      "pubDate": "Tue, 22 Dec 2026 17:54:11 GMT"
-    },
-    {
-      "headline": "A Five-Question Framework for Designing Trustworthy AI Recommendations",
-      "background": "As AI recommendation systems become embedded in consequential product decisions, there is growing recognition that surfacing a recommendation is not enough — users need enough context to evaluate and own that recommendation. Most current interfaces don't provide this.",
-      "keyFindings": [
-        "The diagnostic framework covers five dimensions: evidence, assumptions, impacts, controls, and rationales — each mapped to what users need to make an informed decision",
-        "The piece frames the core design problem as decision support, not just recommendation delivery",
-        "Giving users visibility into the assumptions behind a recommendation is identified as a critical and commonly missing interface element"
-      ],
-      "implications": "UX practitioners designing AI-powered features should audit existing recommendation interfaces against all five diagnostic dimensions — most will fail on assumptions and rationale transparency. This framework is especially relevant for high-stakes domains like health, finance, or hiring tools.",
-      "tags": [
-        "AI Design",
-        "Trust & Transparency",
-        "Decision Support"
-      ],
-      "featured": true,
-      "type": "research",
-      "category": "Design & dev",
-      "publishedWindow": "today",
-      "image": "http://files.smashing.media/articles/designing-ai-recommendations-users-can-own/designing-ai-recommendations-users-can-own.jpg",
-      "source": "Articles on Smashing Magazine — For Web Designers And Developers",
-      "link": "https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/",
-      "pubDate": "Tue, 22 Dec 2026 13:00:00 GMT"
-    },
-    {
-      "headline": "Navya Nanda Graduates from IIM Ahmedabad",
-      "background": "This is a celebrity lifestyle and education news item about Navya Naveli Nanda, granddaughter of Amitabh Bachchan, completing an MBA program.",
-      "keyFindings": [
-        "Navya Naveli Nanda completed her MBA at IIM Ahmedabad",
-        "Her mother Shweta Bachchan publicly congratulated her on social media"
-      ],
-      "implications": "Not relevant to UX, product, or technology practice. No actionable insight for this audience.",
-      "tags": [
-        "Off-topic"
+        "Stakeholder Management"
       ],
       "featured": false,
       "type": "research",
       "category": "Industry news",
       "publishedWindow": "today",
       "image": null,
-      "source": "Education Times",
-      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQMW9NYTRCRUpWSlVYVzV5OXU5LUgtdksyM1c1X1B3ODItTEdiV19OVll3bVJsWHJEMG95Rm9ZOExRQVF2cG9VWE5pd3hDaF91SnJneE1MNlVYcFdpVHEwUV9zblR2NDVFUGFlaXV3Q2UybDNRLW5VSWdsbU1TdkVPaTRieG1GLXJhenlsbXdwdWtNOUs1TmxuNmh5Sjc2d3NESkZsMDFxSDFqOW9LcGFmdXZjREd6ZzllY2l1UWZfMkpHc3YyYjRnZm8tQnJHTkpMR3k0WkZOM05NeTJQQ28zR01MeUVhZ3J6aXJPaUFmLU1DMEZSWW9UZWZ3anRLbGNJQjA4UFYza2tfMjlINFZreXlPSkcwVHUx0gGeAkFVX3lxTE9qem5FdE1qRmNJbk5XNWNXNVIzVy0zc19DWlJpSzBPVldYdEtqSWNhVGNkd0pNdE1sT2NES05NV3dBME9JT3IwQmczTDVsbldMZkZlVWZ0UmVGclhZbjZxV3AzNmV6WXV5QzNzTkZiTWp4TTFiTU9SemZEUi1ibXRQckUza0pDVmFpWlFHZGNHX3R2VXFjMzJkS3ZXRC14cTdqc1VzNWNfbHNzZVBwd1MwMV9Nb3NlT0ZTaHRCNnRRMmdBU1FtbFk1WmdHUE9jVjk3MUJmVTVLWHJOOWctZUdtdlAtN21QZlk1cWowTUE5WWxGRko2amQ5UW9TbEZyYkJZWjVad1djOXg0ZU9Cdk94TERkQWxidHVVREU4dHc?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 12:23:00 GMT"
-    },
-    {
-      "headline": "Tata Elxsi Named Finalist at CDN People Awards 2026",
-      "background": "This is a corporate press release announcing an award nomination for Tata Elxsi in two unspecified categories at an HR-focused awards program.",
-      "keyFindings": [
-        "Tata Elxsi was named a finalist in two categories at the CDN People Awards 2026",
-        "No specific design, product, or technology criteria are described in the snippet"
-      ],
-      "implications": "No substantive UX or product insight. This is vendor PR content and not relevant to practitioners.",
-      "tags": [
-        "Off-topic"
-      ],
-      "featured": false,
-      "type": "research",
-      "category": "Industry news",
-      "publishedWindow": "today",
-      "image": null,
-      "source": "Tata Elxsi",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRW9XV0NBb2U3UXJoOWN3Yy05eHluejl2cDY4VF9HaE1icTVOVmJweWhTaEFDZ1Y1bmNqVUtXMWVNN1hMc1lVUVJub2YycDVaZFhhWi00b1J0NjZ3OURhVEdQVURmc0dHeFRCbmpKTWZvWXRGQ3JpX0ZSZHlUemlfUDNYeTlQUThmS0dFY3AtNER0Y0VtekQ5b3pJOWw0Ym1mTHgweU9WTHpiVU05SmpIMkZOM24zNzdEX2c?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 10:00:42 GMT"
-    },
-    {
-      "headline": "Top MVP Development Companies in India for 2027",
-      "background": "Listicle-style vendor roundups are common in tech media and typically serve lead-generation purposes rather than editorial analysis. This piece ranks Indian MVP development firms.",
-      "keyFindings": [
-        "The piece lists ten MVP development companies operating in India as of 2027",
-        "No evaluation methodology or ranking criteria are described in the available snippet"
-      ],
-      "implications": "No original research or design insight. Useful only if actively sourcing MVP development vendors in India, and even then requires independent vetting of criteria.",
-      "tags": [
-        "Off-topic"
-      ],
-      "featured": false,
-      "type": "research",
-      "category": "Industry news",
-      "publishedWindow": "today",
-      "image": null,
-      "source": "Inventiva",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbFphTnRJam1FMnpSOExqSzZHZ3BsdWZ5LV9uSmZjendQWm9VdHpqZ3VrNjFIMW8tWk5CdC1CLUJQUzkxcDh2Sk9zTlBZQjN5TnF3U25famM4aEhBQVdvY1hPQ3JMTXJCODFXNTdVTElVNGc1MEZaaFpVOFhKczNoU1FVU0oyQUtTU2VTQktvM0l3V25q?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 08:16:10 GMT"
-    },
-    {
-      "headline": "EV Interfaces Introduce New UX Tradeoffs Over ICE Vehicles",
-      "background": "As automotive OEMs shift from internal combustion engine (ICE) vehicles to battery electric vehicles (BEVs), the UI and UX paradigms change substantially — touch-heavy interfaces, regenerative braking feedback, and range anxiety flows create new design challenges that don't exist in legacy vehicle UX.",
-      "keyFindings": [
-        "The piece frames the ICE-to-BEV transition as a product development math problem involving UX quality, UI design, and quality-of-life tradeoffs",
-        "Touch and screen-centric BEV interfaces are contrasted with the tactile, physical controls typical in ICE vehicles",
-        "Quality-of-life factors like charging experience and range feedback are identified as key UX differentiators in the BEV space"
-      ],
-      "implications": "Relevant for designers working in automotive or adjacent hardware-software product contexts. The shift away from physical controls in BEVs is a live debate with real usability consequences — especially for eyes-free interaction and driver safety.",
-      "tags": [
-        "Automotive UX",
-        "Hardware-Software Integration",
-        "Interface Design"
-      ],
-      "featured": false,
-      "type": "research",
-      "category": "Industry news",
-      "publishedWindow": "today",
-      "image": null,
-      "source": "CarAndBike",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbHJwTDR2THZ5TU1DTThpajJMWHdBdEJHMFE3S1ktMGFHMVhTSkxhbFJ6RjZrSDI1cGVJS2FMU3UxdGVobl9EdS1WTEEwZ1BxU25NaXR4WkY5VG9sZExwRDc4cnRVR01lYnpUeWt4Mlpadk5ibFlrLVVHVHVGRlJ3aHBuTVVaX1pKUTY3SWtyVHZMeHpmSTBMYTBVTGtuaC04bHpTLXZGMkc2SDNEUWw2OHRpWdIBuwFBVV95cUxOR0Q0UzJOdlJGMkI3Y1FlLVJYU1hyeFpmX09LcE0wZUpSWUF4TE1fSjZCLTl5RkplT2ZwbzZnVjFQMDFVU2htcmNjR19taG1RdzFGLWdfMk9qVFdGRXNTYUk1N3QwMl9YVmJuUmpGdHJDeE5VVmJzS0o0Slkxd21YZkVIUml2NlNubGtqaDRsYl9EVk0xX2NtT0FhazlPMENkY05VclRHT0wyUDZXZF9qUGQ3bEZUTTNyd0Y0?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 08:15:03 GMT"
-    },
-    {
-      "headline": "Eleven SaaS Development Firms for US-Based Software Projects",
-      "background": "Vendor listicles targeting buyers of outsourced software development are common filler content in tech media, often produced for SEO and lead generation rather than editorial value.",
-      "keyFindings": [
-        "The piece lists eleven SaaS development companies positioned for US client engagements",
-        "No evaluation methodology, pricing data, or comparative criteria are described in the snippet"
-      ],
-      "implications": "No original UX or product insight. Only relevant if actively sourcing a SaaS development partner, and independent due diligence would be required regardless.",
-      "tags": [
-        "Off-topic"
-      ],
-      "featured": false,
-      "type": "research",
-      "category": "Industry news",
-      "publishedWindow": "today",
-      "image": null,
-      "source": "WhaTech",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWjZtUWlxWHROOUpxNmlLS1Q2YjRHSkV2MWdTUW44Z015OG5VNFFMVU9DaVFLSXNtNGtvOFNPZDQ0ZHk4ZnhyRkdhUG5tZHVfdHNSQ1lZRHM4b0IyNHJTb0JUb0tpWlp0NXNMNUhxY3NyOE0tMXkyaXZ6Rnd3WUxxb1laZWRnM3dUTWlxdGI0RHRxRl9Dajc3c0pqcVhteFFpbTNoSFNkRmM0WTJ0SkU1YkItU1VUeWd5MUNiZTVGbWXSAcABQVVfeXFMTVo2bVFpcVh0TjlKcTZpS0tUNmI0R0pFdjFnU1FuOGdNeThuVTRRTFVPQ2lRS0lzbTRrbzhTT2Q0NGR5OGZ4ckZHYVBubWR1X3RzUkNZWURzOG9CMjRyU29CVG9LaVpadDVzTDVIcWNzcjhNLTF5Mml2ekZ3d1lMcW9ZWmVkZzN3VE1pcXRiNER0cUZfQ2o3N3NKanFYbXhRaW0zaEhTZEZjNFkydEpFNWJCLVNVVHlneTFDYmU1Rm1l?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 07:48:45 GMT"
+      "source": "DataDrivenInvestor",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNaDQ1WlRMWVUtTDJSWTNTN1RZNE9jR0dOaV9RaElfS3FRQVY1S3NHVTJBdC1GUE0zQVJWY2NMQThYMGUxeTVJeWR6aXpjNFI4cld2XzkwUy1ielNSbktibXRMZ3hPY2pxc1hIaHFvUzd2QVdWRW92TEozbTB6WThTTXhB?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 01:24:45 GMT"
     }
   ]
 }
