@@ -1,233 +1,233 @@
 {
-  "generatedAt": "2026-12-24T18:23:00.289Z",
+  "generatedAt": "2026-12-25T18:24:36.053Z",
   "items": [
     {
-      "headline": "PR firms boosting brand visibility in 2026",
-      "background": "Brand visibility strategies have expanded beyond traditional media as digital channels fragment attention. This roundup identifies firms helping businesses navigate that landscape.",
+      "headline": "Color psychology basics for UI: what actually works",
+      "background": "Color choice in UI is often treated as aesthetic preference, but there's a body of research on how color associations affect user perception and behavior. Designers frequently default to brand palettes without considering functional emotional signals.",
       "keyFindings": [
-        "Lists 10 PR firms recognized for client visibility work in 2026",
-        "Focuses on brand strengthening as a measurable outcome",
-        "No methodological criteria for selection are provided in the snippet"
+        "Warm colors like red and orange tend to increase urgency and energy perception, making them common in CTAs and alerts",
+        "Cool blues and greens are consistently associated with trust and calm, which is why they dominate fintech and health apps",
+        "Color meaning is not universal — cultural context can invert associations, e.g. white signals mourning in several Asian cultures"
       ],
-      "implications": "Minimal relevance for UX/product practitioners. May be useful only if you're sourcing comms or PR support for a product launch, but vet selection criteria independently.",
+      "implications": "Useful as a foundational reference for junior designers or when justifying color decisions to stakeholders, but treat generalizations with caution — user testing with your specific audience will always outperform generic color psychology rules.",
       "tags": [
-        "Brand Strategy",
-        "PR",
-        "Marketing"
+        "Visual Design",
+        "Color Theory",
+        "UI Fundamentals"
       ],
       "featured": false,
-      "type": "research",
-      "category": "Industry news",
+      "type": "opinion",
+      "category": "Research",
       "publishedWindow": "today",
-      "image": null,
-      "source": "New Telegraph",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPc0cyLWwtY1ZaeFZrTGdGVVFUSGlrdks2TzVTVVpaLUlYbndKRVBOc0hDRUYwOWRwQVZKWmlIWW5BQVk4VURFRnZBeW1UWk9mUW5DYlZwcDlxTG5WUDZObER0Y3RXbGwyd1dDTm9tZnJtYjBvMTlLVlBGLWZfVmV2aTNIY3paQko5blVmeEdENjFyY08wbGctWjNHc1I2ajVYRC1fNVlicDl0amV5VjEwSm5fRQ?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 18:02:36 GMT"
+      "image": "https://cdn-images-1.medium.com/max/2600/1*b9SPHSXR8nKZMstxyaDgmQ.png",
+      "source": "UX Research on Medium",
+      "link": "https://medium.com/@kanishkumar5555/color-psychology-in-ui-design-how-to-choose-the-right-colors-85d43eca6143?source=rss------ux_research-5",
+      "pubDate": "Fri, 25 Dec 2026 17:41:55 GMT"
     },
     {
-      "headline": "How AI is actually changing the product design process",
-      "background": "AI tools are being layered onto existing design workflows, but there's little consensus on whether the fundamental process should change or just the tooling. Teams are navigating this without a clear framework.",
+      "headline": "AI tools are making product UIs look identical — here's why",
+      "background": "As AI-assisted design and development tools become standard, there's a growing concern that the efficiency gains come at the cost of visual and brand differentiation. Many teams are noticing their products converging on the same layouts, components, and aesthetics.",
       "keyFindings": [
-        "There is no single universal product design process — it varies by team, budget, and deadline",
-        "AI introduces pressure to revisit which steps still require human judgment",
-        "The piece argues process adaptation must be contextual, not prescriptive"
+        "AI design tools trained on dominant UI patterns systematically reinforce the most common visual conventions, compressing the range of outputs",
+        "Brand differentiation is increasingly happening at the interaction and content layer rather than the visual layer",
+        "Teams that feed AI tools generic briefs get generic results — specificity in prompts and constraints is a key differentiator"
       ],
-      "implications": "Useful for teams currently auditing their design process. Avoid adopting AI-augmented workflows wholesale — the article suggests the process should be tailored, not templated.",
+      "implications": "Product and design leads should audit whether their AI-assisted outputs are distinguishable from competitors, and invest in building brand-specific design tokens, component constraints, and prompt guidelines before scaling AI-assisted workflows.",
       "tags": [
         "AI tools",
-        "Design Process",
+        "Brand Design",
         "Product Design"
       ],
       "featured": true,
       "type": "opinion",
       "category": "Product design",
       "publishedWindow": "today",
-      "image": "https://cdn-images-1.medium.com/max/1600/1*6CcO-ckEOaa9YfHVge2jeQ.png",
+      "image": "https://cdn-images-1.medium.com/max/1536/1*IARS3LPuvFnYWIlIZVps4g.png",
       "source": "Product Design on Medium",
-      "link": "https://ramy-ali.medium.com/the-product-design-process-in-the-ai-era-7645a4404047?source=rss------product_design-5",
-      "pubDate": "Thu, 24 Dec 2026 17:12:13 GMT"
+      "link": "https://medium.com/@goodface_agency/ai-in-digital-product-design-how-to-avoid-the-generic-look-371010977ac2?source=rss------product_design-5",
+      "pubDate": "Fri, 25 Dec 2026 17:18:21 GMT"
     },
     {
-      "headline": "Thinking with AI changes how and what we create",
-      "background": "As AI becomes a cognitive collaborator rather than just a utility, designers and writers are questioning whether their ideas are still genuinely their own. This sits at the intersection of creative identity and tool dependency.",
+      "headline": "One founder built a study app to fix civil services prep",
+      "background": "EdTech products for competitive exam preparation in India are a crowded space, often criticized for replicating passive learning formats like video lectures and PDFs. Some builders are attempting to rethink the category from first principles.",
       "keyFindings": [
-        "The conditions in which ideas emerge are shaped by the tools we use to think",
-        "AI as a thinking partner may shift creative output in ways creators don't fully track",
-        "Raises the question of what kinds of creators AI-assisted workflows produce over time"
+        "MindClash is built specifically for UPSC civil services aspirants, a notoriously high-stakes, multi-year preparation process",
+        "The founder cites a gap between available content and active recall/practice tools as the core design motivation",
+        "The product is built by someone who went through the preparation process, positioning domain credibility as a design input"
       ],
-      "implications": "Worth sitting with if you work in creative or strategic roles. Consider auditing which parts of your ideation process are genuinely yours versus shaped by AI suggestion patterns.",
+      "implications": "Primarily relevant as a case study in domain-specific edtech product thinking. Limited broader applicability unless you work in exam prep or high-commitment learning products.",
       "tags": [
-        "AI tools",
-        "Creative Process",
-        "Design Ethics"
-      ],
-      "featured": false,
-      "type": "opinion",
-      "category": "UX",
-      "publishedWindow": "today",
-      "image": "https://cdn-images-1.medium.com/max/1536/1*c2d_zmZLF0G00YlWLWNWGw.png",
-      "source": "UX on Medium",
-      "link": "https://uxdesign.cc/what-happens-when-our-tools-start-thinking-with-us-f18eefa17e6c?source=rss------ux-5",
-      "pubDate": "Thu, 24 Dec 2026 16:51:26 GMT"
-    },
-    {
-      "headline": "Shopee redesign adds product comparison and FAQ features",
-      "background": "E-commerce UX frequently struggles with decision paralysis at the point of purchase. This student or practitioner case study tackles that by adding two specific features to Shopee's product pages.",
-      "keyFindings": [
-        "Proposed additions include a Compare Products feature and a Product FAQ section",
-        "Both features target the pre-purchase decision stage specifically",
-        "Case study is in Bahasa Indonesia, limiting accessibility for some readers"
-      ],
-      "implications": "The comparison and FAQ pattern is well-established on desktop e-commerce but underused in mobile-first apps like Shopee. Worth referencing if you're working on purchase-funnel friction in mobile commerce.",
-      "tags": [
-        "E-commerce",
-        "Mobile UX",
+        "EdTech",
+        "Product Development",
         "Case Study"
       ],
       "featured": false,
       "type": "opinion",
       "category": "UX",
       "publishedWindow": "today",
-      "image": "https://cdn-images-1.medium.com/max/2600/1*uOK4uKQkrSW-Djgk8BaD2A@2x.png",
+      "image": "https://cdn-images-1.medium.com/max/1200/1*05lw9zN6-Ljlr_hdcccp4Q.png",
       "source": "UX on Medium",
-      "link": "https://medium.com/@desi.herlaidah/ui-ux-case-study-redesign-shopee-1c19e656c72d?source=rss------ux-5",
-      "pubDate": "Thu, 24 Dec 2026 16:46:48 GMT"
+      "link": "https://medium.com/@anushyak0944/re-engineering-civil-services-preparation-why-i-built-mindclash-from-an-aspirants-desk-32d5f2426b3d?source=rss------ux-5",
+      "pubDate": "Fri, 25 Dec 2026 17:09:45 GMT"
     },
     {
-      "headline": "Holiday season users behave differently — here's what to do",
-      "background": "Product teams often treat their user base as behaviorally consistent year-round, but usage patterns shift significantly in late December due to new users, gifted devices, and changed routines.",
+      "headline": "AI code review UX should vary by risk level of the change",
+      "background": "AI coding assistants like GitHub Copilot generate a constant stream of suggested changes, and current review interfaces treat a one-line comment update the same as a logic change in a payment flow. There's growing discussion about whether the UX of accepting AI changes is appropriately calibrated to consequence.",
       "keyFindings": [
-        "Holiday data shows measurably different user behavior in late December compared to other periods",
-        "New and lapsed users spike during this window, changing the effective audience",
-        "The piece outlines six specific design actions product designers can take in response"
+        "The piece argues that low-risk changes (formatting, naming) should be accepted with minimal friction, while high-consequence changes should require deliberate confirmation steps",
+        "Current AI code review interfaces are largely consequence-blind, applying uniform acceptance patterns regardless of what the code actually does",
+        "Differential friction design — borrowed from safety-critical UI patterns — is proposed as a framework for AI code review tooling"
       ],
-      "implications": "Directly actionable for teams with consumer products. If your onboarding, notifications, or defaults are tuned for your core users, they may underserve the holiday influx — consider a time-bounded variant.",
+      "implications": "Directly actionable for teams building or configuring developer tooling. Also relevant for UX designers working on AI-assisted workflows in any domain: the principle of matching confirmation friction to consequence severity applies broadly beyond code.",
       "tags": [
-        "Seasonality",
-        "Onboarding",
-        "Behavioral Data"
+        "AI tools",
+        "Developer Tools",
+        "Friction Design"
       ],
       "featured": true,
       "type": "opinion",
-      "category": "UX",
+      "category": "Product design",
       "publishedWindow": "today",
-      "image": "https://cdn-images-1.medium.com/max/1600/1*QLLyF20ExM4Z6JrhSfBG6g.png",
-      "source": "UX on Medium",
-      "link": "https://medium.com/@cherkashyn.design/your-users-are-different-people-in-late-december-db7602fec5df?source=rss------ux-5",
-      "pubDate": "Thu, 24 Dec 2026 16:18:08 GMT"
+      "image": "https://cdn-images-1.medium.com/max/1600/1*ZEhwtgeQZ0VI71YbRtAWqw.png",
+      "source": "Product Design on Medium",
+      "link": "https://medium.com/@shantanubhonsle04/should-every-ai-generated-code-change-be-equally-easy-to-accept-bed554915520?source=rss------product_design-5",
+      "pubDate": "Fri, 25 Dec 2026 17:07:33 GMT"
     },
     {
-      "headline": "DD.NYC redesigns Match Group's corporate website",
-      "background": "Corporate websites for parent companies of consumer brands occupy an awkward middle ground — they serve investors, press, and job seekers rather than end users, and are frequently neglected.",
+      "headline": "Indian university now offers design education in 10 languages",
+      "background": "Design education globally has been dominated by English-language instruction, creating access barriers in multilingual countries like India where top design schools have historically served a narrow, urban, English-fluent demographic.",
       "keyFindings": [
-        "Design agency DD.NYC completed a new corporate site for Match Group, parent of Tinder",
-        "Project scope appears to be brand and corporate communications focused",
-        "No detail on design decisions or outcomes provided in available snippet"
+        "Anant National University is delivering design coursework in 10 Indian languages, expanding access beyond English-medium students",
+        "The initiative targets regions where design education has had low penetration due to language barriers",
+        "No detail is available in the snippet on whether assessments, mentorship, and industry placement support are also localized"
       ],
-      "implications": "Limited actionable content without more detail. Relevant only as a reference point if you're working on corporate or investor-facing site design for a multi-brand company.",
+      "implications": "Relevant context for teams thinking about inclusive design education pipelines and diversifying hiring pools in India. The long-term impact depends heavily on implementation quality, which the available snippet doesn't address.",
       "tags": [
-        "Web Design",
-        "Brand Identity",
-        "Agency Work"
+        "Design Education",
+        "Accessibility",
+        "India"
       ],
       "featured": false,
       "type": "research",
       "category": "Industry news",
       "publishedWindow": "today",
       "image": null,
-      "source": "StreetInsider",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPYWNKbm9YckE5Tl8yOWQ1SnVRTTIyWFpWRVhoRmJmc3R0a2xERnRiX2xab2lMQWFUaU53MDR0NmZLTmhQSTlneWJhZU55dDJvVmd2OWk3S2RNV2xCSDRTWGxtWU8yRG5pUTE5VUJRZUpRV2l0YVV3RjhCbUtITlZyWFg4cEk0dTBSZ05vTDkzd1F5WEVfQVpkZ044dWZOeVdDNmxpN0NDQmFvQ3FjMmtMYmNibEtxNUNSc1BnYkE5bG5nUVJkQzdnTXU5bHNDSjJ1?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 13:31:43 GMT"
+      "source": "The Tribune",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSG84SWl2cUNZQkhmdkYyUWV6X2U0eUJaVE9PTktqeXZocHVmRGV6QmpLeXFYdndCa3lIWll5cnpoOFAtNmlrVjR2UXZKNUotdU1KZ2dpekEtMHIxdlE3S2ZYd0RlYkJlaXdzQXR6R1hsOGZuYW40WmFTaXMwVE5oODc2YUhGOWVGVm5FVWQ4YS1tTHAzZU1JUk1kc3NEcVZ4UHRmZUJRbVZ6N0I5OFJ1bVJrRVFwaFhGblBqYUFqZk9Fa0gyZFJsbG91dmJSLTRBMzZlSllXY2TSAdgBQVVfeXFMT0hvOElpdnFDWUJIZnZGMlFlel9lNHlCWlRPT05Lanl2aHB1ZkRlekJqS3lxWHZ3Qmt5SFpZeXJ6aDhQLTZpa1Y0dlF2SjVKLXVNSmdnaXpBLTByMXZRN0tmWHdEZWJCZWl3c0F0ekdYbDhmbmFuNFphU2lzMFROaDg3NmFIRjllRlZuRVVkOGEtbUxwM2VNSVJNZHNzRHFWeFB0ZmVCUW1WejdCOThSdW1Sa0VRcGhYRm5QamFBamZPRWtIMmRSbGxvdXZiUi00QTM2ZUpZV2Nk?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 07:17:32 GMT"
     },
     {
-      "headline": "Ex-Google engineer left over unresolved AI concerns",
-      "background": "Departures from major AI labs citing ethical concerns have become a recurring pattern, raising questions about internal governance and what dissent looks like inside large tech organizations.",
+      "headline": "Beginner freelancing guide for Pakistan — limited UX relevance",
+      "background": "Freelancing guides targeting emerging markets are common, often aggregating general advice about platforms, rates, and self-marketing. This piece targets Pakistani readers entering freelance work by 2027.",
       "keyFindings": [
-        "The engineer spent 10 years at Google before leaving",
-        "Stated reason for departure was to better address personal concerns about AI",
-        "No specific concerns or subsequent work are detailed in the available snippet"
+        "Covers platform selection, pricing strategy, and skill development pathways for new freelancers in Pakistan",
+        "Primarily focused on general freelancing rather than UX or tech-specific roles",
+        "No novel findings — structured as an introductory overview"
       ],
-      "implications": "Thin on specifics from the snippet alone. May be worth reading in full if you're tracking AI ethics discourse or internal tech culture, but not immediately actionable for design or product work.",
+      "implications": "Not directly relevant to UX, product, or tech practice. May be of marginal interest to practitioners considering freelance transitions in South Asian markets.",
       "tags": [
-        "AI Ethics",
-        "Tech Culture",
-        "Google"
+        "Freelancing",
+        "Career"
       ],
       "featured": false,
       "type": "research",
       "category": "Industry news",
       "publishedWindow": "today",
       "image": null,
-      "source": "FlipItMoney",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVjdaSWkza280aTJPN0ZaWHp0TDhWMktzTHM4cENvcFRMVk14RDBwY1Q5T25nWFlxV3VrR1pKWEhGZVpWcTRZZjItLVJmZ01lMmhNNDRNYldqdGM5c0JwRzV2RVN2cWpRYjJ6aVBmODBuNGJRWXQ4S1VWcGt6TFU1OHpuQnpRTVVnMXhmUTE5YmFjUHk4Y3pZc05pckl1UQ?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 12:51:45 GMT"
+      "source": "Academia Mag",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4wMEpxeTNvWnl5VjRPYjc3N1NWVnU0V1lUeWRvSHVFUWVaYks4OG5JQnM0Vm8ycFcyZ05DT19ZbUF1U0ZtNC14Y19oRDc2Tmd4WWx4R2x0NmF1dGl4TWtxNDZBY0hHaDZCVnBOQVVObHd6Rk1reTRZNk9UQVpMZw?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 05:45:21 GMT"
     },
     {
-      "headline": "Local brothers launch business in three months",
-      "background": "A local interest story about two brothers from Loughgiel starting a business.",
+      "headline": "Arc heaters market forecast — not relevant to UX or tech",
+      "background": "This is an industrial market research report on arc heater equipment demand driven by aerospace and materials testing sectors through 2035.",
       "keyFindings": [
-        "Aaron and Donagh from Loughgiel launched a business within three months",
-        "Story is covered by a local Northern Ireland news outlet",
-        "No relevance to UX, product, or technology work is apparent"
+        "Covers industrial arc heater equipment, not software or digital products",
+        "Demand growth tied to aerospace testing infrastructure investment",
+        "No connection to UX, product design, or consumer technology"
       ],
-      "implications": "No relevant implications for UX or product practitioners. Not suitable for this digest.",
+      "implications": "No relevance to UX, product, or tech practice. This article appears to have been included in the feed in error.",
       "tags": [
-        "Small Business",
-        "Local News"
+        "Market Research",
+        "Aerospace"
       ],
       "featured": false,
       "type": "research",
       "category": "Industry news",
       "publishedWindow": "today",
       "image": null,
-      "source": "www.colerainenow.co.uk",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYnoxODRqQlBWamJzOEpJT004OUVaSEg3Y0ZtT2cxWkhyU1hPN3lqNk95cWRfT1JGZ1VMZUJWai1uVURWSHU3RG1SRm5lOE9WZkY5Y2JRNC0xV213dGlIR09nNVBLdlgteU9UNHdjVnJ2NGQ1V1dsY25GczdsdW1SSTR3YUJCVUE1VVRlZmF4TzQ1alRHaE85c2R5WnRhVjJ3bXY5Q3pqaEJTSHlRYTZNa0FFSy1YWVBOeDVJUUN3?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 10:25:00 GMT"
+      "source": "IndexBox",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNd2pQZWdabFY5ci1lbHhiM0tMcXJPaC0wR19SS081MUFPQUJUZUFyclhEcVkzTm9lSDBoN21wOXQ5a19OelEyX3dtRlcxYkhyMEdDSUExR1lFa3BTWGV3M2VoX2M4ZzdHUkExeUExNXBDQWJRVE4weHcxRGttbnNlWkgxX0lhUEhPWERibUZxMk9XRldtdDJkZ21HVy1qbnZlOE9vZzU4NldjNlRMdVVGSEloRnU2eklyZlkxRUkweHl3azA?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 23:06:15 GMT"
     },
     {
-      "headline": "Open-source AI design tool hits v2.0, gains GitHub traction",
-      "background": "Open-source alternatives to commercial AI design tools are gaining ground as teams look to avoid vendor lock-in and reduce licensing costs. A v2.0 release signals meaningful maturation of one such tool.",
+      "headline": "Anambra state launches second cohort of digital skills training",
+      "background": "African state governments have been investing in digital skills programs to address youth unemployment and build local tech capacity. Nigeria's Anambra state previously ran a first cohort of its Code Anambra program.",
       "keyFindings": [
-        "The tool reached a v2.0 update significant enough to drive a surge in GitHub activity",
-        "It is positioned specifically for UI/UX design workflows",
-        "Coverage appears on Blockchain News, suggesting possible Web3 or decentralized infrastructure ties worth investigating"
+        "Second cohort launch signals the program survived its pilot phase and is being scaled",
+        "Code Anambra targets digital literacy and coding skills for residents of Anambra State, Nigeria",
+        "No curriculum detail or first-cohort outcomes are available in the snippet to assess effectiveness"
       ],
-      "implications": "Worth tracking for teams evaluating open-source design tooling. Verify the GitHub repo directly for real adoption metrics — surge coverage can overstate momentum. The Blockchain News source warrants skepticism about framing.",
+      "implications": "Limited direct applicability to UX practitioners, but relevant context for teams working on digital inclusion, civic tech, or EdTech programs in West Africa.",
       "tags": [
-        "Open Source",
-        "AI tools",
-        "Design Tooling"
+        "Digital Inclusion",
+        "EdTech",
+        "Nigeria"
       ],
       "featured": false,
       "type": "research",
       "category": "Industry news",
       "publishedWindow": "today",
       "image": null,
-      "source": "Blockchain News",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9PM1dxajlmZ1ZkUElxajh2dFh0WDdxNER1SW1obDNrNGl5NlVncnJ4RG55UlYzbUJKcmpQaU5PNXAyVHlVZWVHUkoyUXU5Vk5jRHNIMTFvZkVSd0VmN01tVVlwQlhhU2psUHlPcWxpeWE1RUFCWm9NRldWeG4?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 04:48:57 GMT"
+      "source": "Anambra State Government",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNakUyU3hKazVmVzI4WGMyM1hPLTF3VzVkRVMzM213ZFdUaXhLQmNmLTZlNzlRenA4VWNpR01RSkxRT0xEY3BEZWw0YXN3b0RLZE5EVnBVNnBYQU81b0FuWUlSV2ExRzZmWUE4VF9oR1IxMzNweXMtaTdWSE9FQ1oxdzRFcC1OWVhub19xZl81ZFJuR3BkRE9xWVNOTi1Ga0RVRFE?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 15:16:56 GMT"
     },
     {
-      "headline": "Bitcoin stabilizes at $47,666 with thin volume",
-      "background": "Cryptocurrency price movement story with no connection to UX, product design, or technology practice.",
+      "headline": "Practical guide to building tabbed UI components for the web",
+      "background": "Tabs are one of the most reused UI patterns on the web, but implementations vary widely in accessibility, responsiveness, and interaction behavior. Designers and developers frequently build custom tab components without a clear reference for best practice.",
       "keyFindings": [
-        "Bitcoin price reported at $47,666",
-        "Futures market participants are net long",
-        "Trading volume is described as thin"
+        "The piece provides working code examples for tab widgets alongside visual UI examples, making it a practical implementation reference",
+        "Tabbed interfaces require careful ARIA role and keyboard navigation implementation to meet accessibility standards — often skipped in custom builds",
+        "Designmodo's examples cover multiple visual tab styles with corresponding markup patterns"
       ],
-      "implications": "No relevance to UX, product, or tech practice. Not suitable for this digest.",
+      "implications": "A useful bookmark for frontend developers and designers building custom component libraries. Cross-check any tab implementation against WCAG 2.1 keyboard navigation and screen reader requirements before shipping.",
       "tags": [
-        "Cryptocurrency",
-        "Finance"
+        "Component Design",
+        "Accessibility",
+        "Frontend"
       ],
       "featured": false,
       "type": "research",
       "category": "Industry news",
-      "publishedWindow": "today",
+      "publishedWindow": "week",
       "image": null,
-      "source": "Blockchain News",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYkJGNF9hV2FyZDFua3c1bFM5cGRrVndDb1VOSVJnb1BzU3dOQXN6Y21naUstQ2RqYzNfd1lXcjUxSkxzOFVrNktJX2xuYzd3Q1g5bHZ3WUpnYUkwUTZhZW5HRWZEU2VCNHhFMVBpVG4xUXIyNVNlMERkZnA1bC1jV2paYnRqcUZsREtXQXc2YV9yZHNDUmQyWjJvaXhHdw?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 04:48:00 GMT"
+      "source": "Designmodo",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1HV2ppY1oySC1FZEM0S1h3QXkzMlUxYS1KV2JrVTNnZ0RlcEw4QjQ5YThRZFkyc0hBdDhRU280a3k0b182bndjZXFvMUlVQkk?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "headline": "Kia adds personalized display themes to in-car UI",
+      "background": "Automotive UX is an increasingly contested space as car manufacturers add large touchscreen interfaces that compete with smartphone ecosystems for driver attention and loyalty. Personalization is one lever being used to build affinity with in-car systems.",
+      "keyFindings": [
+        "Kia's display theme system allows drivers to customize the visual appearance of the instrument cluster and infotainment UI",
+        "The feature is positioned as a personal expression tool, suggesting Kia is treating the car's digital interface as an extension of personal identity",
+        "No detail is available in the snippet on whether themes affect readability or safety-critical display legibility"
+      ],
+      "implications": "Worth noting for automotive UX practitioners and anyone designing for personalization systems: the safety implications of user-controlled display themes in moving vehicles deserve scrutiny that marketing-led announcements typically omit.",
+      "tags": [
+        "Automotive UX",
+        "Personalization",
+        "In-vehicle UI"
+      ],
+      "featured": false,
+      "type": "research",
+      "category": "Industry news",
+      "publishedWindow": "week",
+      "image": null,
+      "source": "Hyundai Motor Group",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQWdDeUQ5alRyVFRmRWd5MDk1UHJPM3JPQUR0S3FmeGkxSDViclZETkVlQ3NDZFM3VGpnUDVaTjJUandqaXB1SFdUTWlxZWRJUWRuckJ3dk4yUVBid0FlSFBrS3J0WC1SVXlmU1Zmb2tDMEdGRWRvbW5iTUFvOTVmNmluY2pCRk0?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 01:00:00 GMT"
     }
   ]
 }
