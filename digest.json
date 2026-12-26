@@ -1,233 +1,235 @@
 {
-  "generatedAt": "2026-12-25T18:24:36.053Z",
+  "generatedAt": "2026-12-26T17:26:06.897Z",
   "items": [
     {
-      "headline": "Color psychology basics for UI: what actually works",
-      "background": "Color choice in UI is often treated as aesthetic preference, but there's a body of research on how color associations affect user perception and behavior. Designers frequently default to brand palettes without considering functional emotional signals.",
+      "headline": "AI-Directed Hacker Teams Are Reshaping Intrusion Economics",
+      "background": "AI agents are increasingly being used not as standalone tools but as coordinated teams directed by human operators — a model borrowed from AI-augmented knowledge work now appearing in offensive security contexts.",
       "keyFindings": [
-        "Warm colors like red and orange tend to increase urgency and energy perception, making them common in CTAs and alerts",
-        "Cool blues and greens are consistently associated with trust and calm, which is why they dominate fintech and health apps",
-        "Color meaning is not universal — cultural context can invert associations, e.g. white signals mourning in several Asian cultures"
+        "Human 'centaur' operators directing multiple AI agents can parallelize intrusion tasks that previously required whole teams of specialists",
+        "The model lowers the cost and skill floor for sophisticated attacks by offloading enumeration, reconnaissance, and exploit adaptation to agents",
+        "Defenders are asymmetrically disadvantaged because the same centaur model is slower to adopt on the defensive side"
       ],
-      "implications": "Useful as a foundational reference for junior designers or when justifying color decisions to stakeholders, but treat generalizations with caution — user testing with your specific audience will always outperform generic color psychology rules.",
+      "implications": "Security and product teams building AI-assisted workflows should recognize that the centaur model is already being used offensively — threat modeling needs to account for AI-augmented adversaries, not just automated scripts or lone humans.",
       "tags": [
-        "Visual Design",
-        "Color Theory",
-        "UI Fundamentals"
-      ],
-      "featured": false,
-      "type": "opinion",
-      "category": "Research",
-      "publishedWindow": "today",
-      "image": "https://cdn-images-1.medium.com/max/2600/1*b9SPHSXR8nKZMstxyaDgmQ.png",
-      "source": "UX Research on Medium",
-      "link": "https://medium.com/@kanishkumar5555/color-psychology-in-ui-design-how-to-choose-the-right-colors-85d43eca6143?source=rss------ux_research-5",
-      "pubDate": "Fri, 25 Dec 2026 17:41:55 GMT"
-    },
-    {
-      "headline": "AI tools are making product UIs look identical — here's why",
-      "background": "As AI-assisted design and development tools become standard, there's a growing concern that the efficiency gains come at the cost of visual and brand differentiation. Many teams are noticing their products converging on the same layouts, components, and aesthetics.",
-      "keyFindings": [
-        "AI design tools trained on dominant UI patterns systematically reinforce the most common visual conventions, compressing the range of outputs",
-        "Brand differentiation is increasingly happening at the interaction and content layer rather than the visual layer",
-        "Teams that feed AI tools generic briefs get generic results — specificity in prompts and constraints is a key differentiator"
-      ],
-      "implications": "Product and design leads should audit whether their AI-assisted outputs are distinguishable from competitors, and invest in building brand-specific design tokens, component constraints, and prompt guidelines before scaling AI-assisted workflows.",
-      "tags": [
-        "AI tools",
-        "Brand Design",
-        "Product Design"
+        "AI agents",
+        "Cybersecurity",
+        "Threat modeling"
       ],
       "featured": true,
       "type": "opinion",
-      "category": "Product design",
+      "category": "UX",
       "publishedWindow": "today",
-      "image": "https://cdn-images-1.medium.com/max/1536/1*IARS3LPuvFnYWIlIZVps4g.png",
-      "source": "Product Design on Medium",
-      "link": "https://medium.com/@goodface_agency/ai-in-digital-product-design-how-to-avoid-the-generic-look-371010977ac2?source=rss------product_design-5",
-      "pubDate": "Fri, 25 Dec 2026 17:18:21 GMT"
+      "image": "https://cdn-images-1.medium.com/max/1280/1*FR7NckXMDx0cprqSeGCQCQ.jpeg",
+      "source": "UX on Medium",
+      "link": "https://jscaff.medium.com/centaur-hackers-4e7dca71d8f6?source=rss------ux-5",
+      "pubDate": "Sat, 26 Dec 2026 16:49:48 GMT"
     },
     {
-      "headline": "One founder built a study app to fix civil services prep",
-      "background": "EdTech products for competitive exam preparation in India are a crowded space, often criticized for replicating passive learning formats like video lectures and PDFs. Some builders are attempting to rethink the category from first principles.",
+      "headline": "Medium's Redesign Makes Reading and Discovery Harder",
+      "background": "Medium has rolled out a layout overhaul that affects how content is surfaced and read, drawing criticism from writers and regular users who find the new structure less navigable than what it replaced.",
       "keyFindings": [
-        "MindClash is built specifically for UPSC civil services aspirants, a notoriously high-stakes, multi-year preparation process",
-        "The founder cites a gap between available content and active recall/practice tools as the core design motivation",
-        "The product is built by someone who went through the preparation process, positioning domain credibility as a design input"
+        "The new layout reportedly buries content that was previously surfaced prominently, increasing time-to-content for returning users",
+        "Navigation changes appear to prioritize visual hierarchy over functional access to reading lists and followed publications",
+        "The redesign has drawn enough negative response that it's circulating as a cautionary example in UX communities"
       ],
-      "implications": "Primarily relevant as a case study in domain-specific edtech product thinking. Limited broader applicability unless you work in exam prep or high-commitment learning products.",
+      "implications": "Worth tracking as a live case study in redesign regression — particularly how visual refresh without usability validation can damage core user journeys even on a mature, content-focused platform.",
       "tags": [
-        "EdTech",
-        "Product Development",
-        "Case Study"
+        "Redesign",
+        "Content platforms",
+        "Navigation"
       ],
       "featured": false,
       "type": "opinion",
       "category": "UX",
       "publishedWindow": "today",
-      "image": "https://cdn-images-1.medium.com/max/1200/1*05lw9zN6-Ljlr_hdcccp4Q.png",
+      "image": "https://cdn-images-1.medium.com/max/784/1*0g8rETZE32o8gDLNvUXbtg.png",
       "source": "UX on Medium",
-      "link": "https://medium.com/@anushyak0944/re-engineering-civil-services-preparation-why-i-built-mindclash-from-an-aspirants-desk-32d5f2426b3d?source=rss------ux-5",
-      "pubDate": "Fri, 25 Dec 2026 17:09:45 GMT"
+      "link": "https://davidmokotoff.medium.com/i-hate-mediums-new-layout-7a24fc30ce84?source=rss------ux-5",
+      "pubDate": "Sat, 26 Dec 2026 16:23:02 GMT"
     },
     {
-      "headline": "AI code review UX should vary by risk level of the change",
-      "background": "AI coding assistants like GitHub Copilot generate a constant stream of suggested changes, and current review interfaces treat a one-line comment update the same as a logic change in a payment flow. There's growing discussion about whether the UX of accepting AI changes is appropriately calibrated to consequence.",
+      "headline": "100+ Rejections Before a Design Internship: What Finally Worked",
+      "background": "Entry-level design hiring remains extremely competitive, and junior designers frequently report submitting dozens to hundreds of applications without callbacks — raising questions about what actually differentiates successful candidates.",
       "keyFindings": [
-        "The piece argues that low-risk changes (formatting, naming) should be accepted with minimal friction, while high-consequence changes should require deliberate confirmation steps",
-        "Current AI code review interfaces are largely consequence-blind, applying uniform acceptance patterns regardless of what the code actually does",
-        "Differential friction design — borrowed from safety-critical UI patterns — is proposed as a framework for AI code review tooling"
+        "Volume of applications alone did not produce results; a shift in approach to portfolio framing or outreach channel was the turning point",
+        "The successful opportunity came through an unexpected or non-traditional path rather than a direct job board application",
+        "Persistence past the 50–100 application mark is documented here as a real data point, not an outlier"
       ],
-      "implications": "Directly actionable for teams building or configuring developer tooling. Also relevant for UX designers working on AI-assisted workflows in any domain: the principle of matching confirmation friction to consequence severity applies broadly beyond code.",
+      "implications": "Primarily relevant to hiring managers and mentors assessing junior candidates — the volume of competition means strong candidates are being filtered out early, likely at the portfolio or resume screen before any human review.",
+      "tags": [
+        "Design careers",
+        "Hiring",
+        "Internships"
+      ],
+      "featured": false,
+      "type": "opinion",
+      "category": "Product design",
+      "publishedWindow": "today",
+      "image": "https://cdn-images-1.medium.com/max/1672/1*pdYjH_-e74ZbYSVxIIOwEQ.png",
+      "source": "Product Design on Medium",
+      "link": "https://medium.com/@ReemaSheemar/how-i-got-my-first-product-design-internship-after-100-applications-and-rejections-9c44d47392a8?source=rss------product_design-5",
+      "pubDate": "Sat, 26 Dec 2026 15:52:30 GMT"
+    },
+    {
+      "headline": "When to Run a UX Audit Before Redesigning a SaaS Dashboard",
+      "background": "Many SaaS teams jump into dashboard redesigns based on stakeholder complaints or visual staleness without first diagnosing which specific interactions are causing friction — leading to redesigns that look different but don't fix the actual problems.",
+      "keyFindings": [
+        "A UX audit specifically surfaces issues like hidden data, unintuitive table structures, and missing wayfinding that visual redesigns typically don't address",
+        "Audits are most valuable pre-redesign when user complaints are vague ('it's confusing') rather than specific, because they translate gut feedback into documented failure points",
+        "Common audit targets in SaaS dashboards include settings discoverability, data hierarchy, and filter/sort interactions"
+      ],
+      "implications": "If your team is scoping a dashboard redesign based on NPS comments or sales feedback alone, a structured audit first will prevent rebuilding the same friction with a new coat of paint. Particularly relevant for B2B products where dashboard complexity is high.",
+      "tags": [
+        "Dashboard design",
+        "UX audits",
+        "SaaS"
+      ],
+      "featured": false,
+      "type": "opinion",
+      "category": "Product design",
+      "publishedWindow": "today",
+      "image": null,
+      "source": "Product Design on Medium",
+      "link": "https://medium.com/@dowseen.virus/what-is-a-saas-dashboard-ux-audit-and-when-do-you-need-one-before-a-redesign-788425b52921?source=rss------product_design-5",
+      "pubDate": "Sat, 26 Dec 2026 15:15:35 GMT"
+    },
+    {
+      "headline": "AI Design Results Come from Brief-Writing, Not Prompt Tricks",
+      "background": "A wave of content around 'prompt engineering for designers' has focused on specific phrasings and templates, but practitioners are reporting that this framing misidentifies what skill actually drives better AI output in design work.",
+      "keyFindings": [
+        "Designers producing the best AI-assisted work are applying brief-writing skills — articulating constraints, audience, context, and success criteria — rather than memorizing prompt formulas",
+        "The underlying skill transfer means designers already trained in client communication and project scoping have a structural advantage with AI tools",
+        "Prompt libraries and cheat sheets may be actively misleading by suggesting technique over craft"
+      ],
+      "implications": "Reframe AI tool training for design teams around brief quality and problem definition rather than prompt syntax. If your team struggles with AI output, audit whether the inputs reflect a clear brief or just a surface-level instruction.",
       "tags": [
         "AI tools",
-        "Developer Tools",
-        "Friction Design"
+        "Design process",
+        "Prompting"
       ],
       "featured": true,
       "type": "opinion",
       "category": "Product design",
       "publishedWindow": "today",
-      "image": "https://cdn-images-1.medium.com/max/1600/1*ZEhwtgeQZ0VI71YbRtAWqw.png",
+      "image": "https://cdn-images-1.medium.com/max/1344/1*psKRs0QpX-DS06GBmwNveQ.jpeg",
       "source": "Product Design on Medium",
-      "link": "https://medium.com/@shantanubhonsle04/should-every-ai-generated-code-change-be-equally-easy-to-accept-bed554915520?source=rss------product_design-5",
-      "pubDate": "Fri, 25 Dec 2026 17:07:33 GMT"
+      "link": "https://medium.com/@emadaldean.hs/prompting-isnt-a-design-skill-writing-a-good-brief-is-5cdc17b59933?source=rss------product_design-5",
+      "pubDate": "Sat, 26 Dec 2026 15:01:04 GMT"
     },
     {
-      "headline": "Indian university now offers design education in 10 languages",
-      "background": "Design education globally has been dominated by English-language instruction, creating access barriers in multilingual countries like India where top design schools have historically served a narrow, urban, English-fluent demographic.",
+      "headline": "A Soviet Pedagogy Trick Exposes What AI Summaries Cost Us",
+      "background": "As AI-generated summaries become a default way to consume research, documentation, and meeting outputs, there's a growing concern that surface familiarity is replacing actual comprehension in product and design teams.",
       "keyFindings": [
-        "Anant National University is delivering design coursework in 10 Indian languages, expanding access beyond English-medium students",
-        "The initiative targets regions where design education has had low penetration due to language barriers",
-        "No detail is available in the snippet on whether assessments, mentorship, and industry placement support are also localized"
+        "The Soviet educator referenced used highly condensed one-page reference sheets that required students to reconstruct knowledge themselves — the compression forced active processing, unlike passive reading of a summary",
+        "The piece argues AI summaries short-circuit this reconstruction step, producing teams that can recite findings but can't apply or interrogate them",
+        "Product teams specifically are cited as vulnerable because fast-paced decision cycles create incentives to consume summaries over source material"
       ],
-      "implications": "Relevant context for teams thinking about inclusive design education pipelines and diversifying hiring pools in India. The long-term impact depends heavily on implementation quality, which the available snippet doesn't address.",
+      "implications": "Consider where in your team's workflow AI summarization is replacing engagement with primary sources — user research readouts, competitor analysis, and technical documentation are high-risk areas where shallow comprehension leads to bad product decisions.",
       "tags": [
-        "Design Education",
-        "Accessibility",
-        "India"
+        "AI tools",
+        "Research synthesis",
+        "Team practices"
+      ],
+      "featured": false,
+      "type": "opinion",
+      "category": "Research",
+      "publishedWindow": "today",
+      "image": "https://cdn-images-1.medium.com/max/2600/1*jHk4YyxmXOVm2cSl_sZmfw.png",
+      "source": "UX Research on Medium",
+      "link": "https://medium.com/@d.kriuchkova.27/what-a-soviet-teacher-knew-about-understanding-that-ai-makes-us-forget-dde6b7780899?source=rss------ux_research-5",
+      "pubDate": "Sat, 26 Dec 2026 14:46:44 GMT"
+    },
+    {
+      "headline": "Ambiguous Cancel Buttons Are a Dark Pattern, Not an Edge Case",
+      "background": "Subscription cancellation flows are a well-documented area of manipulative design, but the specific problem of modal or in-flow 'Cancel' buttons that cancel the action rather than the subscription continues to cause real billing harm to users.",
+      "keyFindings": [
+        "A 'Cancel' button in a subscription management flow charged a user again the following billing cycle, indicating the button cancelled the cancellation dialog, not the subscription itself",
+        "The ambiguity is often unintentional but structurally favored by product teams because it reduces churn without requiring explicit deception",
+        "This pattern is increasingly in scope for FTC and EU consumer protection enforcement targeting subscription dark patterns"
+      ],
+      "implications": "Audit any subscription cancellation flow for button label ambiguity — 'Cancel' should never appear as a secondary action in a flow where the primary action is also cancellation. Use explicit labels like 'Keep my subscription' and 'Cancel my subscription' instead.",
+      "tags": [
+        "Dark patterns",
+        "Subscription UX",
+        "Microcopy"
+      ],
+      "featured": false,
+      "type": "opinion",
+      "category": "Product design",
+      "publishedWindow": "today",
+      "image": "https://cdn-images-1.medium.com/max/1320/1*3nE8u4az8QbaqpsfPzGvmg.png",
+      "source": "Product Design on Medium",
+      "link": "https://medium.com/@buttonnotes/what-did-i-just-cancel-985b14ad0618?source=rss------product_design-5",
+      "pubDate": "Sat, 26 Dec 2026 14:19:40 GMT"
+    },
+    {
+      "headline": "A Calmer Paywall Looked Better but Didn't Convert Better",
+      "background": "Design teams frequently hypothesize that reducing friction or anxiety in paywall design will improve conversion, drawing on broader research linking calm UI to trust — but controlled testing doesn't always confirm this intuition.",
+      "keyFindings": [
+        "A redesigned, lower-pressure paywall variant showed apparent gains in the first week that disappeared when the full test period was analyzed",
+        "The final result was statistically inconclusive — neither a win nor a loss — suggesting the change had no meaningful effect on conversion",
+        "The author stopped the test and reverted despite the neutral result, citing resource cost of maintaining the variant"
+      ],
+      "implications": "A useful reminder that early test results are frequently noise, and that 'calmer' or 'less aggressive' paywall design isn't a reliable conversion lever without evidence in your specific context. Don't end tests on week-one data.",
+      "tags": [
+        "Conversion optimization",
+        "A/B testing",
+        "Paywalls"
+      ],
+      "featured": false,
+      "type": "opinion",
+      "category": "Product design",
+      "publishedWindow": "today",
+      "image": "https://cdn-images-1.medium.com/max/1600/1*cO-XaTrdU0HfrUtGmBkAGA.jpeg",
+      "source": "Product Design on Medium",
+      "link": "https://medium.com/@kaanyildiz.iosdev/i-made-the-paywall-calmer-sales-fell-d070c38da996?source=rss------product_design-5",
+      "pubDate": "Sat, 26 Dec 2026 14:01:07 GMT"
+    },
+    {
+      "headline": "Good Chair Design Requires More Than Good Looks",
+      "background": "Industrial and product designers have long debated how to weight aesthetics against ergonomics and manufacturing constraints — a tension that becomes concrete when analyzing everyday objects like seating.",
+      "keyFindings": [
+        "The piece uses chair design to show that aesthetics, ergonomics, and manufacturability operate as competing constraints, not complementary ones — optimizing for one typically degrades another",
+        "Visually iconic chairs (Eames, Panton) are examined against ergonomic standards and found to make explicit tradeoffs that aren't visible in product photography",
+        "Manufacturability shapes form in ways that designers often obscure in presentation but that directly affect cost, durability, and scalability"
+      ],
+      "implications": "Relevant as a mental model for digital product design too — interface decisions that look clean in a mockup often carry hidden ergonomic or technical debt. The chair framework is a useful teaching tool for cross-disciplinary design critiques.",
+      "tags": [
+        "Industrial design",
+        "Ergonomics",
+        "Design principles"
+      ],
+      "featured": false,
+      "type": "opinion",
+      "category": "Product design",
+      "publishedWindow": "today",
+      "image": "https://cdn-images-1.medium.com/max/1536/1*HUCC3XK4ql34RMbREthZwA.jpeg",
+      "source": "Product Design on Medium",
+      "link": "https://medium.com/@edaguldesign/looking-good-is-not-enough-what-makes-a-chair-truly-well-designed-a2b474cca425?source=rss------product_design-5",
+      "pubDate": "Sat, 26 Dec 2026 13:55:28 GMT"
+    },
+    {
+      "headline": "Most-Watched UX Videos of 2026, Ranked by Launch Traffic",
+      "background": "Annual roundups of top UX video content help practitioners identify which concepts and formats are gaining traction in the field, though popularity at launch doesn't always correlate with instructional depth.",
+      "keyFindings": [
+        "The list reflects 2026 publication and viewership data, making it an early-year snapshot of what topics the UX community prioritized",
+        "Ranking by launch popularity rather than total views may skew toward content from large channels or algorithmically promoted topics rather than highest-quality instruction",
+        "Specific videos and their topics are not detailed in the available snippet"
+      ],
+      "implications": "Use as a starting point for identifying trending UX topics and formats, but cross-reference with community recommendations before treating view counts as a quality signal.",
+      "tags": [
+        "UX education",
+        "Video resources",
+        "Industry trends"
       ],
       "featured": false,
       "type": "research",
-      "category": "Industry news",
+      "category": "Research",
       "publishedWindow": "today",
       "image": null,
-      "source": "The Tribune",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSG84SWl2cUNZQkhmdkYyUWV6X2U0eUJaVE9PTktqeXZocHVmRGV6QmpLeXFYdndCa3lIWll5cnpoOFAtNmlrVjR2UXZKNUotdU1KZ2dpekEtMHIxdlE3S2ZYd0RlYkJlaXdzQXR6R1hsOGZuYW40WmFTaXMwVE5oODc2YUhGOWVGVm5FVWQ4YS1tTHAzZU1JUk1kc3NEcVZ4UHRmZUJRbVZ6N0I5OFJ1bVJrRVFwaFhGblBqYUFqZk9Fa0gyZFJsbG91dmJSLTRBMzZlSllXY2TSAdgBQVVfeXFMT0hvOElpdnFDWUJIZnZGMlFlel9lNHlCWlRPT05Lanl2aHB1ZkRlekJqS3lxWHZ3Qmt5SFpZeXJ6aDhQLTZpa1Y0dlF2SjVKLXVNSmdnaXpBLTByMXZRN0tmWHdEZWJCZWl3c0F0ekdYbDhmbmFuNFphU2lzMFROaDg3NmFIRjllRlZuRVVkOGEtbUxwM2VNSVJNZHNzRHFWeFB0ZmVCUW1WejdCOThSdW1Sa0VRcGhYRm5QamFBamZPRWtIMmRSbGxvdXZiUi00QTM2ZUpZV2Nk?oc=5",
-      "pubDate": "Fri, 25 Dec 2026 07:17:32 GMT"
-    },
-    {
-      "headline": "Beginner freelancing guide for Pakistan — limited UX relevance",
-      "background": "Freelancing guides targeting emerging markets are common, often aggregating general advice about platforms, rates, and self-marketing. This piece targets Pakistani readers entering freelance work by 2027.",
-      "keyFindings": [
-        "Covers platform selection, pricing strategy, and skill development pathways for new freelancers in Pakistan",
-        "Primarily focused on general freelancing rather than UX or tech-specific roles",
-        "No novel findings — structured as an introductory overview"
-      ],
-      "implications": "Not directly relevant to UX, product, or tech practice. May be of marginal interest to practitioners considering freelance transitions in South Asian markets.",
-      "tags": [
-        "Freelancing",
-        "Career"
-      ],
-      "featured": false,
-      "type": "research",
-      "category": "Industry news",
-      "publishedWindow": "today",
-      "image": null,
-      "source": "Academia Mag",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4wMEpxeTNvWnl5VjRPYjc3N1NWVnU0V1lUeWRvSHVFUWVaYks4OG5JQnM0Vm8ycFcyZ05DT19ZbUF1U0ZtNC14Y19oRDc2Tmd4WWx4R2x0NmF1dGl4TWtxNDZBY0hHaDZCVnBOQVVObHd6Rk1reTRZNk9UQVpMZw?oc=5",
-      "pubDate": "Fri, 25 Dec 2026 05:45:21 GMT"
-    },
-    {
-      "headline": "Arc heaters market forecast — not relevant to UX or tech",
-      "background": "This is an industrial market research report on arc heater equipment demand driven by aerospace and materials testing sectors through 2035.",
-      "keyFindings": [
-        "Covers industrial arc heater equipment, not software or digital products",
-        "Demand growth tied to aerospace testing infrastructure investment",
-        "No connection to UX, product design, or consumer technology"
-      ],
-      "implications": "No relevance to UX, product, or tech practice. This article appears to have been included in the feed in error.",
-      "tags": [
-        "Market Research",
-        "Aerospace"
-      ],
-      "featured": false,
-      "type": "research",
-      "category": "Industry news",
-      "publishedWindow": "today",
-      "image": null,
-      "source": "IndexBox",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNd2pQZWdabFY5ci1lbHhiM0tMcXJPaC0wR19SS081MUFPQUJUZUFyclhEcVkzTm9lSDBoN21wOXQ5a19OelEyX3dtRlcxYkhyMEdDSUExR1lFa3BTWGV3M2VoX2M4ZzdHUkExeUExNXBDQWJRVE4weHcxRGttbnNlWkgxX0lhUEhPWERibUZxMk9XRldtdDJkZ21HVy1qbnZlOE9vZzU4NldjNlRMdVVGSEloRnU2eklyZlkxRUkweHl3azA?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 23:06:15 GMT"
-    },
-    {
-      "headline": "Anambra state launches second cohort of digital skills training",
-      "background": "African state governments have been investing in digital skills programs to address youth unemployment and build local tech capacity. Nigeria's Anambra state previously ran a first cohort of its Code Anambra program.",
-      "keyFindings": [
-        "Second cohort launch signals the program survived its pilot phase and is being scaled",
-        "Code Anambra targets digital literacy and coding skills for residents of Anambra State, Nigeria",
-        "No curriculum detail or first-cohort outcomes are available in the snippet to assess effectiveness"
-      ],
-      "implications": "Limited direct applicability to UX practitioners, but relevant context for teams working on digital inclusion, civic tech, or EdTech programs in West Africa.",
-      "tags": [
-        "Digital Inclusion",
-        "EdTech",
-        "Nigeria"
-      ],
-      "featured": false,
-      "type": "research",
-      "category": "Industry news",
-      "publishedWindow": "today",
-      "image": null,
-      "source": "Anambra State Government",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNakUyU3hKazVmVzI4WGMyM1hPLTF3VzVkRVMzM213ZFdUaXhLQmNmLTZlNzlRenA4VWNpR01RSkxRT0xEY3BEZWw0YXN3b0RLZE5EVnBVNnBYQU81b0FuWUlSV2ExRzZmWUE4VF9oR1IxMzNweXMtaTdWSE9FQ1oxdzRFcC1OWVhub19xZl81ZFJuR3BkRE9xWVNOTi1Ga0RVRFE?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 15:16:56 GMT"
-    },
-    {
-      "headline": "Practical guide to building tabbed UI components for the web",
-      "background": "Tabs are one of the most reused UI patterns on the web, but implementations vary widely in accessibility, responsiveness, and interaction behavior. Designers and developers frequently build custom tab components without a clear reference for best practice.",
-      "keyFindings": [
-        "The piece provides working code examples for tab widgets alongside visual UI examples, making it a practical implementation reference",
-        "Tabbed interfaces require careful ARIA role and keyboard navigation implementation to meet accessibility standards — often skipped in custom builds",
-        "Designmodo's examples cover multiple visual tab styles with corresponding markup patterns"
-      ],
-      "implications": "A useful bookmark for frontend developers and designers building custom component libraries. Cross-check any tab implementation against WCAG 2.1 keyboard navigation and screen reader requirements before shipping.",
-      "tags": [
-        "Component Design",
-        "Accessibility",
-        "Frontend"
-      ],
-      "featured": false,
-      "type": "research",
-      "category": "Industry news",
-      "publishedWindow": "week",
-      "image": null,
-      "source": "Designmodo",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1HV2ppY1oySC1FZEM0S1h3QXkzMlUxYS1KV2JrVTNnZ0RlcEw4QjQ5YThRZFkyc0hBdDhRU280a3k0b182bndjZXFvMUlVQkk?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 08:00:00 GMT"
-    },
-    {
-      "headline": "Kia adds personalized display themes to in-car UI",
-      "background": "Automotive UX is an increasingly contested space as car manufacturers add large touchscreen interfaces that compete with smartphone ecosystems for driver attention and loyalty. Personalization is one lever being used to build affinity with in-car systems.",
-      "keyFindings": [
-        "Kia's display theme system allows drivers to customize the visual appearance of the instrument cluster and infotainment UI",
-        "The feature is positioned as a personal expression tool, suggesting Kia is treating the car's digital interface as an extension of personal identity",
-        "No detail is available in the snippet on whether themes affect readability or safety-critical display legibility"
-      ],
-      "implications": "Worth noting for automotive UX practitioners and anyone designing for personalization systems: the safety implications of user-controlled display themes in moving vehicles deserve scrutiny that marketing-led announcements typically omit.",
-      "tags": [
-        "Automotive UX",
-        "Personalization",
-        "In-vehicle UI"
-      ],
-      "featured": false,
-      "type": "research",
-      "category": "Industry news",
-      "publishedWindow": "week",
-      "image": null,
-      "source": "Hyundai Motor Group",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQWdDeUQ5alRyVFRmRWd5MDk1UHJPM3JPQUR0S3FmeGkxSDViclZETkVlQ3NDZFM3VGpnUDVaTjJUandqaXB1SFdUTWlxZWRJUWRuckJ3dk4yUVBid0FlSFBrS3J0WC1SVXlmU1Zmb2tDMEdGRWRvbW5iTUFvOTVmNmluY2pCRk0?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 01:00:00 GMT"
+      "source": "NN/g latest articles and announcements",
+      "link": "https://www.nngroup.com/articles/top-videos-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+      "pubDate": "Fri, 25 Dec 2026 18:00:00 +0000"
     }
   ]
 }
