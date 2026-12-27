@@ -1,14 +1,4 @@
 [
-  "https://medium.com/@johnwmichael/what-is-collaborative-ai-the-missing-link-between-amnesiac-chatbots-and-rogue-autonomous-agents-785fe620d3a9?source=rss------product_design-5",
-  "https://medium.com/@thakkardevanshi25/designing-trust-in-ai-assisted-workflows-bb8d26ae3c23?source=rss------product_design-5",
-  "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOS2l4WlljLWlFUjlIUjZQY3JtZDBxeGV2NFZPa1lXbk03eXNNUVFyaGlxdlNZQU9fZkJzMVZMMWtDbW5jRnpQcWt4Si03bEN2VE5tWENUUVR1dE4tSU8zYmwtR1loV0N2LThCTDJXZ3hOLUo5UEhjdUFGdUxYYl9DNWtJZGNvaWxibUhxRDNVZUI4LWdzdXB3bWUtVUd4d2NFWGJzSXVXMmdXYWZRc1pPSmFPY2NraWZ4UE9VQklrZ1pqdnN1TkptQg?oc=5",
-  "https://uxmovement.medium.com/how-to-make-creation-forms-faster-to-fill-out-dcc8087a7ea7?source=rss------ux-5",
-  "https://medium.com/@jesusrega/the-empty-neighborhood-problem-0c33ccce6fe5?source=rss------ux-5",
-  "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZ3dsU3Vpbk9IRGNtdi1BTjlLZDRJZGNwU3ZiMTJEc2M4TllBOXRfWjI4ZDQ5aWp3UzJ6dEhoWE1wTjNkVGtCODZ2N0JlSE1VYXM2b051dnZNeWJMbXlfcE51aF91MVZtel9VVjZGaTJJckZONFdQMmd2VkZTWXlDbGJhZ1FLMUQ2S0ZKbVJwNnVVZUFlczE5TVZwUzZZdlRqVWZLQkhEbUNxbWM0M1FrN3hidkY?oc=5",
-  "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMkxFNFpFek1DS09VdE1wVS1rQ0RVOFo4VGtDMVVYeGtTLU9yYlppX2o5ZHZ2TFVJdW9qU3VtRXBJQTRMWlVOampPMzEtd0hxNlVoVGp4VXJVZjNMVjh5eHZxZEFnb0hiSWFsbERMcHp6TjJSVkdOa0tMb0RYczdZNHFxYlpKb3RXU2RESEZtNGxmUWpCQklZYmFTYkN4LWt0NUlLOGp1ZVRaTmRGT251Y05HNFlWNkJKM216RlNtQdIBxAFBVV95cUxQeV9wRzROaGhBUjNIcy1pQWREMERRelhNNGVESXFjMmhKLTFsZ1EySUFCMExqaC16eE05V1lqYm5xVng2TVVWaUd1aTBFSWhwc3JCLVpycnUzN0xNcUg1dEx1cWlTQnlMdWhrcnBXVDBwSERQQU5NcWhkc3FSSE5IblJySXI0d2g0Vm9CbVZqbmIzcnRvMEpDSFBWYUI2OGJMbG9VTlllU0VYM2pJcDJTUlJPS1Z3QXFoSDUtUWFUSUUybmJ4?oc=5",
-  "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMFNwWVo1OW13eTNRZjZmVkZrSWZxZFNyQ1VHSE5OWmZ3bjZDenhNXy05M0Z2ME1zUWtzcHI5TEJTb0hLTVh2R0p6bEpzQjl0dEhNdy1Zek5sSFloc0dxSzZpTVJoelMwWWNvVUdOSi1WMnJXRFg1M0toYUJjemtVTzBXcWRaUDJIVnU4bDl5MDNjRml2dGVkTU81SDR0ZlJqVnE3WDdRd3BSdDExX2N1b28wbGt1Zw?oc=5",
-  "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQR3FVSTZ0TVhBREY0TUNtTWFmQWt4LVZBbVRwVm9BckxYeEVpUi1qOGtqOXk3UzdBRjZDa3lDWXFMWFZtaEhKbUxxX3ZISjZsaWQ3NzVDNlp0akpfc3VHLWpFa2FfSmZhVDJkT3ctRzI3Y1dQSmlnQjNBSENPMmd4Q3VXSDlXcFZkUW5KQVdTNTNWOEVqWG5GRzk1UHdNZ1J6SlY2VXdwODBlUDFaZk5leVNnSkY1VmJYTTFGMDZDZHI?oc=5",
-  "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaVJmZUVTODNCSjlmV3R6Nk1oazhPYlY0Z0N2NXlEdFlXQ2VXdDRTYmdvM2tvY2R3UDVNSTdRMmwzeHd2YzE0QWM3YVU2Wmw2cUZxQmtsekdpUHM3eHN6bXdpRXJWTVVtLWxSOHFJdkxJU085bGNVZVFrbktYcTV5RHhJRFJoQkZTQkx3?oc=5",
   "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNlVrcUpZdFFtSmVuSzJrWE9LMjlLeHhSSWxMcXZtYXBzcGtob1d2UTl5Yy1XMWRxVy1qYTlmNkY1Ym1DS1I1eVRKenlpeTluNFZnR2pSeXc5dmZSWFE5bHZ0bGpFYmJCeDJMbDBpOHJPbXV5TDFIdEFSNUNvVW1aU2hWNlh3eVBMakkxSTRJbi03aU1vWjZFbEMxSEw5cXJRelVod19nSldEZDk3RDF2YWd5amhaajVQZ1E?oc=5",
   "https://medium.com/techflows/when-collaborating-ai-agents-overwrite-a-changed-goal-c3033cf35169?source=rss------ux-5",
   "https://medium.com/@msh_cd/designing-digital-transformation-from-the-inside-out-51177d3815c2?source=rss------ux_research-5",
@@ -798,5 +788,15 @@
   "https://medium.com/@buttonnotes/what-did-i-just-cancel-985b14ad0618?source=rss------product_design-5",
   "https://medium.com/@kaanyildiz.iosdev/i-made-the-paywall-calmer-sales-fell-d070c38da996?source=rss------product_design-5",
   "https://medium.com/@edaguldesign/looking-good-is-not-enough-what-makes-a-chair-truly-well-designed-a2b474cca425?source=rss------product_design-5",
-  "https://www.nngroup.com/articles/top-videos-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication"
+  "https://www.nngroup.com/articles/top-videos-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+  "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUlRZWjR1V1dWOGdiQ2d5VUpjTmM4Z25zSDFpQ1pEd3JLSk9CNmRwY3lGT0FMREptZUYyRG1tNW1MZ0FEQmpmT3Yza09lNmZvelcySGlwdG9EblVndUhZX1VEOVpFRlh6VjZBMnVMWGtDTTFCZnR5dXcwaUtwSWJuNmg1QzZhaDltdzIxX0ZYbGZ4U3hQZWhvaVh0QmFNZ0lnX20xakhhQW5OMzRYcVhlTEg1UWx1NWhtS2llLUo0SQ?oc=5",
+  "https://medium.com/@j.jeyakarvaiz/from-the-spark-of-an-idea-to-a-complete-app-design-with-codex-7a95e51555b0?source=rss------product_design-5",
+  "https://uxplanet.org/stop-using-claude-like-its-2026-7b2f0bcd1f5c?source=rss------ux-5",
+  "https://nurxmedov.medium.com/junior-ux-designer-jobs-are-disappearing-id-still-open-one-in-2027-cd91f9a9c673?source=rss------product_design-5",
+  "https://medium.com/@abhikathirfoundation/why-is-there-a-snowball-in-my-machine-learning-app-7eada2401820?source=rss------product_design-5",
+  "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWGtZcXNMVXRNWnVmSDhHdDNKVXZmMnVGT1EyS1ZrN29JZ2pfRUJGdUptLVM4LUJtc0tVTElwSm9xRlhpcFJWRnowSmF6RjVFLU9mX3ZHUEllLThpaGVFUVZzaE5jb2NiZWhIckFtT2U5bFY2eE05ck8wVzRhSTlHNGFzNVVsUlRpMFZ0cWEzM3doYlNDdmZoSDFVUmZ3bExnVlVkT2loUQ?oc=5",
+  "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOR3VvTlRfcTR4SU9sSk56YlRIa1M1SVFGcm51aUtRenZYQU8tS0RfcjZhcDRrUnUtaGhlNllQb3ZmbW5uLXZia05yM2NJc3JsZnZmTDBndjQ0dnFxR3dGRW9XRzNoMEV0MDJTOGQxemd5U283T0o1YW5HNGhNOGtKSllyX1VmMkFNTmhfRHRKdkZORVBXNFlQQnRETFQyOWZzWU40LW0zUkJjZGxYcG1Kd3ZUYl9DcjlHZlJjUEVQcWRHV0hKQ29jX0FrdDRFMnRqVnlmemR1WWJNY0Z4VUxSRUtCSnRfTHc?oc=5",
+  "https://news.google.com/rss/articles/CBMidkFVX3lxTE5QS1BQakZGWlZuVXBjenJObmdWby1feHRKdHpPSWtZdU4xV0x6b2NKLVhnc2R6TWtkMnROejBXZEtqOU1vWUdtTDJkNFFxLWw3dS1VS3BtYUsxSWpWUVdaN1dmWFdHVm5QRl9pUUlhcFJqTDVQNGc?oc=5",
+  "https://news.google.com/rss/articles/CBMiekFVX3lxTE1fNXdQRDNKb1d1MHo4VEpCRXZ3YlNiR1huQ3cxT00tYklyemRHbGl4SUFTVFcxSUhWWWpxMjN4Q1ZIQkNjRE1mZnhOYzEtLV90ellaS2hSWHNmYXpjUXlUa1hWOVZkS21wdVZmOFpNR0hET2dDRHBQNTlB0gGOAUFVX3lxTE50Qnp6RVpaMnVsZHltNlVRQUtYTkdiaUNfSThYNDZ1WnkyLTcxeTZ0Mnc5ZEFua0RTYl9kX0N1eWJ3VTlkSWVxOEkxWXFCUU9GWFRucEV2VWRzbkg1a010R3RZRnV3Y1U5U1M2T2lSems2S1RBcTdtZUxLdGJvLWI2eHctX0trSzVac0Nac0E?oc=5",
+  "https://news.google.com/rss/articles/CBMiWEFVX3lxTE94dDZpUlViX0lTVDhIY3loY1lWa0x2M244NWdCaTc1UlNzMExOUTFtVEFfWjRlcjUxSVdxLXBkYzFtZ3N0eENYMmNoLWFvTkduOUxoWGZkaUY?oc=5"
 ]
